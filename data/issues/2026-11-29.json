@@ -1,0 +1,913 @@
+{
+ "plan": {
+  "date": "2026-11-29",
+  "date_long": "Sunday, 29 November 2026",
+  "weekday": "Sun",
+  "issue_no": 31,
+  "language": "French",
+  "phrase_theme": "at work",
+  "feature": "Business / Money",
+  "opinion": "say_it_better",
+  "setting": "services & customers",
+  "activity": "Context clue challenge",
+  "trap": "Confusing word pairs (e.g. bored/boring)",
+  "avoid_star_words": [
+   "accessible",
+   "adulterant",
+   "adventurous",
+   "adversary",
+   "advocacy",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "architecture",
+   "arsenal",
+   "assessment",
+   "attributed",
+   "autonomous",
+   "bilateral",
+   "bipartisan",
+   "breaching",
+   "bureaucratic",
+   "burgeoning",
+   "candidacy",
+   "capitalizing",
+   "circumvent",
+   "clarification",
+   "coercion",
+   "cognitive",
+   "collaborate",
+   "commence",
+   "commendation",
+   "compelling",
+   "compensate",
+   "compostable",
+   "concessions",
+   "conducive",
+   "consecutive",
+   "consensus",
+   "contentious",
+   "coordinated",
+   "cordial",
+   "counterintelligence",
+   "counterpart",
+   "crackdown",
+   "credible",
+   "culinary",
+   "culmination",
+   "culpability",
+   "curate",
+   "curb",
+   "deadlock",
+   "defied",
+   "deliberate",
+   "delicacies",
+   "deploy",
+   "derail",
+   "designated",
+   "deterrence",
+   "detonate",
+   "dilapidated",
+   "discrepancy",
+   "disenfranchise",
+   "dislodge",
+   "disparity",
+   "disperse",
+   "disruption",
+   "divergent",
+   "diversify",
+   "empower",
+   "encroachment",
+   "engulfed",
+   "escalate",
+   "escalating",
+   "etiquette",
+   "evacuate",
+   "evade",
+   "expertise",
+   "extinction",
+   "extradition",
+   "extramarital",
+   "facilitate",
+   "fall behind",
+   "feasibility",
+   "fluctuations",
+   "forfeit",
+   "foster",
+   "framework",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "groomed",
+   "grounded",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "impasse",
+   "impediments",
+   "improvise",
+   "inaugural",
+   "incentives",
+   "incorporate",
+   "indictment",
+   "inevitable",
+   "informant",
+   "infringes",
+   "ingested",
+   "integrate",
+   "interim",
+   "intermediary",
+   "intermittent",
+   "intervention",
+   "interventions",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "listing",
+   "literacy",
+   "logistics",
+   "look into",
+   "malfunction",
+   "mandate",
+   "mayhem",
+   "mindset",
+   "misconduct",
+   "misogyny",
+   "mitigate",
+   "monetize",
+   "monopoly",
+   "navigate",
+   "negligent",
+   "nuanced",
+   "occupancy",
+   "omnichannel",
+   "opt for",
+   "optimum",
+   "outperform",
+   "overreliance",
+   "oversight",
+   "pivotal",
+   "preliminary",
+   "preservation",
+   "proactive",
+   "promptly",
+   "proportionately",
+   "proscription",
+   "recap",
+   "reciprocal",
+   "rectify",
+   "reinstate",
+   "relieve",
+   "relinquish",
+   "repercussions",
+   "resilient",
+   "resolution",
+   "retaliation",
+   "sabotage",
+   "salvage",
+   "sanctuary",
+   "scavenge",
+   "scenarios",
+   "scrutiny",
+   "secular",
+   "sedentary",
+   "settlement",
+   "slashed",
+   "slashing",
+   "solemn",
+   "solidarity",
+   "sovereignty",
+   "sparked",
+   "spearhead",
+   "stain",
+   "stalemate",
+   "stamina",
+   "steer clear of",
+   "stint",
+   "straying",
+   "streamline",
+   "stunning",
+   "subsidize",
+   "substantive",
+   "suspended",
+   "sustainable",
+   "tailored",
+   "tangible",
+   "tolerance",
+   "transactional",
+   "transparency",
+   "turnaround",
+   "turnover",
+   "unaccounted for",
+   "unambiguous",
+   "unanimously",
+   "undergoes",
+   "unlawful",
+   "unpopulated",
+   "unprecedented",
+   "unravel",
+   "unrest",
+   "unsubstantiated",
+   "unsustainable",
+   "unveil",
+   "uphold",
+   "verdict",
+   "versatile",
+   "vitality",
+   "vulnerable",
+   "warrant"
+  ],
+  "review_pool": [
+   {
+    "word": "contentious",
+    "taught_date": "2026-11-28",
+    "days_ago": 1
+   },
+   {
+    "word": "infringes",
+    "taught_date": "2026-11-28",
+    "days_ago": 1
+   },
+   {
+    "word": "uphold",
+    "taught_date": "2026-11-28",
+    "days_ago": 1
+   },
+   {
+    "word": "preliminary",
+    "taught_date": "2026-11-28",
+    "days_ago": 1
+   },
+   {
+    "word": "turnaround",
+    "taught_date": "2026-11-28",
+    "days_ago": 1
+   },
+   {
+    "word": "intervention",
+    "taught_date": "2026-11-28",
+    "days_ago": 1
+   },
+   {
+    "word": "cognitive",
+    "taught_date": "2026-11-28",
+    "days_ago": 1
+   },
+   {
+    "word": "frown upon",
+    "taught_date": "2026-11-28",
+    "days_ago": 1
+   },
+   {
+    "word": "impediments",
+    "taught_date": "2026-11-26",
+    "days_ago": 3
+   },
+   {
+    "word": "anticipate",
+    "taught_date": "2026-11-26",
+    "days_ago": 3
+   },
+   {
+    "word": "scavenge",
+    "taught_date": "2026-11-26",
+    "days_ago": 3
+   },
+   {
+    "word": "relinquish",
+    "taught_date": "2026-11-26",
+    "days_ago": 3
+   },
+   {
+    "word": "deliberate",
+    "taught_date": "2026-11-26",
+    "days_ago": 3
+   },
+   {
+    "word": "scrutiny",
+    "taught_date": "2026-11-26",
+    "days_ago": 3
+   },
+   {
+    "word": "vitality",
+    "taught_date": "2026-11-26",
+    "days_ago": 3
+   },
+   {
+    "word": "navigate",
+    "taught_date": "2026-11-26",
+    "days_ago": 3
+   },
+   {
+    "word": "fugitive",
+    "taught_date": "2026-11-22",
+    "days_ago": 7
+   },
+   {
+    "word": "indictment",
+    "taught_date": "2026-11-22",
+    "days_ago": 7
+   },
+   {
+    "word": "evade",
+    "taught_date": "2026-11-22",
+    "days_ago": 7
+   },
+   {
+    "word": "commence",
+    "taught_date": "2026-11-22",
+    "days_ago": 7
+   },
+   {
+    "word": "unrest",
+    "taught_date": "2026-11-22",
+    "days_ago": 7
+   },
+   {
+    "word": "accessible",
+    "taught_date": "2026-11-22",
+    "days_ago": 7
+   },
+   {
+    "word": "intermediary",
+    "taught_date": "2026-11-22",
+    "days_ago": 7
+   },
+   {
+    "word": "allocation",
+    "taught_date": "2026-11-22",
+    "days_ago": 7
+   },
+   {
+    "word": "mandate",
+    "taught_date": "2026-11-08",
+    "days_ago": 21
+   },
+   {
+    "word": "impasse",
+    "taught_date": "2026-11-08",
+    "days_ago": 21
+   },
+   {
+    "word": "allegations",
+    "taught_date": "2026-11-08",
+    "days_ago": 21
+   },
+   {
+    "word": "disperse",
+    "taught_date": "2026-11-08",
+    "days_ago": 21
+   },
+   {
+    "word": "nuanced",
+    "taught_date": "2026-11-08",
+    "days_ago": 21
+   },
+   {
+    "word": "discrepancy",
+    "taught_date": "2026-11-08",
+    "days_ago": 21
+   },
+   {
+    "word": "rectify",
+    "taught_date": "2026-11-08",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'",
+   "Equipment is Uncountable",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Prepositions: 'Depend On' vs. 'Depend With'",
+   "Articles (a / an / the): Omitting Necessary Articles Before Specific Documents",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Questions",
+   "Direct Translation: 'Eat Water' for Drinking",
+   "Using 'Garbage' or 'Waste' as a Countable Noun",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Incorrect Preposition After 'Arrive'",
+   "Articles (a / an / the): Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Price' and 'Prize'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Alcohol'",
+   "Using 'Garbage' as a Countable Noun",
+   "Using 'Since' Instead of 'For' to Express Duration",
+   "Incorrect Preposition After 'Discuss'",
+   "Missing 'The' with Superlative Adjectives",
+   "Confusing 'Borrow' and 'Lend'"
+  ],
+  "recent_opinions": [
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation",
+   "Should households switch to smart home automation for residential energy management?",
+   "Summarizing Key Points Before Ending a Team Call",
+   "Should software development teams ban automated code generators for junior developers?",
+   "Clarifying a Task Deadline via Workplace Email",
+   "Handling a Customer's Urgent Order Change",
+   "Should teams require members to turn cameras on during routine virtual meetings?",
+   "Joining a Group Meal at a Casual Social Event",
+   "Should urban residential communities switch entirely to mandatory neighborhood composting hubs?",
+   "Proposing an Action Item in a Project Call",
+   "Should working professionals completely disconnect from work communication channels during their annual leave?",
+   "Requesting Additional Time for a Project Deliverable",
+   "Resolving a Pricing Error at Checkout",
+   "Should digital remote workers adopt the local timezone of their host country?",
+   "Politely Declining an Order at a Group Dinner",
+   "Should households switch completely from individual garbage bins to communal neighborhood recycling hubs?",
+   "Proposing a Schedule Change in a Virtual Meeting",
+   "Should tech companies replace human software testers entirely with automated AI testing tools?",
+   "Updating a Manager on Project Delays",
+   "Acknowledging a Customer Service Delay"
+  ],
+  "recent_features": [
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence",
+   "Transforming Your Living Space to Support Mental Well-Being",
+   "How Modern Film Scoring Shapes Storytelling Behind the Scenes",
+   "Building Digital Resilience in an Interconnected World",
+   "Nurturing Mental Recovery During Demanding Career Seasons",
+   "Mastering Effective Service Delivery and Customer Communication",
+   "Connecting Beyond Screens: Building Real Cultural Empathy in the Digital Age",
+   "Navigating Local Food Markets Abroad with Confidence and Ease",
+   "Building an Eco-Friendly Home: Simple Choices for Daily Impact",
+   "The Evolving World of Voice Acting in Video Games and Animation",
+   "The Hidden Energy Costs of Our Connected World",
+   "Recharging the Desk-Bound Professional: Small Shifts for Daily Energy",
+   "The Hidden Cost of Price Inconsistencies at Retail Checkouts",
+   "Digital Nomads: Navigating Cultural Differences in a Hyper-Connected World",
+   "Navigating Group Dining Across Cultures with Confidence",
+   "Creating Sustainable Energy Habits inside the Modern Workplace",
+   "Behind the Scenes: How Modern Sound Design Shapes Cinema",
+   "Bridging the Digital Divide with Open-Source Tech",
+   "Nourishing Body and Mind: Strategic Nutrition for Busy Professionals",
+   "Managing Customer Friction: How Modern Businesses Protect Revenue"
+  ],
+  "recent_language_notes": [
+   "hospes (Latin)",
+   "concierge",
+   "pied-à-terre",
+   "tourner (Latin: tornare)",
+   "cul-de-sac",
+   "boussole",
+   "voie",
+   "route",
+   "dépaysement",
+   "vente (Latin: vendere)",
+   "boutique",
+   "lèche-vitrine",
+   "goût (Latin: gustus)",
+   "menu",
+   "terroir",
+   "café",
+   "croissant",
+   "flâner",
+   "parler",
+   "tête-à-tête",
+   "retrouvailles"
+  ],
+  "recent_news_titles": [
+   "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
+   "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
+   "US disables ship attempting to breach Iran blockade",
+   "US disables ship in Gulf of Oman under Iran blockade",
+   "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "Big C owner to shutter 12 subpar locations",
+   "Pulmonary disease fight stepped up",
+   "Egypt detains driver over Cairo fuel tanker fire that killed 31",
+   "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
+   "Fifa confirms cyber-attack exposed ‘personal and business information’",
+   "Russia-Ukraine war extends to the Baltic and the Mediterranean",
+   "Akaranan joins LINE Thailand to tackle online bullying against children on OpenChat",
+   "Generali devises plan to achieve top 3 status in Thailand",
+   "New York City’s Macy’s Thanksgiving Day parade postponed due to weather",
+   "Macy's postpones Thanksgiving parade due to severe weather",
+   "Ukraine attacks Russian military base, says five planes struck",
+   "Angelina Jolie and Brad Pitt settle legal battle over French winery",
+   "Phuket to host B1bn Muay Thai stadium",
+   "Rajadamnern Stadium to open billion-baht world-class Muay Thai venue in Phuket",
+   "Police wait outside bathroom as mule account suspect scrolls TikTok"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "Al Jazeera",
+   "title": "Will Spain vote in the right wing for the first time in 50 years?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "The Guardian",
+   "title": "Spain to vote in election that could put far right in power for first time since Franco",
+   "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "The Guardian",
+   "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+   "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "DW",
+   "title": "UK pensions department confirms cyberattack",
+   "url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Bangkok Post",
+   "title": "DSI probes gambling-linked account holder's business links",
+   "url": "https://www.bangkokpost.com/thailand/general/3362864/dsi-probes-gamblinglinked-account-holders-business-links",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post Business",
+   "title": "Thailand has 24 steps left to join OECD",
+   "url": "https://www.bangkokpost.com/business/general/3362904/thailand-has-24-steps-left-to-join-oecd",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "precipitated",
+   "stagnant",
+   "unraveling",
+   "precautionary",
+   "recurrent",
+   "disproportionate",
+   "allocation",
+   "pragmatic"
+  ],
+  "recycled_words": [
+   "preliminary",
+   "deliberate",
+   "scrutiny",
+   "vitality"
+  ],
+  "cover": {
+   "headline": "Spain Votes in High-Stakes Snap Election Amid Housing Crisis",
+   "paragraphs": [
+    "Voters across Spain went to the polls on Sunday in a pivotal snap general election that could potentially propel a far-right party into power for the first time since the restoration of democracy after the death of General Francisco Franco in 1975. Although the national contest was not scheduled until the summer of next year, Socialist Prime Minister Pedro Sánchez called the early vote in October. The high-risk political move was **precipitated** by parliamentary defeat, after three right-wing and far-right parties joined together to block his administration's emergency housing legislation.",
+    "Sánchez, widely known as an inveterate risk-taker whose political survival has frequently relied on bold gambles, calculated that opposition resistance to his housing overhauls would rally progressive voters. On Friday, he expressed unwavering confidence, declaring on Cadena Ser radio that he could not conceive of losing. However, political analysts note that while the ruling Spanish Socialist Workers' Party narrowed the gap in recent polling, the conservative People's Party maintained a slight lead of under three percentage points, leaving the outcome intensely contested.",
+    "The political crisis unfolded against a backdrop of deep economic contradictions. On paper, Spain's economy has outpaced many European peers, expanding at a rate exceeding 2 percent. Yet, these macroeconomic gains have failed to filter down to ordinary households, leaving real earnings largely **stagnant** amid soaring living expenses. Over the past decade, residential property prices escalated by nearly 80 percent, while wages grew by less than half that amount. This dynamic has left homeownership entirely out of reach for broad segments of the public.",
+    "Social unrest intensified dramatically in September following the high-profile eviction of María del Carmen Abascal, an 87-year-old Madrid resident displaced after an investment fund demanded a 230 percent rent increase. Her removal triggered nationwide demonstrations and forced the minority coalition government to craft sweeping measures. The proposed package sought to ban evictions through 2030 and enforce caps on temporary room rentals, but it was abruptly dismantled when the People's Party, the far-right Vox, and Catalan separatist Junts voted it down.",
+    "Observers warn that Sunday's outcome carries profound consequences for the European political landscape. For years, Spain stood as one of the continent's most resilient bastions of progressive governance. Should widespread frustration over living standards translate into conservative and far-right triumphs at the ballot box, the administration risks __**unraveling__**, fundamentally altering the nation's democratic trajectory."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Deadly School Blast in Eastern Afghanistan Kills 10",
+    "paragraphs": [
+     "A devastating explosion struck a combined primary and middle school in the eastern Afghan province of Kunar on Saturday morning, killing 10 people and injuring 110 others, predominantly children. Provincial authorities reported that the blast occurred around 10 am in the Andar Ser area near the provincial capital of Asadabad, causing rooftops and classroom walls to collapse.",
+     "Local officials, including Kunar information director Sami ul Haq Bayan, stated that the explosion appeared to stem from negligence at an adjacent commercial depot storing industrial explosives used by mining companies. Nearby residents and relatives rushed into the thick dust to pull trapped victims and teachers from the rubble, discovering children with severe injuries and school supplies strewn across damaged classrooms.",
+     "The United Nations children's agency, Unicef, expressed devastation over the heavy casualties and deployed humanitarian teams to deliver urgent medical care on the ground. Afghan interior ministry representatives confirmed that a comprehensive formal investigation into the depot operators remains under way."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "UK Pensions Department Shuts Online Services After Cyberattack",
+    "paragraphs": [
+     "The UK Department for Work and Pensions confirmed that an unauthorized digital intrusion late Thursday was a __deliberate__ cyberattack, prompting officials to disconnect multiple public portals as a **precautionary** safeguard. The disruption disabled online platforms for state pensions, Universal Credit, and disability payments, with several services remaining inaccessible through Saturday afternoon.",
+     "Government authorities affirmed that scheduled pension and welfare disbursements continued without interruption despite the digital outage, as standard contingency plans were triggered immediately. Investigators from the National Cyber Security Centre stated that there is currently no evidence indicating public personal data was compromised or stolen during the security breach.",
+     "The incident represents another entry in a **recurrent** wave of cyber disruptions targeting major British infrastructure and commercial enterprises. While independent data watchdogs monitor the recovery, Downing Street confirmed that the breach appears confined to the pensions agency, with broader inquiries into the perpetrators still continuing."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "DSI Probes Gambling-Linked Account Tied to Toy Claw Firm",
+    "paragraphs": [
+     "The Department of Special Investigation, Thailand's specialized law enforcement agency for complex crimes, is probing the corporate assets of a woman whose bank account was allegedly utilized for illegal online gambling operations. The suspect, identified as Pimpimon, was formerly employed as a convenience store clerk, while her husband worked as a motorcycle taxi driver.",
+     "According to __preliminary__ findings released by authorities, the woman opened a financial account and subsequently sold it to third parties in 2024. Investigators under former justice secretary Thanatrit uncovered that she holds a **disproportionate** major stake in Super Doll Co, a registered company with five million baht in capital that rents out toy claw machines.",
+     "Officials are now scrutinizing transactions between her bank account and the Gun Jompalang foundation to verify whether funds originated from donations or online gaming websites. Pimpimon is scheduled to provide official evidence to investigators on Monday as the inquiry expands."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Thailand Progresses Along OECD Accession Roadmap",
+    "paragraphs": [
+     "Prime Minister Anutin Charnvirakul announced on Saturday that Thailand has 24 evaluation steps remaining in its formal bid to join the Organisation for Economic Co-operation and Development. Speaking on his weekly broadcast, the premier confirmed that the country successfully completed its initial accession review earlier this month after aligning its regulatory policies with international frameworks.",
+     "The prime minister emphasized that entering the prominent group of developed economies is not merely about diplomatic prestige, but about implementing institutional reforms. These changes encompass improved public governance, heightened legislative transparency, and strict prohibitions against forced labor. Anutin commended career civil servants for their technical diligence, noting that external __scrutiny__ and asset seizures demonstrate steady anti-corruption enforcement.",
+     "Further policy guidance is expected before the end of the year, allowing several pending accession assessments to advance concurrently. State agencies have been instructed to preserve administrative momentum to protect the kingdom's institutional credibility."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Rethinking Operating Reserves for Volatile Business Cycles",
+   "paragraphs": [
+    "Managing organizational capital requires balancing short-term liquidity with forward-looking investments. In fluctuating markets, enterprise leaders frequently discover that traditional budgeting templates fail to absorb sudden cash shortfalls. Maintaining financial resilience demands a structural reassessment of operational expenses, moving beyond emergency reactions toward deliberate risk mitigation.",
+    "A primary challenge in corporate financial planning is the arbitrary **allocation** of cash buffers. Many operations rely on generalized savings formulas that overlook sector-specific risks, such as prolonged supplier delays or sharp increases in commercial borrowing rates. Conducting granular cash-flow audits enables management to identify essential operational overheads, separating fixed survival commitments from discretionary spending that can be paused without halting essential productivity.",
+    "Furthermore, liquidity preservation should never compromise operational __vitality__. Rather than abruptly freezing spending across every department, experienced managers adopt **pragmatic** cost controls that safeguard revenue-generating functions. Protecting research initiatives, essential technical staffing, and client support pipelines ensures that the company remains capable of executing commercial deliveries once external conditions stabilize.",
+    "Finally, treasury oversight thrives on cross-functional alignment. When finance teams communicate regular burn-rate scenarios clearly to project leads, department heads make informed purchasing decisions independently. By treating cash reserves as strategic insurance rather than idle surplus, businesses build durable defenses capable of sustaining sustained growth through shifting economic cycles."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Explaining a Billing Adjustment to a Client",
+   "situation": "A customer service representative needs to explain to a corporate client that an invoice was corrected to remove an accidental fee.",
+   "formal": "We have revised your current billing statement to remove the erroneous charge, and the corrected balance is now reflected in your portal.",
+   "neutral": "We updated your invoice to take off the incorrect fee, so your account balance is completely accurate now.",
+   "casual": "We fixed that billing error on your account and took off the extra charge, so you are all set.",
+   "useful_phrases": [
+    "We have revised your current billing statement to remove the erroneous charge.",
+    "The updated balance is now reflected in your account portal.",
+    "Please let us know if you would like us to review any further details."
+   ]
+  },
+  "trap": {
+   "title": "Confusing 'Bored' and 'Boring'",
+   "wrong": "The customer was very boring because the service took too long.",
+   "right": "The customer was very bored because the service took too long.",
+   "explanation": "In English, adjectives ending in '-ed' describe a personal feeling or emotion, while adjectives ending in '-ing' describe the person, thing, or situation causing that feeling. Thai speakers often mix these up because the Thai word 'เบื่อ' (bùea) is used for both concepts. Saying a customer is 'boring' accidentally insults them by suggesting their personality is dull, rather than explaining that they felt 'bored' due to the delay."
+  },
+  "word_bank": [
+   {
+    "word": "precipitated",
+    "pos": "verb",
+    "definition": "caused something to happen suddenly or sooner than expected",
+    "thai": "เร่งให้เกิดขึ้นเร็วขึ้น",
+    "collocations": [
+     "precipitate a crisis",
+     "precipitate a sudden collapse",
+     "precipitate rapid change"
+    ],
+    "example": "The high-risk political move was **precipitated** by parliamentary defeat, after three right-wing and far-right parties joined together to block his administration's emergency housing legislation."
+   },
+   {
+    "word": "stagnant",
+    "pos": "adjective",
+    "definition": "not growing, changing, or showing activity",
+    "thai": "นิ่งสนิท / ซบเซา",
+    "collocations": [
+     "stagnant economy",
+     "stagnant wages",
+     "remain stagnant"
+    ],
+    "example": "Yet, these macroeconomic gains have failed to filter down to ordinary households, leaving real earnings largely **stagnant** amid soaring living expenses."
+   },
+   {
+    "word": "unraveling",
+    "pos": "noun",
+    "definition": "the process of a system, plan, or structure failing or coming apart",
+    "thai": "การล่มสลาย / การคลี่คลายลง",
+    "collocations": [
+     "unraveling of a coalition",
+     "gradual unraveling",
+     "unraveling of a system"
+    ],
+    "example": "Should widespread frustration over living standards translate into conservative and far-right triumphs at the ballot box, the administration risks __**unraveling__**, fundamentally altering the nation's democratic trajectory."
+   },
+   {
+    "word": "precautionary",
+    "pos": "adjective",
+    "definition": "done in order to prevent possible danger or trouble",
+    "thai": "เพื่อการป้องกันไว้ก่อน",
+    "collocations": [
+     "precautionary measure",
+     "precautionary step",
+     "precautionary action"
+    ],
+    "example": "The UK Department for Work and Pensions confirmed that an unauthorized digital intrusion late Thursday was a __deliberate__ cyberattack, prompting officials to disconnect multiple public portals as a **precautionary** safeguard."
+   },
+   {
+    "word": "recurrent",
+    "pos": "adjective",
+    "definition": "happening repeatedly over time",
+    "thai": "เกิดขึ้นซ้ำๆ",
+    "collocations": [
+     "recurrent theme",
+     "recurrent issue",
+     "recurrent problem"
+    ],
+    "example": "The incident represents another entry in a **recurrent** wave of cyber disruptions targeting major British infrastructure and commercial enterprises."
+   },
+   {
+    "word": "disproportionate",
+    "pos": "adjective",
+    "definition": "too large or too small in relation to something else",
+    "thai": "ไม่ไม่ได้สัดส่วน / มากเกินไป",
+    "collocations": [
+     "disproportionate amount",
+     "disproportionate impact",
+     "disproportionate share"
+    ],
+    "example": "Investigators under former justice secretary Thanatrit uncovered that she holds a **disproportionate** major stake in Super Doll Co, a registered company with five million baht in capital that rents out toy claw machines."
+   },
+   {
+    "word": "allocation",
+    "pos": "noun",
+    "definition": "the process of giving out or sharing resources for a specific purpose",
+    "thai": "การจัดสรร",
+    "collocations": [
+     "resource allocation",
+     "budget allocation",
+     "efficient allocation"
+    ],
+    "example": "A primary challenge in corporate financial planning is the arbitrary **allocation** of cash buffers."
+   },
+   {
+    "word": "pragmatic",
+    "pos": "adjective",
+    "definition": "solving problems in a sensible, practical way based on real conditions",
+    "thai": "ที่เน้นการปฏิบัติจริง",
+    "collocations": [
+     "pragmatic approach",
+     "pragmatic solution",
+     "pragmatic decision"
+    ],
+    "example": "Rather than abruptly freezing spending across every department, experienced managers adopt **pragmatic** cost controls that safeguard revenue-generating functions."
+   },
+   {
+    "word": "preliminary",
+    "pos": "adjective",
+    "definition": "coming before the main event or final result; introductory",
+    "thai": "เบื้องต้น",
+    "collocations": [],
+    "example": "According to __preliminary__ findings released by authorities, the woman opened a financial account and subsequently sold it to third parties in 2024."
+   },
+   {
+    "word": "deliberate",
+    "pos": "adjective",
+    "definition": "done intentionally after careful thought",
+    "thai": "ที่เจตนา / จงใจ",
+    "collocations": [],
+    "example": "The UK Department for Work and Pensions confirmed that an unauthorized digital intrusion late Thursday was a __deliberate__ cyberattack, prompting officials to disconnect multiple public portals as a **precautionary** safeguard."
+   },
+   {
+    "word": "scrutiny",
+    "pos": "noun",
+    "definition": "careful and thorough examination of something",
+    "thai": "การตรวจสอบอย่างละเอียด",
+    "collocations": [],
+    "example": "Officials are now scrutinizing transactions between her bank account and the Gun Jompalang foundation to verify whether funds originated from donations or online gaming websites."
+   },
+   {
+    "word": "vitality",
+    "pos": "noun",
+    "definition": "the energy, strength, and ability to survive or succeed",
+    "thai": "ความมีชีวิตชีวา / พลังงาน",
+    "collocations": [],
+    "example": "Furthermore, liquidity preservation should never compromise operational __vitality__."
+   }
+  ],
+  "activity": {
+   "instructions": "Read each sentence carefully and use context clues to choose the option (a, b, or c) that best matches the meaning of the bold word.",
+   "items": [
+    "The sudden resignation of the chief executive **precipitated** a major restructuring of the company's executive board. (a) delayed unnecessarily (b) caused to happen suddenly (c) prevented from occurring",
+    "After three years without a pay increase or bonus, workers complained about their **stagnant** income. (a) rapidly growing (b) not changing or growing (c) completely unpredictable",
+    "Without clear communication between team leaders, the complex project began **unraveling** just weeks before the final deadline. (a) failing or falling apart (b) improving dramatically (c) expanding quickly",
+    "The IT team shut down the server as a **precautionary** step after detecting suspicious network activity. (a) done to prevent danger (b) highly expensive (c) temporary and useless",
+    "The software company released an update to fix a **recurrent** bug that caused crashes every Monday morning. (a) newly invented (b) happening repeatedly (c) completely harmless",
+    "Instead of panicking over minor losses, the financial director recommended a **pragmatic** strategy focused on steady growth. (a) practical and realistic (b) highly risky (c) overly complicated"
+   ],
+   "answers": [
+    "(b) caused to happen suddenly",
+    "(b) not changing or growing",
+    "(a) failing or falling apart",
+    "(a) done to prevent danger",
+    "(b) happening repeatedly",
+    "(a) practical and realistic"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "Spain votes in high-stakes snap election despite of housing crisis concerns.",
+    "corrected": "Spain votes in high-stakes snap election despite housing crisis concerns.",
+    "reason": "Use 'despite' without 'of' (or use 'in spite of')."
+   },
+   {
+    "sentence": "A deadly school blast in eastern Afghanistan has killed 10 people yesterday.",
+    "corrected": "A deadly school blast in eastern Afghanistan killed 10 people yesterday.",
+    "reason": "Use simple past, not present perfect, with specific past time 'yesterday'."
+   },
+   {
+    "sentence": "UK Pensions Department shuts online services due to a recurrent cybersecurity attack.",
+    "corrected": "UK Pensions Department shuts online services due to a recurrent cyberattack.",
+    "reason": "The correct compound noun is 'cyberattack', not 'cybersecurity attack'."
+   },
+   {
+    "sentence": "DSI probes gambling-linked account that spends disproportionate money on toy claw firm.",
+    "corrected": "DSI probes gambling-linked account that spends a disproportionate amount of money on toy claw firm.",
+    "reason": "Use 'a disproportionate amount of' before uncountable nouns like 'money'."
+   },
+   {
+    "sentence": "Thailand progresses along OECD accession roadmap by adopting pragmatic policies.",
+    "corrected": "Thailand progresses along the OECD accession roadmap by adopting pragmatic policies.",
+    "reason": "Missing definite article 'the' before a specific noun phrase ('the OECD accession roadmap')."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Navigating office life in French-speaking environments requires clear, polite professional phrases. Here are essential terms commonly used at work.",
+   "phrases": [
+    {
+     "phrase": "ordre du jour",
+     "pronunciation": "or-druh dyoo zhoor",
+     "meaning": "meeting agenda"
+    },
+    {
+     "phrase": "compte rendu",
+     "pronunciation": "kohnt rahn-dyoo",
+     "meaning": "meeting minutes or summary report"
+    },
+    {
+     "phrase": "à bientôt",
+     "pronunciation": "ah byan-toh",
+     "meaning": "see you soon (common professional sign-off)"
+    }
+   ],
+   "root": {
+    "root": "travail",
+    "meaning": "work, labor (from Vulgar Latin tripalium)",
+    "english_words": "travel, travail",
+    "note": "English borrowed 'travel' from Old French 'travailler' (to toil or journey), showing how physical labor evolved into modern trip-taking."
+   },
+   "borrowed": {
+    "word": "bureau",
+    "note": "Originally referring to a coarse woolen cloth covering a desk, French 'bureau' came to mean the desk itself, then the entire office room."
+   },
+   "curious": {
+    "word": "métro-boulot-dodo",
+    "pronunciation": "may-troh boo-loh doh-doh",
+    "meaning": "the daily commute-work-sleep routine",
+    "note": "This famous French rhyming phrase captures the monotonous cycle of urban working life."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 390,
+  "world_1": 159,
+  "world_2": 146,
+  "thailand_1": 149,
+  "thailand_2": 147,
+  "feature": 207,
+  "real_english": 217,
+  "language_lab": 245,
+  "other_language": 119,
+  "word_bank": 474,
+  "total": 2449
+ },
+ "notes": [
+  "★ words repeated within 30 days: allocation",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 390 words (target 470–510)",
+  "feature: 207 words (target 310–370)",
+  "real_english: 217 words (target 260–320)",
+  "other_language: 119 words (target 140–190)",
+  "sentences over 35 words: cover.paragraphs[0] (42 words); cover.paragraphs[1] (36 words)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok"
+ ],
+ "fallback_used": false
+}
