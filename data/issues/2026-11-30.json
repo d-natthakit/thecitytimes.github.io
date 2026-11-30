@@ -1,0 +1,912 @@
+{
+ "plan": {
+  "date": "2026-11-30",
+  "date_long": "Monday, 30 November 2026",
+  "weekday": "Mon",
+  "issue_no": 32,
+  "language": "Italian",
+  "phrase_theme": "at work",
+  "feature": "Health & Wellbeing",
+  "opinion": "say_it_better",
+  "setting": "workplace email",
+  "activity": "Collocation match",
+  "trap": "Articles (a / an / the)",
+  "avoid_star_words": [
+   "accessible",
+   "adulterant",
+   "adversary",
+   "advocacy",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "architecture",
+   "arsenal",
+   "assessment",
+   "attributed",
+   "autonomous",
+   "bilateral",
+   "bipartisan",
+   "breaching",
+   "bureaucratic",
+   "burgeoning",
+   "candidacy",
+   "capitalizing",
+   "circumvent",
+   "clarification",
+   "coercion",
+   "cognitive",
+   "collaborate",
+   "commence",
+   "commendation",
+   "compelling",
+   "compensate",
+   "compostable",
+   "concessions",
+   "conducive",
+   "consecutive",
+   "consensus",
+   "contentious",
+   "coordinated",
+   "cordial",
+   "counterintelligence",
+   "counterpart",
+   "crackdown",
+   "credible",
+   "culinary",
+   "culmination",
+   "culpability",
+   "curate",
+   "curb",
+   "deadlock",
+   "defied",
+   "deliberate",
+   "deploy",
+   "designated",
+   "deterrence",
+   "detonate",
+   "dilapidated",
+   "discrepancy",
+   "disenfranchise",
+   "dislodge",
+   "disparity",
+   "disperse",
+   "disproportionate",
+   "disruption",
+   "divergent",
+   "diversify",
+   "empower",
+   "encroachment",
+   "engulfed",
+   "escalate",
+   "escalating",
+   "evacuate",
+   "evade",
+   "expertise",
+   "extinction",
+   "extradition",
+   "extramarital",
+   "facilitate",
+   "fall behind",
+   "feasibility",
+   "fluctuations",
+   "forfeit",
+   "foster",
+   "framework",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "groomed",
+   "grounded",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "impasse",
+   "impediments",
+   "improvise",
+   "inaugural",
+   "incentives",
+   "incorporate",
+   "indictment",
+   "inevitable",
+   "informant",
+   "infringes",
+   "ingested",
+   "integrate",
+   "interim",
+   "intermediary",
+   "intermittent",
+   "intervention",
+   "interventions",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "listing",
+   "literacy",
+   "logistics",
+   "look into",
+   "malfunction",
+   "mandate",
+   "mayhem",
+   "mindset",
+   "misconduct",
+   "misogyny",
+   "mitigate",
+   "monetize",
+   "monopoly",
+   "navigate",
+   "negligent",
+   "nuanced",
+   "occupancy",
+   "omnichannel",
+   "opt for",
+   "optimum",
+   "outperform",
+   "overreliance",
+   "oversight",
+   "pivotal",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "preservation",
+   "proactive",
+   "promptly",
+   "proportionately",
+   "proscription",
+   "recap",
+   "reciprocal",
+   "rectify",
+   "recurrent",
+   "reinstate",
+   "relieve",
+   "relinquish",
+   "repercussions",
+   "resilient",
+   "resolution",
+   "retaliation",
+   "sabotage",
+   "salvage",
+   "sanctuary",
+   "scavenge",
+   "scenarios",
+   "scrutiny",
+   "secular",
+   "sedentary",
+   "settlement",
+   "slashed",
+   "slashing",
+   "solemn",
+   "solidarity",
+   "sovereignty",
+   "spearhead",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "stamina",
+   "straying",
+   "streamline",
+   "stunning",
+   "subsidize",
+   "substantive",
+   "suspended",
+   "sustainable",
+   "tailored",
+   "tangible",
+   "tolerance",
+   "transactional",
+   "transparency",
+   "turnaround",
+   "turnover",
+   "unaccounted for",
+   "unambiguous",
+   "unanimously",
+   "undergoes",
+   "unlawful",
+   "unpopulated",
+   "unprecedented",
+   "unravel",
+   "unraveling",
+   "unrest",
+   "unsubstantiated",
+   "unsustainable",
+   "unveil",
+   "uphold",
+   "verdict",
+   "vitality",
+   "vulnerable",
+   "warrant"
+  ],
+  "review_pool": [
+   {
+    "word": "precipitated",
+    "taught_date": "2026-11-29",
+    "days_ago": 1
+   },
+   {
+    "word": "stagnant",
+    "taught_date": "2026-11-29",
+    "days_ago": 1
+   },
+   {
+    "word": "unraveling",
+    "taught_date": "2026-11-29",
+    "days_ago": 1
+   },
+   {
+    "word": "precautionary",
+    "taught_date": "2026-11-29",
+    "days_ago": 1
+   },
+   {
+    "word": "recurrent",
+    "taught_date": "2026-11-29",
+    "days_ago": 1
+   },
+   {
+    "word": "disproportionate",
+    "taught_date": "2026-11-29",
+    "days_ago": 1
+   },
+   {
+    "word": "allocation",
+    "taught_date": "2026-11-29",
+    "days_ago": 1
+   },
+   {
+    "word": "pragmatic",
+    "taught_date": "2026-11-29",
+    "days_ago": 1
+   },
+   {
+    "word": "unlawful",
+    "taught_date": "2026-11-27",
+    "days_ago": 3
+   },
+   {
+    "word": "sabotage",
+    "taught_date": "2026-11-27",
+    "days_ago": 3
+   },
+   {
+    "word": "literacy",
+    "taught_date": "2026-11-27",
+    "days_ago": 3
+   },
+   {
+    "word": "consecutive",
+    "taught_date": "2026-11-27",
+    "days_ago": 3
+   },
+   {
+    "word": "hygiene",
+    "taught_date": "2026-11-27",
+    "days_ago": 3
+   },
+   {
+    "word": "proactive",
+    "taught_date": "2026-11-27",
+    "days_ago": 3
+   },
+   {
+    "word": "breaching",
+    "taught_date": "2026-11-27",
+    "days_ago": 3
+   },
+   {
+    "word": "hospitality",
+    "taught_date": "2026-11-27",
+    "days_ago": 3
+   },
+   {
+    "word": "culmination",
+    "taught_date": "2026-11-23",
+    "days_ago": 7
+   },
+   {
+    "word": "deadlock",
+    "taught_date": "2026-11-23",
+    "days_ago": 7
+   },
+   {
+    "word": "divergent",
+    "taught_date": "2026-11-23",
+    "days_ago": 7
+   },
+   {
+    "word": "stalemate",
+    "taught_date": "2026-11-23",
+    "days_ago": 7
+   },
+   {
+    "word": "escalate",
+    "taught_date": "2026-11-23",
+    "days_ago": 7
+   },
+   {
+    "word": "relinquish",
+    "taught_date": "2026-11-23",
+    "days_ago": 7
+   },
+   {
+    "word": "disparity",
+    "taught_date": "2026-11-23",
+    "days_ago": 7
+   },
+   {
+    "word": "unravel",
+    "taught_date": "2026-11-23",
+    "days_ago": 7
+   },
+   {
+    "word": "extramarital",
+    "taught_date": "2026-11-09",
+    "days_ago": 21
+   },
+   {
+    "word": "bipartisan",
+    "taught_date": "2026-11-09",
+    "days_ago": 21
+   },
+   {
+    "word": "negligent",
+    "taught_date": "2026-11-09",
+    "days_ago": 21
+   },
+   {
+    "word": "slashed",
+    "taught_date": "2026-11-09",
+    "days_ago": 21
+   },
+   {
+    "word": "tolerance",
+    "taught_date": "2026-11-09",
+    "days_ago": 21
+   },
+   {
+    "word": "proportionately",
+    "taught_date": "2026-11-09",
+    "days_ago": 21
+   },
+   {
+    "word": "sedentary",
+    "taught_date": "2026-11-09",
+    "days_ago": 21
+   },
+   {
+    "word": "vitality",
+    "taught_date": "2026-11-09",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'",
+   "Equipment is Uncountable",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Prepositions: 'Depend On' vs. 'Depend With'",
+   "Articles (a / an / the): Omitting Necessary Articles Before Specific Documents",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Questions",
+   "Direct Translation: 'Eat Water' for Drinking",
+   "Using 'Garbage' or 'Waste' as a Countable Noun",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Incorrect Preposition After 'Arrive'",
+   "Articles (a / an / the): Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Price' and 'Prize'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Alcohol'",
+   "Using 'Garbage' as a Countable Noun",
+   "Using 'Since' Instead of 'For' to Express Duration",
+   "Incorrect Preposition After 'Discuss'",
+   "Missing 'The' with Superlative Adjectives"
+  ],
+  "recent_opinions": [
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation",
+   "Should households switch to smart home automation for residential energy management?",
+   "Summarizing Key Points Before Ending a Team Call",
+   "Should software development teams ban automated code generators for junior developers?",
+   "Clarifying a Task Deadline via Workplace Email",
+   "Handling a Customer's Urgent Order Change",
+   "Should teams require members to turn cameras on during routine virtual meetings?",
+   "Joining a Group Meal at a Casual Social Event",
+   "Should urban residential communities switch entirely to mandatory neighborhood composting hubs?",
+   "Proposing an Action Item in a Project Call",
+   "Should working professionals completely disconnect from work communication channels during their annual leave?",
+   "Requesting Additional Time for a Project Deliverable",
+   "Resolving a Pricing Error at Checkout",
+   "Should digital remote workers adopt the local timezone of their host country?",
+   "Politely Declining an Order at a Group Dinner",
+   "Should households switch completely from individual garbage bins to communal neighborhood recycling hubs?",
+   "Proposing a Schedule Change in a Virtual Meeting",
+   "Should tech companies replace human software testers entirely with automated AI testing tools?",
+   "Updating a Manager on Project Delays"
+  ],
+  "recent_features": [
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence",
+   "Transforming Your Living Space to Support Mental Well-Being",
+   "How Modern Film Scoring Shapes Storytelling Behind the Scenes",
+   "Building Digital Resilience in an Interconnected World",
+   "Nurturing Mental Recovery During Demanding Career Seasons",
+   "Mastering Effective Service Delivery and Customer Communication",
+   "Connecting Beyond Screens: Building Real Cultural Empathy in the Digital Age",
+   "Navigating Local Food Markets Abroad with Confidence and Ease",
+   "Building an Eco-Friendly Home: Simple Choices for Daily Impact",
+   "The Evolving World of Voice Acting in Video Games and Animation",
+   "The Hidden Energy Costs of Our Connected World",
+   "Recharging the Desk-Bound Professional: Small Shifts for Daily Energy",
+   "The Hidden Cost of Price Inconsistencies at Retail Checkouts",
+   "Digital Nomads: Navigating Cultural Differences in a Hyper-Connected World",
+   "Navigating Group Dining Across Cultures with Confidence",
+   "Creating Sustainable Energy Habits inside the Modern Workplace",
+   "Behind the Scenes: How Modern Sound Design Shapes Cinema",
+   "Bridging the Digital Divide with Open-Source Tech",
+   "Nourishing Body and Mind: Strategic Nutrition for Busy Professionals"
+  ],
+  "recent_language_notes": [
+   "hospes",
+   "reception",
+   "abbiocco",
+   "via",
+   "piazza",
+   "vicolo",
+   "ducere",
+   "gondola",
+   "struscio",
+   "merx",
+   "fresco",
+   "Mercatino",
+   "gustus",
+   "al dente",
+   "scarpetta",
+   "espresso",
+   "barista",
+   "pausa",
+   "parlare",
+   "cappuccino",
+   "magari"
+  ],
+  "recent_news_titles": [
+   "Will Spain vote in the right wing for the first time in 50 years?",
+   "Spain to vote in election that could put far right in power for first time since Franco",
+   "School explosion in eastern Afghanistan kills 10 and wounds 110",
+   "UK pensions department confirms cyberattack",
+   "DSI probes gambling-linked account holder's business links",
+   "Thailand has 24 steps left to join OECD",
+   "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
+   "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
+   "US disables ship attempting to breach Iran blockade",
+   "US disables ship in Gulf of Oman under Iran blockade",
+   "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "Big C owner to shutter 12 subpar locations",
+   "Pulmonary disease fight stepped up",
+   "Egypt detains driver over Cairo fuel tanker fire that killed 31",
+   "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
+   "Fifa confirms cyber-attack exposed ‘personal and business information’",
+   "Russia-Ukraine war extends to the Baltic and the Mediterranean",
+   "Akaranan joins LINE Thailand to tackle online bullying against children on OpenChat",
+   "Generali devises plan to achieve top 3 status in Thailand"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "Al Jazeera",
+   "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+   "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "The Guardian",
+   "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+   "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "BBC News",
+   "title": "Switzerland votes to ease strict arms export rules",
+   "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "The Guardian",
+   "title": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+   "url": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Bangkok Post Business",
+   "title": "Regulator tightens controls for drones, humanoid robots",
+   "url": "https://www.bangkokpost.com/business/general/3363534/regulator-tightens-controls-for-drones-humanoid-robots",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "Cannabis control bill clears review, moves forward",
+   "url": "https://www.bangkokpost.com/thailand/general/3363346/cannabis-control-bill-clears-review-moves-forward",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "take steps",
+   "paramount",
+   "vigilant",
+   "standoff",
+   "unravels",
+   "divert",
+   "compromise",
+   "underpin"
+  ],
+  "recycled_words": [
+   "precautionary",
+   "sedentary",
+   "literacy"
+  ],
+  "cover": {
+   "headline": "Eisenkot Rejects Unity Coalition Offer as Deadline Nears",
+   "paragraphs": [
+    "Israeli opposition leader Gadi Eisenkot has distance himself from forming a joint administration with caretaker Prime Minister Benjamin Netanyahu. The decision follows direct discussions aimed at resolving a political **standoff** that has left the nation without a stable government since elections in October. The former army chief appears committed to forming a coalition with his existing partners rather than sharing power with the ruling party.",
+    "The two leaders conducted a two-hour meeting in Tel Aviv on Sunday morning. A joint statement described the talks as businesslike, noting that both sides sought to bridge their substantial political differences. However, representatives from Eisenkot’s centrist party confirmed that no further meetings are scheduled, indicating that the attempt to negotiate a shared government has ended.",
+    "Netanyahu had offered a **compromise** on Saturday, proposing to **relinquish** his claim to the top position initially. Under his proposal, Eisenkot would serve as prime minister first in a rotation agreement, while Netanyahu would take the role of alternate prime minister. Netanyahu argued that national security threats justified setting aside the standard principle that the largest party in parliament should lead.",
+    "Eisenkot questioned the sincerity of the proposal, suggesting that Netanyahu was deliberately prolonging negotiations to force another election. Such a move would allow Netanyahu to remain caretaker prime minister indefinitely. Eisenkot reiterated that his focus remains on securing a majority government alongside his current four-party opposition bloc.",
+    "The task of building a ruling coalition remains complex. Neither Netanyahu's group nor Eisenkot's bloc secured an outright majority in the 120-member parliament during the recent elections. Efforts to build a broader coalition are hampered by deep divisions regarding the potential inclusion of parties representing Palestinian citizens of Israel, as well as debates over mandatory military service for ultra-Orthodox men.",
+    "Eisenkot faces an official deadline of December 6 to present a viable government to parliament. He has stated that he will not request a standard two-week extension. Unless a sudden compromise **underpin**s a new agreement, the country faces continued political uncertainty."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Swiss Voters Approve Easing Strict Arms Export Restrictions",
+    "paragraphs": [
+     "Voters in Switzerland have approved a proposal to loosen the nation's traditional restrictions on arms exports. Official results showed that 54.3 percent of voters supported the reform, while 45.7 percent opposed it. The decision follows a referendum organized by left-wing political groups and non-governmental organizations who argued the change threatened national neutrality.",
+     "The newly approved measures allow Swiss companies to sell military equipment to 36 designated Western nations, even if those countries are currently involved in armed conflicts. Buyers will no longer need to seek permission from Swiss authorities to transfer previously purchased weapons to third countries. Supporter groups argued the reform was necessary to keep the domestic defense industry competitive after exports dropped significantly.",
+     "The change will not apply to the conflict between Russia and Ukraine. Exports to Ukraine remain prohibited under existing neutrality laws, and Russia remains under a total arms embargo. Opposition groups expressed concern that the vote increases the risk of Swiss weapons entering regions where international law is violated."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Concertgoer Hospitalized After Falling From Balcony in Melbourne",
+    "paragraphs": [
+     "A spectator suffered serious injuries after falling from a balcony during a concert at Marvel Stadium in Melbourne. Emergency services responded to the venue late Saturday night following reports that a attendee had fallen several meters onto seating sections below. Paramedics treated the woman at the scene before transferring her to a local hospital.",
+     "Witnesses reported that the fan lost her balance after climbing onto a balcony railing to take a photograph with a friend. People in the surrounding audience had shouted at the pair to climb down moments before the incident occurred. Authorities confirmed the woman sustained upper and lower body injuries, though her condition has since stabilized.",
+     "The incident occurred near the conclusion of the second show in a planned four-night residency at the stadium. The artist is scheduled to complete two additional performances in Melbourne before continuing the international tour in Sydney next month."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Regulator Moves to Introduce New Rules for Drones and Humanoids",
+    "paragraphs": [
+     "The National Broadcasting and Telecommunications Commission, Thailand's primary communications regulator, is preparing comprehensive rules to manage the expanding use of uncrewed aircraft and advanced robots. Officials noted that the rapidly growing commercial use of drones requires a formal legal framework to prevent signal interference and enhance public safety across the country.",
+     "The proposed rules cover radio frequency allocations, device registration, and operational tracking for both remote-controlled drones and humanoid robots. A major regulatory challenge involves managing high volumes of low-altitude aircraft sharing the same airspace. The commission plans to establish a centralized national registry, known as the Thai Drone Library, to track device ownership and safeguard sensitive geographic data.",
+     "The initiative follows security intelligence regarding non-standard radio frequencies used by specialized drones along national borders. While existing telecommunication networks cover most of the country, urban signal gaps could cause operators to lose control of automated devices. The regulator expects to finalize the legal guidelines by 2027."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Cannabis Control Draft Clears Legal Review by Council of State",
+    "paragraphs": [
+     "A proposed law that restricts the use of cannabis strictly to medical and health applications has passed legal review by the Council of State, an advisory body that examines draft legislation. The bill will now be forwarded to the cabinet for formal acknowledgment before proceeding to parliament for consideration.",
+     "The legislative framework establishes strict licensing requirements across the entire sector, including cultivation, processing, importation, and distribution. Oversights committees will enforce the rules to stop recreational use and prevent underage exposure. Officials explained that clear regulations are necessary to restore public confidence after previous policy changes created legal loopholes and confusion.",
+     "Health authorities conducted public consultations and regulatory assessments to update the draft before submitting it for legal review. Under the proposed system, businesses must obtain official permits and comply with strict health guidelines. The law aims to protect public health while preserving the legitimate medical applications of the plant."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "paragraphs": [
+    "Modern working environments often place constant demands on professionals, making physical and emotional fatigue a **recurrent** challenge. Long hours in front of screens and continuous digital connectivity can quietly drain personal energy reserves. When daily exhaustion is ignored, work quality drops and professional growth **unravels** over time.",
+    "Protecting daily well-being requires a **pragmatic** approach to managing personal resources rather than relying on occasional weekend rest. Professionals must **take steps** to set clear boundaries around their working hours. Creating a distinct physical or mental separation between professional duties and private life is **paramount** to long-term sustainability.",
+    "Incorporating brief periods of physical activity throughout the workday can significantly improve vitality. Long hours of __sedentary__ desk work contribute to both physical stiffness and mental fatigue. Simple habit changes, such as walking during phone calls or taking short breaks away from screens, help restore focus and prevent cognitive exhaustion.",
+    "Digital habits also require periodic adjustments. Continuous notification alerts constantly **divert** attention, forcing the brain to switch tasks repeatedly. Taking __precautionary__ measures, such as scheduling specific blocks of time to check email rather than responding immediately, reduces stress and helps maintain deep concentration on essential projects.",
+    "Finally, developing health __literacy__ involves recognizing the early signs of exhaustion before severe burnout occurs. Individuals should remain **vigilant** regarding changes in sleep quality, mood, and daily motivation. Taking proactive control of one's routine ensures that professional dedication does not compromise personal well-being."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Requesting a Deadline Extension for a Workplace Project",
+   "situation": "You need to email your manager to request two extra days to complete a complex report because key data arrived late.",
+   "formal": "I am writing to respectfully request an extension on the project deadline. Due to a delay in receiving the required data, I would appreciate two additional days to complete the report thoroughly.",
+   "neutral": "I would like to ask if we can push back the deadline by two days. The necessary data arrived later than expected, so I need extra time to finish the report accurately.",
+   "casual": "Can we extend the deadline by two days? The data came in late, so I just need a bit more time to wrap up the report.",
+   "useful_phrases": [
+    "request an extension on the project deadline",
+    "push back the deadline by two days",
+    "need extra time to finish the report"
+   ]
+  },
+  "trap": {
+   "title": "Omitting 'The' Before Specific Workplace Reports",
+   "wrong": "I need two extra days to finish report.",
+   "right": "I need two extra days to finish the report.",
+   "explanation": "Thai speakers often omit 'the' because the Thai language does not use definite articles like 'รายงาน' (rai-ngan). In English, when referring to a specific, singular countable noun that both the writer and reader know about, you must include 'the'."
+  },
+  "word_bank": [
+   {
+    "word": "take steps",
+    "pos": "verb phrase",
+    "definition": "to take action in order to achieve a particular result or solve a problem",
+    "thai": "ดำเนินการ, ดำเนินมาตรการ",
+    "collocations": [
+     "take steps to ensure",
+     "take steps toward",
+     "take immediate steps"
+    ],
+    "example": "Professionals must **take steps** to set clear boundaries around their working hours."
+   },
+   {
+    "word": "paramount",
+    "pos": "adjective",
+    "definition": "more important than anything else",
+    "thai": "สำคัญที่สุด, มีความสำคัญยิ่ง",
+    "collocations": [
+     "of paramount importance",
+     "remain paramount",
+     "paramount consideration"
+    ],
+    "example": "Creating a distinct physical or mental separation between professional duties and private life is **paramount** to long-term sustainability."
+   },
+   {
+    "word": "vigilant",
+    "pos": "adjective",
+    "definition": "carefully watching for possible danger or difficulties",
+    "thai": "ระมัดระวัง, เฝ้าระวัง",
+    "collocations": [
+     "remain vigilant",
+     "stay vigilant",
+     "vigilant eye"
+    ],
+    "example": "Individuals should remain **vigilant** regarding changes in sleep quality, mood, and daily motivation."
+   },
+   {
+    "word": "standoff",
+    "pos": "noun",
+    "definition": "a situation in which agreement or progress between opposing sides seems impossible",
+    "thai": "การคุมเชิงกัน, ภาวะหยุดชะงัก",
+    "collocations": [
+     "political standoff",
+     "resolve a standoff",
+     "end the standoff"
+    ],
+    "example": "The decision follows direct discussions aimed at resolving a political **standoff** that has left the nation without a stable government since elections in October."
+   },
+   {
+    "word": "unravels",
+    "pos": "verb",
+    "definition": "fails or begins to fall apart completely",
+    "thai": "คลี่คลายลง, พังทลาย, ล้มเหลว",
+    "collocations": [
+     "plan unravels",
+     "deal unravels",
+     "slowly unravels"
+    ],
+    "example": "When daily exhaustion is ignored, work quality drops and professional growth **unravels** over time."
+   },
+   {
+    "word": "divert",
+    "pos": "verb",
+    "definition": "to cause someone or something to change direction or turn attention elsewhere",
+    "thai": "เบี่ยงเบน, หันเห",
+    "collocations": [
+     "divert attention",
+     "divert resources",
+     "divert traffic"
+    ],
+    "example": "Continuous notification alerts constantly **divert** attention, forcing the brain to switch tasks repeatedly."
+   },
+   {
+    "word": "compromise",
+    "pos": "noun",
+    "definition": "an agreement reached when each side lowers its demands",
+    "thai": "การประนีประนอม",
+    "collocations": [
+     "reach a compromise",
+     "offer a compromise",
+     "acceptable compromise"
+    ],
+    "example": "Netanyahu had offered a **compromise** on Saturday, proposing to **relinquish** his claim to the top position initially."
+   },
+   {
+    "word": "underpin",
+    "pos": "verb",
+    "definition": "to support, strengthen, or form the basic structure of something",
+    "thai": "สนับสนุน, เป็นรากฐานให้",
+    "collocations": [
+     "underpin growth",
+     "underpin success",
+     "underpin the economy"
+    ],
+    "example": "Unless a sudden compromise **underpin**s a new agreement, the country faces continued political uncertainty."
+   },
+   {
+    "word": "precautionary",
+    "pos": "adjective",
+    "definition": "done in order to prevent something dangerous or unpleasant from happening",
+    "thai": "ซึ่งป้องกันไว้ก่อน",
+    "collocations": [],
+    "example": "Taking __precautionary__ measures, such as scheduling specific blocks of time to check email rather than responding immediately, reduces stress and helps maintain deep concentration on essential projects."
+   },
+   {
+    "word": "sedentary",
+    "pos": "adjective",
+    "definition": "involving little physical exercise and a lot of sitting",
+    "thai": "ที่ต้องนั่งอยู่กับที่",
+    "collocations": [],
+    "example": "Long hours of __sedentary__ desk work contribute to both physical stiffness and mental fatigue."
+   },
+   {
+    "word": "literacy",
+    "pos": "noun",
+    "definition": "knowledge or competence in a specific area",
+    "thai": "ความรู้ความเข้าใจในเรื่องเฉพาะด้าน",
+    "collocations": [],
+    "example": "Finally, developing health __literacy__ involves recognizing the early signs of exhaustion before severe burnout occurs."
+   }
+  ],
+  "activity": {
+   "instructions": "Match each word on the left (1–6) with its natural collocation partner on the right (A–F): A) attention B) steps C) importance D) standoff E) growth F) compromise.",
+   "items": [
+    "1. take — ?",
+    "2. paramount — ?",
+    "3. political — ?",
+    "4. divert — ?",
+    "5. reach a — ?",
+    "6. underpin — ?"
+   ],
+   "answers": [
+    "1. B (take steps)",
+    "2. C (paramount importance)",
+    "3. D (political standoff)",
+    "4. A (divert attention)",
+    "5. F (reach a compromise)",
+    "6. E (underpin growth)"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "Eisenkot rejects the offer because maintaining political independence is remaining vigilant for his party.",
+    "corrected": "Eisenkot rejects the offer because maintaining political independence remains paramount for his party.",
+    "reason": "Wrong word choice: 'paramount' means highest priority, whereas 'vigilant' means watchful."
+   },
+   {
+    "sentence": "If the proposed agreement unravels, officials will need to take steps to prevent total collapse.",
+    "corrected": "If the proposed agreement unravels, officials will need to take steps to prevent a total collapse.",
+    "reason": "Missing article: singular countable noun 'collapse' needs an article."
+   },
+   {
+    "sentence": "Swiss voters approved easing arms exports, hoping to underpin defense industry growth.",
+    "corrected": "Swiss voters approved easing arms export restrictions, hoping to underpin defense industry growth.",
+    "reason": "Incomplete collocation: 'arms export restrictions' is the full noun phrase from the news."
+   },
+   {
+    "sentence": "The concertgoer fell off the balcony because he did not pay attention to precautionary signs.",
+    "corrected": "The concertgoer fell from the balcony because he did not pay attention to precautionary signs.",
+    "reason": "Incorrect preposition: 'fall from' is the correct standard preposition for high structures."
+   },
+   {
+    "sentence": "Regulators move to introduce new rules so daily operations do not unravels into chaos.",
+    "corrected": "Regulators move to introduce new rules so daily operations do not unravel into chaos.",
+    "reason": "Grammar error: plural subject 'operations' with auxiliary 'do not' requires the base verb 'unravel'."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Italian office culture balances hard work with professional politeness and effective team collaboration.",
+   "phrases": [
+    {
+     "phrase": "Buon lavoro",
+     "pronunciation": "bwon lah-VOH-roh",
+     "meaning": "Have a good workday (wishing someone productive work)"
+    },
+    {
+     "phrase": "Riunione",
+     "pronunciation": "ree-oo-NYOH-neh",
+     "meaning": "Business meeting"
+    },
+    {
+     "phrase": "Scadenza",
+     "pronunciation": "skah-DENT-sah",
+     "meaning": "Deadline"
+    }
+   ],
+   "root": {
+    "root": "labor",
+    "meaning": "work",
+    "english_words": "labor, collaborate, elaborate",
+    "note": "This Latin root gave Italian words like 'lavoro' (work) and entered English to describe effort and team cooperation."
+   },
+   "borrowed": {
+    "word": "agenda",
+    "note": "Borrowed into English via Latin and Italian, it originally meant 'things to be done' and now refers to a meeting plan."
+   },
+   "curious": {
+    "word": "pendolare",
+    "pronunciation": "pen-doh-LAH-reh",
+    "meaning": "commuter",
+    "note": "This word comes from 'pendolo' (pendulum), describing a worker who swings back and forth daily between home and office."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 330,
+  "world_1": 164,
+  "world_2": 147,
+  "thailand_1": 156,
+  "thailand_2": 149,
+  "feature": 234,
+  "real_english": 202,
+  "language_lab": 123,
+  "other_language": 99,
+  "word_bank": 385,
+  "total": 2207
+ },
+ "notes": [
+  "dropped 'recurrent' from recycled_words: it does not appear in the articles",
+  "★ words appear in only 2 parts of the issue (target 4+)",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 330 words (target 470–510)",
+  "feature: 234 words (target 310–370)",
+  "real_english: 202 words (target 260–320)",
+  "language_lab: 123 words (target 150–260)",
+  "other_language: 99 words (target 140–190)",
+  "whole issue: 2207 words (target 2300–2700)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: no answer within 240s",
+  "gemini-3.6-flash: ok",
+  "gemini-3.8-flash: no answer within 240s",
+  "gemini-3.6-flash: ok"
+ ],
+ "fallback_used": false
+}
