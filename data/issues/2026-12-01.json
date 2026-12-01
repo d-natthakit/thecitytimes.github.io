@@ -1,0 +1,943 @@
+{
+ "plan": {
+  "date": "2026-12-01",
+  "date_long": "Tuesday, 1 December 2026",
+  "weekday": "Tue",
+  "issue_no": 33,
+  "language": "German",
+  "phrase_theme": "making plans",
+  "feature": "Tech & Science",
+  "opinion": "two_takes",
+  "setting": "",
+  "activity": "Gap fill",
+  "trap": "Prepositions",
+  "avoid_star_words": [
+   "accessible",
+   "adulterant",
+   "adversary",
+   "advocacy",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "architecture",
+   "arsenal",
+   "assessment",
+   "autonomous",
+   "bilateral",
+   "bipartisan",
+   "breaching",
+   "bureaucratic",
+   "burgeoning",
+   "candidacy",
+   "capitalizing",
+   "circumvent",
+   "clarification",
+   "coercion",
+   "cognitive",
+   "collaborate",
+   "commence",
+   "commendation",
+   "compensate",
+   "compostable",
+   "compromise",
+   "concessions",
+   "conducive",
+   "consecutive",
+   "consensus",
+   "contentious",
+   "coordinated",
+   "cordial",
+   "counterintelligence",
+   "counterpart",
+   "crackdown",
+   "credible",
+   "culinary",
+   "culmination",
+   "culpability",
+   "curb",
+   "deadlock",
+   "defied",
+   "deliberate",
+   "deploy",
+   "deterrence",
+   "detonate",
+   "dilapidated",
+   "discrepancy",
+   "disenfranchise",
+   "dislodge",
+   "disparity",
+   "disperse",
+   "disproportionate",
+   "disruption",
+   "divergent",
+   "diversify",
+   "divert",
+   "empower",
+   "encroachment",
+   "engulfed",
+   "escalate",
+   "escalating",
+   "evacuate",
+   "evade",
+   "expertise",
+   "extinction",
+   "extradition",
+   "extramarital",
+   "facilitate",
+   "fall behind",
+   "feasibility",
+   "fluctuations",
+   "forfeit",
+   "foster",
+   "framework",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "groomed",
+   "grounded",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "impasse",
+   "impediments",
+   "improvise",
+   "inaugural",
+   "incentives",
+   "incorporate",
+   "indictment",
+   "inevitable",
+   "informant",
+   "infringes",
+   "ingested",
+   "integrate",
+   "interim",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "listing",
+   "literacy",
+   "logistics",
+   "look into",
+   "malfunction",
+   "mandate",
+   "mayhem",
+   "misconduct",
+   "misogyny",
+   "mitigate",
+   "monetize",
+   "monopoly",
+   "navigate",
+   "negligent",
+   "nuanced",
+   "occupancy",
+   "omnichannel",
+   "optimum",
+   "outperform",
+   "overreliance",
+   "oversight",
+   "paramount",
+   "pivotal",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "preservation",
+   "proactive",
+   "promptly",
+   "proportionately",
+   "proscription",
+   "recap",
+   "reciprocal",
+   "rectify",
+   "recurrent",
+   "reinstate",
+   "relieve",
+   "relinquish",
+   "repercussions",
+   "resilient",
+   "resolution",
+   "retaliation",
+   "sabotage",
+   "salvage",
+   "sanctuary",
+   "scavenge",
+   "scenarios",
+   "scrutiny",
+   "secular",
+   "sedentary",
+   "settlement",
+   "slashed",
+   "slashing",
+   "solemn",
+   "solidarity",
+   "sovereignty",
+   "spearhead",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "stamina",
+   "standoff",
+   "straying",
+   "streamline",
+   "stunning",
+   "subsidize",
+   "substantive",
+   "suspended",
+   "sustainable",
+   "tailored",
+   "take steps",
+   "tangible",
+   "tolerance",
+   "transactional",
+   "transparency",
+   "turnaround",
+   "turnover",
+   "unaccounted for",
+   "unambiguous",
+   "unanimously",
+   "undergoes",
+   "underpin",
+   "unlawful",
+   "unpopulated",
+   "unprecedented",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrest",
+   "unsubstantiated",
+   "unsustainable",
+   "unveil",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "vulnerable",
+   "warrant"
+  ],
+  "review_pool": [
+   {
+    "word": "take steps",
+    "taught_date": "2026-11-30",
+    "days_ago": 1
+   },
+   {
+    "word": "paramount",
+    "taught_date": "2026-11-30",
+    "days_ago": 1
+   },
+   {
+    "word": "vigilant",
+    "taught_date": "2026-11-30",
+    "days_ago": 1
+   },
+   {
+    "word": "standoff",
+    "taught_date": "2026-11-30",
+    "days_ago": 1
+   },
+   {
+    "word": "unravels",
+    "taught_date": "2026-11-30",
+    "days_ago": 1
+   },
+   {
+    "word": "divert",
+    "taught_date": "2026-11-30",
+    "days_ago": 1
+   },
+   {
+    "word": "compromise",
+    "taught_date": "2026-11-30",
+    "days_ago": 1
+   },
+   {
+    "word": "underpin",
+    "taught_date": "2026-11-30",
+    "days_ago": 1
+   },
+   {
+    "word": "contentious",
+    "taught_date": "2026-11-28",
+    "days_ago": 3
+   },
+   {
+    "word": "infringes",
+    "taught_date": "2026-11-28",
+    "days_ago": 3
+   },
+   {
+    "word": "uphold",
+    "taught_date": "2026-11-28",
+    "days_ago": 3
+   },
+   {
+    "word": "preliminary",
+    "taught_date": "2026-11-28",
+    "days_ago": 3
+   },
+   {
+    "word": "turnaround",
+    "taught_date": "2026-11-28",
+    "days_ago": 3
+   },
+   {
+    "word": "intervention",
+    "taught_date": "2026-11-28",
+    "days_ago": 3
+   },
+   {
+    "word": "cognitive",
+    "taught_date": "2026-11-28",
+    "days_ago": 3
+   },
+   {
+    "word": "frown upon",
+    "taught_date": "2026-11-28",
+    "days_ago": 3
+   },
+   {
+    "word": "scrutiny",
+    "taught_date": "2026-11-24",
+    "days_ago": 7
+   },
+   {
+    "word": "breaching",
+    "taught_date": "2026-11-24",
+    "days_ago": 7
+   },
+   {
+    "word": "leverage",
+    "taught_date": "2026-11-24",
+    "days_ago": 7
+   },
+   {
+    "word": "mitigate",
+    "taught_date": "2026-11-24",
+    "days_ago": 7
+   },
+   {
+    "word": "unravel",
+    "taught_date": "2026-11-24",
+    "days_ago": 7
+   },
+   {
+    "word": "streamline",
+    "taught_date": "2026-11-24",
+    "days_ago": 7
+   },
+   {
+    "word": "sabotage",
+    "taught_date": "2026-11-10",
+    "days_ago": 21
+   },
+   {
+    "word": "retaliation",
+    "taught_date": "2026-11-10",
+    "days_ago": 21
+   },
+   {
+    "word": "deterrence",
+    "taught_date": "2026-11-10",
+    "days_ago": 21
+   },
+   {
+    "word": "unsubstantiated",
+    "taught_date": "2026-11-10",
+    "days_ago": 21
+   },
+   {
+    "word": "misogyny",
+    "taught_date": "2026-11-10",
+    "days_ago": 21
+   },
+   {
+    "word": "unsustainable",
+    "taught_date": "2026-11-10",
+    "days_ago": 21
+   },
+   {
+    "word": "transparency",
+    "taught_date": "2026-11-10",
+    "days_ago": 21
+   },
+   {
+    "word": "overreliance",
+    "taught_date": "2026-11-10",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'",
+   "Equipment is Uncountable",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Prepositions: 'Depend On' vs. 'Depend With'",
+   "Articles (a / an / the): Omitting Necessary Articles Before Specific Documents",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Questions",
+   "Direct Translation: 'Eat Water' for Drinking",
+   "Using 'Garbage' or 'Waste' as a Countable Noun",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Incorrect Preposition After 'Arrive'",
+   "Articles (a / an / the): Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Price' and 'Prize'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Alcohol'",
+   "Using 'Garbage' as a Countable Noun",
+   "Using 'Since' Instead of 'For' to Express Duration",
+   "Incorrect Preposition After 'Discuss'"
+  ],
+  "recent_opinions": [
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation",
+   "Should households switch to smart home automation for residential energy management?",
+   "Summarizing Key Points Before Ending a Team Call",
+   "Should software development teams ban automated code generators for junior developers?",
+   "Clarifying a Task Deadline via Workplace Email",
+   "Handling a Customer's Urgent Order Change",
+   "Should teams require members to turn cameras on during routine virtual meetings?",
+   "Joining a Group Meal at a Casual Social Event",
+   "Should urban residential communities switch entirely to mandatory neighborhood composting hubs?",
+   "Proposing an Action Item in a Project Call",
+   "Should working professionals completely disconnect from work communication channels during their annual leave?",
+   "Requesting Additional Time for a Project Deliverable",
+   "Resolving a Pricing Error at Checkout",
+   "Should digital remote workers adopt the local timezone of their host country?",
+   "Politely Declining an Order at a Group Dinner",
+   "Should households switch completely from individual garbage bins to communal neighborhood recycling hubs?",
+   "Proposing a Schedule Change in a Virtual Meeting",
+   "Should tech companies replace human software testers entirely with automated AI testing tools?"
+  ],
+  "recent_features": [
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence",
+   "Transforming Your Living Space to Support Mental Well-Being",
+   "How Modern Film Scoring Shapes Storytelling Behind the Scenes",
+   "Building Digital Resilience in an Interconnected World",
+   "Nurturing Mental Recovery During Demanding Career Seasons",
+   "Mastering Effective Service Delivery and Customer Communication",
+   "Connecting Beyond Screens: Building Real Cultural Empathy in the Digital Age",
+   "Navigating Local Food Markets Abroad with Confidence and Ease",
+   "Building an Eco-Friendly Home: Simple Choices for Daily Impact",
+   "The Evolving World of Voice Acting in Video Games and Animation",
+   "The Hidden Energy Costs of Our Connected World",
+   "Recharging the Desk-Bound Professional: Small Shifts for Daily Energy",
+   "The Hidden Cost of Price Inconsistencies at Retail Checkouts",
+   "Digital Nomads: Navigating Cultural Differences in a Hyper-Connected World",
+   "Navigating Group Dining Across Cultures with Confidence",
+   "Creating Sustainable Energy Habits inside the Modern Workplace",
+   "Behind the Scenes: How Modern Sound Design Shapes Cinema",
+   "Bridging the Digital Divide with Open-Source Tech"
+  ],
+  "recent_language_notes": [
+   "werk / wirken",
+   "Doppelgänger",
+   "Feierabendbier",
+   "Haus",
+   "Poltergeist",
+   "Fernweh",
+   "weg",
+   "autobahn",
+   "Zugzwang",
+   "fahren",
+   "Autobahn",
+   "Schwarzfahren",
+   "kaufen",
+   "Glockenspiel",
+   "Hamsterkauf",
+   "essen",
+   "delicatessen",
+   "Kummerspeck",
+   "trinken",
+   "Pretzel",
+   "Kaffeeklatsch",
+   "sprechen",
+   "Kindergarten",
+   "Feierabend"
+  ],
+  "recent_news_titles": [
+   "Eisenkot plays down prospect of forming unity government with Netanyahu",
+   "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+   "Switzerland votes to ease strict arms export rules",
+   "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+   "Regulator tightens controls for drones, humanoid robots",
+   "Cannabis control bill clears review, moves forward",
+   "Will Spain vote in the right wing for the first time in 50 years?",
+   "Spain to vote in election that could put far right in power for first time since Franco",
+   "School explosion in eastern Afghanistan kills 10 and wounds 110",
+   "UK pensions department confirms cyberattack",
+   "DSI probes gambling-linked account holder's business links",
+   "Thailand has 24 steps left to join OECD",
+   "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
+   "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
+   "US disables ship attempting to breach Iran blockade",
+   "US disables ship in Gulf of Oman under Iran blockade",
+   "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "Big C owner to shutter 12 subpar locations",
+   "Pulmonary disease fight stepped up"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "BBC News",
+   "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "The Guardian",
+   "title": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
+   "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "Al Jazeera",
+   "title": "Estonia shuts its border with Russia",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_1 (second source)",
+   "source": "BBC News",
+   "title": "Estonia's border shutdown with Russia poses dilemma for families",
+   "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "world_2",
+   "source": "NPR",
+   "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+   "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_1",
+   "source": "Khaosod English",
+   "title": "Thailand urged to halt mining chemical exports amid cross-border river pollution",
+   "url": "https://www.khaosodenglish.com/news/international/2026/12/01/thailand-urged-to-halt-mining-chemical-exports-amid-cross-border-river-pollution/",
+   "thin": false
+  },
+  {
+   "id": "S7",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "AI, leaner teams reshape hiring outlook ahead of 2027",
+   "url": "https://www.bangkokpost.com/thailand/special-reports/3364444/ai-leaner-teams-reshape-hiring-outlook-ahead-of-2027",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "pivotal",
+   "broader",
+   "retaliate",
+   "systematically",
+   "contamination",
+   "measured",
+   "curriculum",
+   "skeptical"
+  ],
+  "recycled_words": [
+   "take steps",
+   "unravels",
+   "divert",
+   "preliminary"
+  ],
+  "cover": {
+   "headline": "Kim Jong Un Meets Xi Jinping in Beijing for Historic First State Visit",
+   "paragraphs": [
+    "North Korean leader Kim Jong Un has met Chinese President Xi Jinping in Beijing on his first official state visit to China since taking power 15 years ago. Kim arrived in the capital on his bulletproof train on Tuesday afternoon after traveling overnight from Pyongyang. The high-profile trip marks Kim's seventh known visit to China, but it is the first to carry the formal status of a state visit, complete with a red-carpet welcoming ceremony at the Great Hall of the People.",
+    "The meeting comes at a **pivotal** moment for diplomacy in East Asia. Just two weeks ago, Xi hosted talks in Shenzhen with US President Donald Trump and Russian President Vladimir Putin. While those discussions produced a joint statement on peace, they failed to create a direct meeting between Trump and Kim. Analysts suggest that Beijing may be attempting to act as a diplomatic bridge between Washington and Pyongyang ahead of the upcoming G20 summit in Florida, where Xi is scheduled to meet Trump again.",
+    "However, some regional experts argue that China's ability to broker direct negotiations remains limited due to deep differences between the United States and North Korea. Instead, they view the visit as part of a **broader** effort to regularize diplomatic channels between the two traditional allies. Economic matters are also high on the agenda, as China accounts for more than 90 percent of North Korea's trade, serving as a vital financial lifeline under international sanctions.",
+    "The visit underscores the enduring importance of bilateral ties, even as North Korea has expanded its military cooperation with Russia in recent years. Before arriving in Beijing, Kim had recently visited the border city of Dandong after the opening of the New Yalu River Bridge, a route expected to become a major land channel for cross-border commerce.",
+    "Security was exceptionally tight across Beijing on Tuesday, with heavy police presence and closed streets surrounding the North Korean embassy. Officials confirmed that the bilateral talks would cover major issues of shared concern, setting the stage for coordinated policy positions in the region."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Estonia Closes Border Checkpoints with Russia Over Security Concerns",
+    "paragraphs": [
+     "Estonia has shut all five of its border crossings with Russia for at least six months, citing national security issues. Interior Minister Igor Taro stated that the frontier will remain closed until Moscow ends its military operations in Ukraine.",
+     "In response, Russian officials accused Estonia of creating a new division in Europe and warned that Moscow would **retaliate** through political and diplomatic measures. The decision has created sudden challenges for border communities, particularly near the city of Narva.",
+     "With nearly a fifth of Estonia's population being ethnic Russians, thousands of residents rely on these routes to visit family. Many people gathered at local checkpoints on the final day, forced to make quick choices about where to live before the land path officially __unravels__."
+    ],
+    "source_ids": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "headline": "UN Report Cites Potential War Crimes in Southern Lebanon Conflict",
+    "paragraphs": [
+     "A new report from the United Nations human rights office states there are reasonable grounds to believe that Israel committed war crimes during recent military operations in Lebanon. The document also noted that attacks by Hezbollah could amount to war crimes.",
+     "UN officials reported that Israeli forces **systematically** destroyed entire villages using heavy machinery, airstrikes, and drones, displacing over one million civilians. Israeli representatives strongly rejected the findings, calling the report biased.",
+     "The UN has urged international leaders to __take steps__ to protect civilians and ensure accountability. Human rights investigators warned that continued strikes risk further harm to local populations as regional stability remains fragile."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Environmental Groups Urge Ban on Chemical Exports to Neighboring Mining Sites",
+    "paragraphs": [
+     "Environmental networks and academics have urged Prime Minister Anutin Charnvirakul to halt chemical exports used in mining operations in Myanmar and Laos. Recent trade figures show that Thailand continues to ship large quantities of industrial chemicals across its borders.",
+     "Campaigners warn that these chemicals are used in heavy metal extraction, which leads to severe toxic **contamination** in shared river systems like the Mekong and Salween rivers. They argue that Thailand is indirectly damaging its own environmental health by supplying these materials.",
+     "Activist groups have asked the government to __divert__ regulatory focus toward stricter border enforcement. They hope a temporary ban will reduce industrial runoff and protect vulnerable water sources for downstream communities."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   },
+   {
+    "headline": "Thai Companies Adopt Cautious Hiring Trends Heading into 2027",
+    "paragraphs": [
+     "White-collar hiring in Thailand is becoming more selective as corporate groups adjust to artificial intelligence and leaner operational models. Industry experts shared these insights during a recent panel discussion hosted by the Bangkok Post.",
+     "Human resource leaders noted that companies are taking a **measured** approach to recruitment, focusing on adaptable candidates rather than expanding employee numbers. Meanwhile, academics warned that fast-moving technology is causing traditional university courses to lose relevance quickly.",
+     "To address the issue, experts suggested that universities update their __**curriculum__** more frequently to match corporate demands. They stressed that strong partnerships between schools and employers will be essential for preparing entry-level workers."
+    ],
+    "source_ids": [
+     "S7"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "paragraphs": [
+    "Artificial intelligence systems rely heavily on massive amounts of information to learn, make predictions, and complete complex tasks. Historically, technology companies relied exclusively on real-world data collected from public websites, user interactions, and digital archives. However, as high-quality human-generated data becomes scarcer and privacy regulations tighten, developers are turning to synthetic data—artificially generated information created by computers to mimic real-world patterns.",
+    "Synthetic data offers significant advantages for industries that handle sensitive information, such as healthcare and banking. For example, medical researchers can generate thousands of patient records that replicate real health conditions without exposing actual personal identity details. Similarly, financial institutions can create fake transaction histories to train fraud-detection models safely. This practice allows engineers to test advanced software without risking regulatory penalties or customer privacy breaches.",
+    "Another primary benefit is the ability to train systems on rare events. In autonomous vehicle development, dangerous road accidents happen infrequently, making them hard to capture through ordinary driving footage. By generating simulated driving scenarios, developers can expose machine learning models to extreme weather or sudden road hazards. This artificial exposure helps software learn how to handle risky situations before vehicles ever operate on public roads.",
+    "Despite these advantages, relying on artificially produced information presents unique technical challenges. If synthetic data is generated from biased human models, it can repeat or amplify those initial errors. Furthermore, overusing computer-generated information without real-world validation can lead to performance degradation over time. Software engineers must carefully balance artificial datasets with genuine human feedback to maintain overall quality.",
+    "Many industry experts remain **skeptical** about relying completely on artificial inputs, emphasizing that human oversight remains vital. Organizations looking to adopt artificial intelligence should view synthetic datasets as a helpful tool rather than a total replacement for real experience. Maintaining clean data sources and regular audits will ensure that future technologies remain reliable and fair."
+   ],
+   "source_ids": []
+  },
+  "two_takes": {
+   "question": "Should employees use AI writing tools to draft routine workplace emails?",
+   "view_a": {
+    "title": "Efficiency First",
+    "text": "Using automated software to draft routine messages saves valuable time every morning. __Preliminary__ drafts can be created instantly, allowing staff to focus on critical tasks. While some readers worry about losing personal tone, careful editing keeps communication professional. Ultimately, adopting time-saving technology improves daily workplace productivity."
+   },
+   "view_b": {
+    "title": "Personal Touch",
+    "text": "Relying on software for daily communication risks making professional relationships feel cold and distant. Although automation speeds up writing, it often removes nuanced context that human writers provide. Overusing generated text might harm genuine connection among team members over time."
+   },
+   "phrases": [
+    {
+     "phrase": "While some readers worry about losing personal tone",
+     "function": "concession"
+    },
+    {
+     "phrase": "might harm genuine connection",
+     "function": "hedging"
+    },
+    {
+     "phrase": "Although automation speeds up writing",
+     "function": "contrast"
+    }
+   ]
+  },
+  "trap": {
+   "title": "Incorrect Preposition After 'Arrive'",
+   "wrong": "The manager arrived to the office early this morning.",
+   "right": "The manager arrived at the office early this morning.",
+   "explanation": "Thai speakers often use 'to' after arrive because the Thai word 'ถึง' (theung) implies motion toward a place. In English, use 'arrive at' for specific locations like offices, stations, or buildings, and 'arrive in' for cities or countries."
+  },
+  "word_bank": [
+   {
+    "word": "pivotal",
+    "pos": "adjective",
+    "definition": "of crucial importance in relation to the development or success of something else",
+    "thai": "สำคัญยิ่ง",
+    "collocations": [
+     "pivotal moment",
+     "pivotal role",
+     "pivotal decision"
+    ],
+    "example": "The meeting comes at a **pivotal** moment for diplomacy in East Asia."
+   },
+   {
+    "word": "broader",
+    "pos": "adjective",
+    "definition": "wider in scope or including more things",
+    "thai": "กว้างขวางขึ้น",
+    "collocations": [
+     "broader context",
+     "broader perspective",
+     "broader effort"
+    ],
+    "example": "Instead, they view the visit as part of a **broader** effort to regularize diplomatic channels between the two traditional allies."
+   },
+   {
+    "word": "retaliate",
+    "pos": "verb",
+    "definition": "make an attack or assault in return for a similar attack",
+    "thai": "แก้แค้นหรือตอบโต้",
+    "collocations": [
+     "retaliate against",
+     "retaliate with",
+     "threaten to retaliate"
+    ],
+    "example": "In response, Russian officials accused Estonia of creating a new division in Europe and warned that Moscow would **retaliate** through political and diplomatic measures."
+   },
+   {
+    "word": "systematically",
+    "pos": "adverb",
+    "definition": "in a methodical and organized manner",
+    "thai": "อย่างเป็นระบบ",
+    "collocations": [
+     "systematically destroyed",
+     "systematically collected",
+     "systematically organized"
+    ],
+    "example": "UN officials reported that Israeli forces **systematically** destroyed entire villages using heavy machinery, airstrikes, and drones, displacing over one million civilians."
+   },
+   {
+    "word": "contamination",
+    "pos": "noun",
+    "definition": "the action or state of making something impure or poisonous",
+    "thai": "การปนเปื้อน",
+    "collocations": [
+     "toxic contamination",
+     "water contamination",
+     "prevent contamination"
+    ],
+    "example": "Campaigners warn that these chemicals are used in heavy metal extraction, which leads to severe toxic **contamination** in shared river systems like the Mekong and Salween rivers."
+   },
+   {
+    "word": "measured",
+    "pos": "adjective",
+    "definition": "carefully calculated, restrained, or deliberate",
+    "thai": "ที่ระมัดระวังและรอบคอบ",
+    "collocations": [
+     "measured approach",
+     "measured response",
+     "measured tone"
+    ],
+    "example": "Human resource leaders noted that companies are taking a **measured** approach to recruitment, focusing on adaptable candidates rather than expanding employee numbers."
+   },
+   {
+    "word": "curriculum",
+    "pos": "noun",
+    "definition": "the subjects comprising a course of study in a school or college",
+    "thai": "หลักสูตร",
+    "collocations": [
+     "update curriculum",
+     "school curriculum",
+     "core curriculum"
+    ],
+    "example": "To address the issue, experts suggested that universities update their __**curriculum__** more frequently to match corporate demands."
+   },
+   {
+    "word": "skeptical",
+    "pos": "adjective",
+    "definition": "not easily convinced; having doubts or reservations",
+    "thai": "สงสัยหรือไม่เชื่อ",
+    "collocations": [
+     "remain skeptical",
+     "skeptical about",
+     "deeply skeptical"
+    ],
+    "example": "Many industry experts remain **skeptical** about relying completely on artificial inputs, emphasizing that human oversight remains vital."
+   },
+   {
+    "word": "take steps",
+    "pos": "verb phrase",
+    "definition": "to begin a series of actions intended to deal with a problem",
+    "thai": "ดำเนินการ",
+    "collocations": [],
+    "example": "The UN has urged international leaders to __take steps__ to protect civilians and ensure accountability."
+   },
+   {
+    "word": "unravels",
+    "pos": "verb",
+    "definition": "begins to fail or disintegrate",
+    "thai": "พังทลายหรือหลุดลุ่ย",
+    "collocations": [],
+    "example": "Many people gathered at local checkpoints on the final day, forced to make quick choices about where to live before the land path officially __unravels__."
+   },
+   {
+    "word": "divert",
+    "pos": "verb",
+    "definition": "cause someone or something to change course or turn from one direction to another",
+    "thai": "เบี่ยงเบนหรือเปลี่ยนทิศทาง",
+    "collocations": [],
+    "example": "Activist groups have asked the government to __divert__ regulatory focus toward stricter border enforcement."
+   },
+   {
+    "word": "preliminary",
+    "pos": "adjective",
+    "definition": "denoting an action or event preceding or done in preparation for something fuller or more important",
+    "thai": "เบื้องต้น",
+    "collocations": [],
+    "example": "__Preliminary__ drafts can be created instantly, allowing staff to focus on critical tasks."
+   }
+  ],
+  "activity": {
+   "instructions": "Fill in the gaps using the words from this box: pivotal, broader, retaliate, contamination, measured, skeptical.",
+   "items": [
+    "The government adopted a ______ approach to avoid disrupting the local economy.",
+    "Experts remain ______ about the new policy's ability to solve long-term issues.",
+    "Industrial waste has caused severe chemical ______ in the local water supply.",
+    "This agreement marks a ______ turning point in international trade relations.",
+    "Officials warned that any hostile action would force them to ______ immediately.",
+    "We need to look at this problem within a ______ economic context."
+   ],
+   "answers": [
+    "measured",
+    "skeptical",
+    "contamination",
+    "pivotal",
+    "retaliate",
+    "broader"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "Kim Jong Un Meets Xi Jinping in Beijing for Historic First State Visit.",
+    "corrected": "Kim Jong Un Meets Xi Jinping in Beijing for a Historic First State Visit.",
+    "reason": "Missing article 'a' before singular countable noun visit."
+   },
+   {
+    "sentence": "Estonia Closes Border Checkpoints with Russia Over Security Concerns.",
+    "corrected": "Estonia Closes Border Checkpoints with Russia for Security Concerns.",
+    "reason": "Incorrect preposition; use 'for' instead of 'over'."
+   },
+   {
+    "sentence": "UN Report Cites Potential War Crimes in Southern Lebanon Conflict.",
+    "corrected": "UN Report Cites Potential War Crimes in the Southern Lebanon Conflict.",
+    "reason": "Missing definite article 'the' before the specific conflict."
+   },
+   {
+    "sentence": "Environmental Groups Urge Ban on Chemical Exports to Neighboring Mining Sites.",
+    "corrected": "Environmental Groups Urge a Ban on Chemical Exports to Neighboring Mining Sites.",
+    "reason": "Missing article 'a' before singular noun phrase 'ban'."
+   },
+   {
+    "sentence": "Thai Companies Adopt Cautious Hiring Trends Heading to 2027.",
+    "corrected": "Thai Companies Adopt Cautious Hiring Trends Heading into 2027.",
+    "reason": "Incorrect preposition; 'heading into' is standard for future years."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Making plans in German is straightforward once you know how to suggest times and coordinate schedules with colleagues or friends.",
+   "phrases": [
+    {
+     "phrase": "Hast du am Wochenende Zeit?",
+     "pronunciation": "hast doo am vokhenende tsayt",
+     "meaning": "Do you have time on the weekend?"
+    },
+    {
+     "phrase": "Wann wollen wir uns treffen?",
+     "pronunciation": "vahn volen veer oons trefen",
+     "meaning": "When do we want to meet?"
+    },
+    {
+     "phrase": "Das passt mir gut.",
+     "pronunciation": "das past meer goot",
+     "meaning": "That suits me well."
+    }
+   ],
+   "root": {
+    "root": "machen",
+    "meaning": "to make or to do",
+    "english_words": "match, mighty, machine",
+    "note": "This Germanic root shares ancient origins with English words related to power and construction."
+   },
+   "borrowed": {
+    "word": "Zeitgeist",
+    "note": "Borrowed directly into English, it originally combined the German words for time and spirit to mean the defining spirit of a particular period."
+   },
+   "curious": {
+    "word": "Vorspeise",
+    "pronunciation": "for-spy-zuh",
+    "meaning": "appetizer",
+    "note": "Literally translated as 'before-dish', it is a charmingly logical way to describe the food eaten before the main course."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 340,
+  "world_1": 123,
+  "world_2": 105,
+  "thailand_1": 112,
+  "thailand_2": 104,
+  "feature": 306,
+  "real_english": 181,
+  "language_lab": 139,
+  "other_language": 134,
+  "word_bank": 432,
+  "total": 2151
+ },
+ "notes": [
+  "★ words repeated within 30 days: pivotal",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 340 words (target 470–510)",
+  "world_1: 123 words (target 140–160)",
+  "world_2: 105 words (target 140–160)",
+  "thailand_1: 112 words (target 140–160)",
+  "thailand_2: 104 words (target 140–160)",
+  "real_english: 181 words (target 260–320)",
+  "whole issue: 2151 words (target 2300–2700)",
+  "sentences over 35 words: cover.paragraphs[0] (37 words)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: HTTP 503 high demand",
+  "gemini-3.8-flash: no answer within 240s",
+  "gemini-3.6-flash: ok",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: HTTP 503 high demand",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: HTTP 503 high demand",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.5-flash-lite: ok"
+ ],
+ "fallback_used": true
+}
