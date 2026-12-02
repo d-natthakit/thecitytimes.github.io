@@ -1,0 +1,917 @@
+{
+ "plan": {
+  "date": "2026-12-02",
+  "date_long": "Wednesday, 2 December 2026",
+  "weekday": "Wed",
+  "issue_no": 34,
+  "language": "Spanish",
+  "phrase_theme": "making plans",
+  "feature": "Arts & Entertainment",
+  "opinion": "say_it_better",
+  "setting": "meetings & calls",
+  "activity": "Word forms",
+  "trap": "Tenses & time expressions",
+  "avoid_star_words": [
+   "accessible",
+   "adulterant",
+   "advocacy",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "architecture",
+   "arsenal",
+   "assessment",
+   "autonomous",
+   "bipartisan",
+   "breaching",
+   "broader",
+   "bureaucratic",
+   "burgeoning",
+   "candidacy",
+   "capitalizing",
+   "circumvent",
+   "clarification",
+   "coercion",
+   "cognitive",
+   "collaborate",
+   "commence",
+   "commendation",
+   "compensate",
+   "compostable",
+   "compromise",
+   "concessions",
+   "conducive",
+   "consecutive",
+   "consensus",
+   "contamination",
+   "contentious",
+   "coordinated",
+   "cordial",
+   "counterintelligence",
+   "counterpart",
+   "credible",
+   "culinary",
+   "culmination",
+   "culpability",
+   "curb",
+   "curriculum",
+   "deadlock",
+   "defied",
+   "deliberate",
+   "deploy",
+   "deterrence",
+   "detonate",
+   "dilapidated",
+   "discrepancy",
+   "disenfranchise",
+   "dislodge",
+   "disparity",
+   "disperse",
+   "disproportionate",
+   "disruption",
+   "divergent",
+   "diversify",
+   "divert",
+   "empower",
+   "encroachment",
+   "engulfed",
+   "escalate",
+   "escalating",
+   "evacuate",
+   "evade",
+   "expertise",
+   "extinction",
+   "extradition",
+   "extramarital",
+   "facilitate",
+   "fall behind",
+   "fluctuations",
+   "forfeit",
+   "foster",
+   "framework",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "groomed",
+   "grounded",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "impasse",
+   "impediments",
+   "improvise",
+   "inaugural",
+   "incentives",
+   "incorporate",
+   "indictment",
+   "inevitable",
+   "informant",
+   "infringes",
+   "ingested",
+   "integrate",
+   "interim",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "listing",
+   "literacy",
+   "logistics",
+   "malfunction",
+   "mandate",
+   "mayhem",
+   "measured",
+   "misconduct",
+   "misogyny",
+   "mitigate",
+   "monetize",
+   "monopoly",
+   "navigate",
+   "negligent",
+   "nuanced",
+   "occupancy",
+   "omnichannel",
+   "optimum",
+   "outperform",
+   "overreliance",
+   "oversight",
+   "paramount",
+   "pivotal",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "preservation",
+   "proactive",
+   "promptly",
+   "proportionately",
+   "recap",
+   "reciprocal",
+   "rectify",
+   "recurrent",
+   "reinstate",
+   "relieve",
+   "relinquish",
+   "repercussions",
+   "resilient",
+   "resolution",
+   "retaliate",
+   "retaliation",
+   "sabotage",
+   "salvage",
+   "sanctuary",
+   "scavenge",
+   "scenarios",
+   "scrutiny",
+   "secular",
+   "sedentary",
+   "settlement",
+   "skeptical",
+   "slashed",
+   "slashing",
+   "solemn",
+   "solidarity",
+   "sovereignty",
+   "spearhead",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "stamina",
+   "standoff",
+   "straying",
+   "streamline",
+   "stunning",
+   "subsidize",
+   "substantive",
+   "suspended",
+   "sustainable",
+   "systematically",
+   "tailored",
+   "take steps",
+   "tangible",
+   "tolerance",
+   "transactional",
+   "transparency",
+   "turnaround",
+   "unaccounted for",
+   "unambiguous",
+   "unanimously",
+   "undergoes",
+   "underpin",
+   "unlawful",
+   "unpopulated",
+   "unprecedented",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrest",
+   "unsubstantiated",
+   "unsustainable",
+   "unveil",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "vulnerable",
+   "warrant"
+  ],
+  "review_pool": [
+   {
+    "word": "pivotal",
+    "taught_date": "2026-12-01",
+    "days_ago": 1
+   },
+   {
+    "word": "broader",
+    "taught_date": "2026-12-01",
+    "days_ago": 1
+   },
+   {
+    "word": "retaliate",
+    "taught_date": "2026-12-01",
+    "days_ago": 1
+   },
+   {
+    "word": "systematically",
+    "taught_date": "2026-12-01",
+    "days_ago": 1
+   },
+   {
+    "word": "contamination",
+    "taught_date": "2026-12-01",
+    "days_ago": 1
+   },
+   {
+    "word": "measured",
+    "taught_date": "2026-12-01",
+    "days_ago": 1
+   },
+   {
+    "word": "curriculum",
+    "taught_date": "2026-12-01",
+    "days_ago": 1
+   },
+   {
+    "word": "skeptical",
+    "taught_date": "2026-12-01",
+    "days_ago": 1
+   },
+   {
+    "word": "precipitated",
+    "taught_date": "2026-11-29",
+    "days_ago": 3
+   },
+   {
+    "word": "stagnant",
+    "taught_date": "2026-11-29",
+    "days_ago": 3
+   },
+   {
+    "word": "unraveling",
+    "taught_date": "2026-11-29",
+    "days_ago": 3
+   },
+   {
+    "word": "precautionary",
+    "taught_date": "2026-11-29",
+    "days_ago": 3
+   },
+   {
+    "word": "recurrent",
+    "taught_date": "2026-11-29",
+    "days_ago": 3
+   },
+   {
+    "word": "disproportionate",
+    "taught_date": "2026-11-29",
+    "days_ago": 3
+   },
+   {
+    "word": "allocation",
+    "taught_date": "2026-11-29",
+    "days_ago": 3
+   },
+   {
+    "word": "pragmatic",
+    "taught_date": "2026-11-29",
+    "days_ago": 3
+   },
+   {
+    "word": "verdict",
+    "taught_date": "2026-11-25",
+    "days_ago": 7
+   },
+   {
+    "word": "detonate",
+    "taught_date": "2026-11-25",
+    "days_ago": 7
+   },
+   {
+    "word": "suspended",
+    "taught_date": "2026-11-25",
+    "days_ago": 7
+   },
+   {
+    "word": "salvage",
+    "taught_date": "2026-11-25",
+    "days_ago": 7
+   },
+   {
+    "word": "grounded",
+    "taught_date": "2026-11-25",
+    "days_ago": 7
+   },
+   {
+    "word": "deploy",
+    "taught_date": "2026-11-25",
+    "days_ago": 7
+   },
+   {
+    "word": "hyperscale",
+    "taught_date": "2026-11-25",
+    "days_ago": 7
+   },
+   {
+    "word": "substantive",
+    "taught_date": "2026-11-11",
+    "days_ago": 21
+   },
+   {
+    "word": "architecture",
+    "taught_date": "2026-11-11",
+    "days_ago": 21
+   },
+   {
+    "word": "slashed",
+    "taught_date": "2026-11-11",
+    "days_ago": 21
+   },
+   {
+    "word": "resolution",
+    "taught_date": "2026-11-11",
+    "days_ago": 21
+   },
+   {
+    "word": "framework",
+    "taught_date": "2026-11-11",
+    "days_ago": 21
+   },
+   {
+    "word": "concessions",
+    "taught_date": "2026-11-11",
+    "days_ago": 21
+   },
+   {
+    "word": "advocacy",
+    "taught_date": "2026-11-11",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'",
+   "Equipment is Uncountable",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Prepositions: 'Depend On' vs. 'Depend With'",
+   "Articles (a / an / the): Omitting Necessary Articles Before Specific Documents",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Questions",
+   "Direct Translation: 'Eat Water' for Drinking",
+   "Using 'Garbage' or 'Waste' as a Countable Noun",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Incorrect Preposition After 'Arrive'",
+   "Articles (a / an / the): Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Price' and 'Prize'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Alcohol'",
+   "Using 'Garbage' as a Countable Noun",
+   "Using 'Since' Instead of 'For' to Express Duration"
+  ],
+  "recent_opinions": [
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation",
+   "Should households switch to smart home automation for residential energy management?",
+   "Summarizing Key Points Before Ending a Team Call",
+   "Should software development teams ban automated code generators for junior developers?",
+   "Clarifying a Task Deadline via Workplace Email",
+   "Handling a Customer's Urgent Order Change",
+   "Should teams require members to turn cameras on during routine virtual meetings?",
+   "Joining a Group Meal at a Casual Social Event",
+   "Should urban residential communities switch entirely to mandatory neighborhood composting hubs?",
+   "Proposing an Action Item in a Project Call",
+   "Should working professionals completely disconnect from work communication channels during their annual leave?",
+   "Requesting Additional Time for a Project Deliverable",
+   "Resolving a Pricing Error at Checkout",
+   "Should digital remote workers adopt the local timezone of their host country?",
+   "Politely Declining an Order at a Group Dinner",
+   "Should households switch completely from individual garbage bins to communal neighborhood recycling hubs?",
+   "Proposing a Schedule Change in a Virtual Meeting"
+  ],
+  "recent_features": [
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence",
+   "Transforming Your Living Space to Support Mental Well-Being",
+   "How Modern Film Scoring Shapes Storytelling Behind the Scenes",
+   "Building Digital Resilience in an Interconnected World",
+   "Nurturing Mental Recovery During Demanding Career Seasons",
+   "Mastering Effective Service Delivery and Customer Communication",
+   "Connecting Beyond Screens: Building Real Cultural Empathy in the Digital Age",
+   "Navigating Local Food Markets Abroad with Confidence and Ease",
+   "Building an Eco-Friendly Home: Simple Choices for Daily Impact",
+   "The Evolving World of Voice Acting in Video Games and Animation",
+   "The Hidden Energy Costs of Our Connected World",
+   "Recharging the Desk-Bound Professional: Small Shifts for Daily Energy",
+   "The Hidden Cost of Price Inconsistencies at Retail Checkouts",
+   "Digital Nomads: Navigating Cultural Differences in a Hyper-Connected World",
+   "Navigating Group Dining Across Cultures with Confidence",
+   "Creating Sustainable Energy Habits inside the Modern Workplace",
+   "Behind the Scenes: How Modern Sound Design Shapes Cinema"
+  ],
+  "recent_language_notes": [
+   "labor",
+   "cargo",
+   "madrugar",
+   "hospes",
+   "armada",
+   "trasnochar",
+   "dirigere",
+   "patio",
+   "Callejear",
+   "camino",
+   "barrio",
+   "callejón",
+   "comprar",
+   "plaza",
+   "ganga",
+   "gustar",
+   "café",
+   "Empalagar",
+   "Aqua / Agua",
+   "Cafeteria",
+   "Merienda",
+   "hablar",
+   "fiesta",
+   "Sobremesa"
+  ],
+  "recent_news_titles": [
+   "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+   "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
+   "Estonia shuts its border with Russia",
+   "Estonia's border shutdown with Russia poses dilemma for families",
+   "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+   "Thailand urged to halt mining chemical exports amid cross-border river pollution",
+   "AI, leaner teams reshape hiring outlook ahead of 2027",
+   "Eisenkot plays down prospect of forming unity government with Netanyahu",
+   "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+   "Switzerland votes to ease strict arms export rules",
+   "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+   "Regulator tightens controls for drones, humanoid robots",
+   "Cannabis control bill clears review, moves forward",
+   "Will Spain vote in the right wing for the first time in 50 years?",
+   "Spain to vote in election that could put far right in power for first time since Franco",
+   "School explosion in eastern Afghanistan kills 10 and wounds 110",
+   "UK pensions department confirms cyberattack",
+   "DSI probes gambling-linked account holder's business links",
+   "Thailand has 24 steps left to join OECD"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "Al Jazeera",
+   "title": "Rubio warns of growing Russia-Ukraine war spillover threats",
+   "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "BBC News",
+   "title": "Rubio warns Ukraine war risks spreading into other countries",
+   "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "The Guardian",
+   "title": "Russian drone strikes near Kyiv’s German embassy as eight killed in attacks on Ukraine’s capital – Europe live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "DW",
+   "title": "Pope Leo condemns 'racist' West Bank church attacks by Israeli settlers",
+   "url": "https://www.dw.com/en/pope-leo-condemns-racist-west-bank-church-attacks-by-israeli-settlers/a-80115416?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Bangkok Post Business",
+   "title": "Ministry of Commerce hosts small business expo",
+   "url": "https://www.bangkokpost.com/business/general/3365161/ministry-of-commerce-hosts-small-business-expo",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Khaosod English",
+   "title": "Thai military tests automated system for Cambodia border fence",
+   "url": "https://www.khaosodenglish.com/news/2026/12/02/thai-military-tests-automated-system-for-cambodia-border-fence/",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "tensions",
+   "escalation",
+   "desecration",
+   "durability",
+   "transformative",
+   "resilience",
+   "impunity",
+   "encroached"
+  ],
+  "recycled_words": [
+   "broader",
+   "architecture",
+   "allocation",
+   "precautionary"
+  ],
+  "cover": {
+   "headline": "US Warns of Unimaginable Dangers as Ukraine War Threatens to Spread Beyond Borders",
+   "paragraphs": [
+    "During a gathering of NATO foreign ministers in Brussels on Wednesday, United States Secretary of State Marco Rubio warned that the ongoing war between Russia and Ukraine faces a severe risk of expanding into neighboring nations. Rubio stressed that any __broader__ escalation would create almost unimaginable dangers for global security. He stated that the only outcome worse than the current conflict is a war spreading into other sovereign states, pointing to recent military actions that have **encroached** on non-combatant territories and alliance members.",
+    "Security **tensions** have heightened across Europe following a series of alarming incidents outside the primary combat zone. Three Russian cruise missiles recently crashed on Polish territory, while warnings were issued regarding potential Russian sabotage operations in Denmark. Meanwhile, Ukrainian drones struck Russian vessels off the Libyan coast near Benghazi and in the Gulf of Finland. In response to the Benghazi strikes, Moscow summoned the ambassadors of Libya and Albania, alleging without presenting evidence that NATO personnel assisted Ukrainian forces in the region.",
+    "Violence also persisted within Ukraine as diplomatic talks continued in Brussels. A Russian attack targeting a bus station in the eastern city of Kharkiv killed six people and wounded twelve others. Ukrainian officials reported ongoing strikes across civilian areas and infrastructure. NATO Secretary-General Mark Rutte condemned the relentless actions, declaring that Russia must end the war and play ball in peace efforts. He emphasized that dangerous actions against alliance territory must come to a halt immediately.",
+    "To counter these escalating risks, Polish and Ukrainian officials urged NATO allies to consider shooting down incoming Russian missiles flying over Ukrainian airspace if they head toward alliance borders. Lithuanian Foreign Minister Kestutis Budrys expressed strong support for the proposal, arguing it is natural to act rather than accept missile incursions as a new normal. Belgian Foreign Minister Maxime Prevot also advocated strengthening the alliance response to prevent giving Moscow any sense of **impunity**, while Romania suggested regional responses if NATO consensus cannot be reached.",
+    "However, several key member states maintained a __precautionary__ stance to prevent direct military confrontation with Moscow. German Foreign Minister Johann Wadephul urged firmness and clarity, arguing that existing defensive measures remain appropriate and effective. Swedish Foreign Minister Maria Malmer Stenergard noted that intercepting missiles within an active war zone presents complex legal challenges, suggesting NATO focus instead on boosting military capabilities on its eastern flank in full accordance with international law.",
+    "Finnish Foreign Minister Elina Valtonen added that alliance members must carefully scrutinize all proposed measures, stressing that European nations do not wish to become active parties in the war. Polish Foreign Minister Radoslaw Sikorski similarly advised caution, stating that the proposal requires thorough analysis regarding its practical application before any final decisions are made. As discussions proceed, NATO leaders remain focused on protecting alliance airspace while carefully managing risks of wider European **escalation**."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Eight Dead as Russian Drones Strike Kyiv's Historic Center and German Embassy",
+    "paragraphs": [
+     "Russian drone strikes targeted the capital city of Kyiv on Wednesday, killing at least eight people and injuring dozens of residents. Ukrainian President Volodymyr Zelenskyy reported that the aerial attacks hit apartment buildings, essential energy infrastructure, and the historic center near the National Opera of Ukraine. The German Embassy building also suffered physical damage during the strikes.",
+     "NATO Secretary-General Mark Rutte rejected Russian demands to alter the security __architecture__ of Europe, calling Moscow's proposals completely unacceptable. He noted that NATO will continue to impose massive costs on Russia while maintaining strategic defense support. Ukrainian officials renewed urgent calls for international allies to send additional air defense systems, ammunition, and interceptors to protect civilian areas."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Pope Leo Condemns Attacks on West Bank Churches by Israeli Settlers",
+    "paragraphs": [
+     "Pope Leo XVI strongly condemned recent arson and graffiti attacks on two churches and a remote monastery in the occupied West Bank. Speaking at his weekly audience in Rome, the Pope expressed solidarity with Palestinian Christian communities and labeled the destruction as racist. He called for religious freedom and the protection of basic human rights for all residents in the region.",
+     "The **desecration** of these sacred sites triggered widespread international criticism and internal political debate within Israel. In response to public outcry, the Israeli military demolished six unauthorized settler outposts and arrested thirteen suspects connected to the incidents. Political leaders pledged to crack down on unauthorized construction and prevent further violence against civilian communities."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Ministry of Commerce Hosts SME Expo to Boost Business Growth",
+    "paragraphs": [
+     "The Ministry of Commerce is organizing MOC Expo 2026 at the Queen Sirikit National Convention Center from December 4 to 6. The event aims to create fresh business opportunities, elevate local trade, and expand market channels for small and medium-sized enterprises. Organizers anticipate the three-day gathering will generate at least 100 million baht in immediate economic value for participating vendors.",
+     "Visitors can explore products from over 200 businesses, featuring eco-friendly items, export-grade merchandise, innovative agricultural goods, and certified geographical indication specialties. Business matching zones connect local entrepreneurs with over 50 international buyers. Additionally, specialized consultation hubs offer free practical guidance on financial __allocation__, modern branding, tech integration, and real-world market trends to support long-term business growth."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Thai Military Tests Automated Surveillance Systems along Cambodian Border",
+    "paragraphs": [
+     "Thailand's Supreme Commander, General Ukit Boontanont, inspected the third phase of border fence construction in Chanthaburi province on Wednesday. The current phase covers 3.62 kilometers between border markers 55 and 59 in Pong Nam Ron district. Funded by the Hathaithip Fund, the total completed fence line will extend across 8.38 kilometers along the border road.",
+     "The updated border infrastructure incorporates automated surveillance technology, including high-resolution thermal cameras, to monitor cross-border movement continuously. The project includes a 60-meter bridge crossing over a khlong, a natural canal running through the border area. Armed forces officials also upgraded structural designs to improve the **durability** and weather resistance of over 100 fortified bunkers."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "paragraphs": [
+    "Modern entertainment has undergone a **transformative** shift through advanced digital sound design. From interactive video games to original streaming series, background audio no longer simply accompanies visual storytelling; it actively shapes emotional engagement. Contemporary composers combine traditional orchestral arrangements with electronic textures, creating immersive sonic environments that pull audiences deeper into narrative worlds.",
+    "This creative evolution relies heavily on technology that adjusts music dynamically based on audience interaction. In modern gaming, music tempo and instrumentation shift seamlessly in real time according to player actions. If a character enters a high-risk situation, the underlying score intensifies without awkward audio cuts, demonstrating remarkable technical flexibility.",
+    "Beyond technical innovation, sound designers emphasize emotional **resilience** in storytelling. Tonal shifts can subtly convey hope, anxiety, or relief long before a character speaks a single line of dialogue. Directors increasingly treat sound profiles as essential story elements, spending months crafting distinct audio identities for major visual projects.",
+    "As digital audio tools become more accessible to independent creators, production quality across the global entertainment industry continues to rise. Listeners now expect nuanced sound environments even in short-form content. Understanding these sound techniques allows creative teams to build memorable artistic works while establishing deeper connections with audiences nationwide."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Proposing a Meeting Reschedule",
+   "situation": "You need to ask a client to move an upcoming afternoon video call to a later time because of a sudden schedule conflict.",
+   "formal": "Due to an unexpected scheduling conflict, I would like to request that we reschedule our meeting later this afternoon.",
+   "neutral": "Something urgent came up on my calendar today, so could we move our afternoon call to a later time?",
+   "casual": "Hey, something popped up today. Can we push back our call this afternoon?",
+   "useful_phrases": [
+    "Due to an unexpected scheduling conflict",
+    "Could we move our call to...",
+    "Can we push back our meeting..."
+   ]
+  },
+  "trap": {
+   "title": "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "wrong": "I finished the quarterly sales report since two hours.",
+   "right": "I finished the quarterly sales report two hours ago.",
+   "explanation": "Thai speakers often use 'since' (influenced by using ตั้งแต่ for past time points) when calculating backwards from the present moment. In English, use 'ago' after a specific duration (such as 'two hours ago') to express how long before now an event occurred."
+  },
+  "word_bank": [
+   {
+    "word": "tensions",
+    "pos": "noun",
+    "definition": "A state of strained relations or pressure.",
+    "thai": "ความตึงเครียด",
+    "collocations": [
+     "high tensions",
+     "ease tensions",
+     "political tensions"
+    ],
+    "example": "Security **tensions** have heightened across Europe following a series of alarming incidents outside the primary combat zone."
+   },
+   {
+    "word": "escalation",
+    "pos": "noun",
+    "definition": "An increase in the intensity or seriousness of something.",
+    "thai": "การทวีความรุนแรง",
+    "collocations": [
+     "rapid escalation",
+     "avoid escalation",
+     "further escalation"
+    ],
+    "example": "Rubio stressed that any __broader__ escalation would create almost unimaginable dangers for global security."
+   },
+   {
+    "word": "desecration",
+    "pos": "noun",
+    "definition": "The action of treating a sacred place or thing with violent disrespect.",
+    "thai": "การลบหลู่สถานที่ศักดิ์สิทธิ์",
+    "collocations": [
+     "desecration of graves",
+     "temple desecration",
+     "act of desecration"
+    ],
+    "example": "The **desecration** of these sacred sites triggered widespread international criticism and internal political debate within Israel."
+   },
+   {
+    "word": "durability",
+    "pos": "noun",
+    "definition": "The ability to withstand wear, pressure, or damage.",
+    "thai": "ความคงทน",
+    "collocations": [
+     "product durability",
+     "enhance durability",
+     "long-term durability"
+    ],
+    "example": "Armed forces officials also upgraded structural designs to improve the **durability** and weather resistance of over 100 fortified bunkers."
+   },
+   {
+    "word": "transformative",
+    "pos": "adjective",
+    "definition": "Causing a profound or major change.",
+    "thai": "ซึ่งเปลี่ยนแปลงอย่างพลิกโฉม",
+    "collocations": [
+     "transformative experience",
+     "transformative effect",
+     "transformative power"
+    ],
+    "example": "Modern entertainment has undergone a **transformative** shift through advanced digital sound design."
+   },
+   {
+    "word": "resilience",
+    "pos": "noun",
+    "definition": "The capacity to recover quickly from difficulties.",
+    "thai": "ความยืดหยุ่นและการฟื้นตัว",
+    "collocations": [
+     "build resilience",
+     "mental resilience",
+     "economic resilience"
+    ],
+    "example": "Beyond technical innovation, sound designers emphasize emotional **resilience** in storytelling."
+   },
+   {
+    "word": "impunity",
+    "pos": "noun",
+    "definition": "Exemption from punishment or freedom from negative consequences.",
+    "thai": "การลอยนวลพ้นผิด",
+    "collocations": [
+     "act with impunity",
+     "sense of impunity",
+     "operate with impunity"
+    ],
+    "example": "Belgian Foreign Minister Maxime Prevot also advocated strengthening the alliance response to prevent giving Moscow any sense of **impunity**, while Romania suggested regional responses if NATO consensus cannot be reached."
+   },
+   {
+    "word": "encroached",
+    "pos": "verb",
+    "definition": "Intruded on a person's territory or a thing considered right.",
+    "thai": "รุกล้ำ",
+    "collocations": [
+     "encroached on land",
+     "encroached upon rights",
+     "encroached into territory"
+    ],
+    "example": "He stated that the only outcome worse than the current conflict is a war spreading into other sovereign states, pointing to recent military actions that have **encroached** on non-combatant territories and alliance members."
+   },
+   {
+    "word": "broader",
+    "pos": "adjective",
+    "definition": "Wider or more inclusive in scope.",
+    "thai": "กว้างขึ้น",
+    "collocations": [],
+    "example": "Rubio stressed that any __broader__ escalation would create almost unimaginable dangers for global security."
+   },
+   {
+    "word": "architecture",
+    "pos": "noun",
+    "definition": "The complex or carefully designed structure of something.",
+    "thai": "โครงสร้างพื้นฐาน",
+    "collocations": [],
+    "example": "NATO Secretary-General Mark Rutte rejected Russian demands to alter the security __architecture__ of Europe, calling Moscow's proposals completely unacceptable."
+   },
+   {
+    "word": "allocation",
+    "pos": "noun",
+    "definition": "The action or process of allocating shares or resources.",
+    "thai": "การจัดสรร",
+    "collocations": [],
+    "example": "Additionally, specialized consultation hubs offer free practical guidance on financial __allocation__, modern branding, tech integration, and real-world market trends to support long-term business growth."
+   },
+   {
+    "word": "precautionary",
+    "pos": "adjective",
+    "definition": "Done to prevent something unpleasant from happening.",
+    "thai": "เพื่อการป้องกันไว้ก่อน",
+    "collocations": [],
+    "example": "However, several key member states maintained a __precautionary__ stance to prevent direct military confrontation with Moscow."
+   }
+  ],
+  "activity": {
+   "instructions": "Complete the sentences by changing the form of the word in brackets to fit the grammatical context.",
+   "items": [
+    "The diplomats worked hard to lower the political ______ between the two countries. (tense)",
+    "We must avoid any further ______ of the military conflict in the region. (escalate)",
+    "Engineers tested the material to ensure its long-term ______ under extreme weather. (durable)",
+    "Digital technology has had a ______ effect on modern communication. (transform)",
+    "Strong leadership helps communities build emotional ______ after a disaster. (resilient)",
+    "The soldiers guarded the sacred shrine to prevent its ______ by vandals. (desecrate)"
+   ],
+   "answers": [
+    "tensions",
+    "escalation",
+    "durability",
+    "transformative",
+    "resilience",
+    "desecration"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "US Warns of Unimaginable Dangers as Ukraine War Threatens to Spread Beyond the Borders",
+    "corrected": "US Warns of Unimaginable Dangers as Ukraine War Threatens to Spread Beyond Borders",
+    "reason": "Unnecessary definite article before borders in this fixed idiom."
+   },
+   {
+    "sentence": "Eight Dead as Russian Drones Strike Kyiv Historic Center and German Embassy",
+    "corrected": "Eight Dead as Russian Drones Strike Kyiv's Historic Center and German Embassy",
+    "reason": "Missing possessive apostrophe for Kyiv."
+   },
+   {
+    "sentence": "Pope Leo Condemns Attacks at West Bank Churches by Israeli Settlers",
+    "corrected": "Pope Leo Condemns Attacks on West Bank Churches by Israeli Settlers",
+    "reason": "Incorrect preposition; use attacks on."
+   },
+   {
+    "sentence": "Ministry of Commerce Hosts SME Expo for Boost Business Growth",
+    "corrected": "Ministry of Commerce Hosts SME Expo to Boost Business Growth",
+    "reason": "Incorrect preposition; use the to-infinitive for purpose."
+   },
+   {
+    "sentence": "Thai Military Tests Automated Surveillance Systems along Cambodian Border",
+    "corrected": "Thai Military Tests Automated Surveillance Systems along the Cambodian Border",
+    "reason": "Missing definite article before the specific border."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Making plans in Spanish is lively and involves coordinating times and places with friends. Here are essential phrases to get your weekend organized.",
+   "phrases": [
+    {
+     "phrase": "Quedamos mañana",
+     "pronunciation": "Kay-dah-mos mah-nyah-nah",
+     "meaning": "Let us meet tomorrow"
+    },
+    {
+     "phrase": "¿A qué hora nos vemos?",
+     "pronunciation": "Ah kay oh-rah nos veh-mos",
+     "meaning": "What time are we meeting?"
+    },
+    {
+     "phrase": "Nos vemos el sábado",
+     "pronunciation": "Nos veh-mos el sah-bah-doh",
+     "meaning": "See you on Saturday"
+    }
+   ],
+   "root": {
+    "root": "Tempus",
+    "meaning": "Time",
+    "english_words": "Temporal, contemporary, temporary",
+    "note": "This Latin root relates to the passing of time and schedules in daily life."
+   },
+   "borrowed": {
+    "word": "Siesta",
+    "note": "Borrowed directly into English, it originally referred to the sixth hour of the day or a traditional midday rest."
+   },
+   "curious": {
+    "word": "Puente",
+    "pronunciation": "Pwen-teh",
+    "meaning": "Bridge (long weekend)",
+    "note": "In Spain, when a holiday falls on a Thursday or Tuesday, people often take a bridge day off to make a four-day weekend."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 470,
+  "world_1": 114,
+  "world_2": 114,
+  "thailand_1": 116,
+  "thailand_2": 109,
+  "feature": 200,
+  "real_english": 165,
+  "language_lab": 149,
+  "other_language": 125,
+  "word_bank": 413,
+  "total": 2145
+ },
+ "notes": [
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "world_1: 114 words (target 140–160)",
+  "world_2: 114 words (target 140–160)",
+  "thailand_1: 116 words (target 140–160)",
+  "thailand_2: 109 words (target 140–160)",
+  "feature: 200 words (target 310–370)",
+  "real_english: 165 words (target 260–320)",
+  "other_language: 125 words (target 140–190)",
+  "whole issue: 2145 words (target 2300–2700)",
+  "sentences over 35 words: cover.paragraphs[0] (36 words); cover.paragraphs[4] (37 words)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: HTTP 503 high demand",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: HTTP 503 high demand",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.5-flash-lite: ok"
+ ],
+ "fallback_used": true
+}
