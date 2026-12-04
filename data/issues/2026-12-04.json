@@ -1,0 +1,834 @@
+{
+ "plan": {
+  "date": "2026-12-04",
+  "date_long": "Friday, 4 December 2026",
+  "weekday": "Fri",
+  "issue_no": 36,
+  "language": "Italian",
+  "phrase_theme": "making plans",
+  "feature": "Food & Travel",
+  "opinion": "say_it_better",
+  "setting": "social & small talk",
+  "activity": "Mini crossword clues",
+  "trap": "Direct translation from Thai",
+  "avoid_star_words": [
+   "accessible",
+   "adulterant",
+   "advocacy",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "architecture",
+   "arsenal",
+   "assessment",
+   "autonomous",
+   "bipartisan",
+   "breaching",
+   "broader",
+   "burgeoning",
+   "candidacy",
+   "capitalizing",
+   "circumvent",
+   "clarification",
+   "coercion",
+   "cognitive",
+   "collaborate",
+   "commence",
+   "commendation",
+   "compensate",
+   "compostable",
+   "compromise",
+   "concessions",
+   "conducive",
+   "consecutive",
+   "consensus",
+   "contamination",
+   "contentious",
+   "coordinated",
+   "cordial",
+   "counterintelligence",
+   "counterpart",
+   "credible",
+   "culinary",
+   "culmination",
+   "culpability",
+   "curb",
+   "curriculum",
+   "deadlock",
+   "defied",
+   "deliberate",
+   "deploy",
+   "desecration",
+   "deterrence",
+   "detonate",
+   "dilapidated",
+   "discrepancy",
+   "dislodge",
+   "disparity",
+   "disperse",
+   "disproportionate",
+   "disruption",
+   "divergent",
+   "diversify",
+   "divert",
+   "durability",
+   "empower",
+   "encroached",
+   "encroachment",
+   "escalate",
+   "escalation",
+   "evacuate",
+   "evade",
+   "expertise",
+   "extinction",
+   "extradition",
+   "extramarital",
+   "facilitate",
+   "fall behind",
+   "fluctuations",
+   "forfeit",
+   "foster",
+   "framework",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "groomed",
+   "grounded",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "impasse",
+   "impediments",
+   "improvise",
+   "impunity",
+   "inaugural",
+   "incentives",
+   "indictment",
+   "inevitable",
+   "informant",
+   "infringes",
+   "ingested",
+   "integrate",
+   "interim",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "listing",
+   "literacy",
+   "logistics",
+   "malfunction",
+   "mandate",
+   "mayhem",
+   "measured",
+   "misconduct",
+   "misogyny",
+   "mitigate",
+   "monetize",
+   "monopoly",
+   "navigate",
+   "negligent",
+   "nuanced",
+   "occupancy",
+   "omnichannel",
+   "outperform",
+   "overreliance",
+   "oversight",
+   "paramount",
+   "pivotal",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "preservation",
+   "proactive",
+   "promptly",
+   "proportionately",
+   "recap",
+   "reciprocal",
+   "rectify",
+   "recurrent",
+   "relieve",
+   "relinquish",
+   "repercussions",
+   "resilience",
+   "resilient",
+   "resolution",
+   "retaliate",
+   "retaliation",
+   "sabotage",
+   "salvage",
+   "sanctuary",
+   "scavenge",
+   "scenarios",
+   "scrutiny",
+   "secular",
+   "sedentary",
+   "settlement",
+   "skeptical",
+   "slashed",
+   "slashing",
+   "solemn",
+   "solidarity",
+   "sovereignty",
+   "spearhead",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "stamina",
+   "standoff",
+   "straying",
+   "streamline",
+   "stunning",
+   "substantive",
+   "suspended",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "tangible",
+   "tensions",
+   "tolerance",
+   "transactional",
+   "transformative",
+   "transparency",
+   "turnaround",
+   "unaccounted for",
+   "unambiguous",
+   "unanimously",
+   "undergoes",
+   "underpin",
+   "unlawful",
+   "unpopulated",
+   "unprecedented",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrest",
+   "unsubstantiated",
+   "unsustainable",
+   "unveil",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "vulnerable",
+   "warrant"
+  ],
+  "review_pool": [
+   {
+    "word": "pivotal",
+    "taught_date": "2026-12-01",
+    "days_ago": 3
+   },
+   {
+    "word": "broader",
+    "taught_date": "2026-12-01",
+    "days_ago": 3
+   },
+   {
+    "word": "retaliate",
+    "taught_date": "2026-12-01",
+    "days_ago": 3
+   },
+   {
+    "word": "systematically",
+    "taught_date": "2026-12-01",
+    "days_ago": 3
+   },
+   {
+    "word": "contamination",
+    "taught_date": "2026-12-01",
+    "days_ago": 3
+   },
+   {
+    "word": "measured",
+    "taught_date": "2026-12-01",
+    "days_ago": 3
+   },
+   {
+    "word": "curriculum",
+    "taught_date": "2026-12-01",
+    "days_ago": 3
+   },
+   {
+    "word": "skeptical",
+    "taught_date": "2026-12-01",
+    "days_ago": 3
+   },
+   {
+    "word": "unlawful",
+    "taught_date": "2026-11-27",
+    "days_ago": 7
+   },
+   {
+    "word": "sabotage",
+    "taught_date": "2026-11-27",
+    "days_ago": 7
+   },
+   {
+    "word": "literacy",
+    "taught_date": "2026-11-27",
+    "days_ago": 7
+   },
+   {
+    "word": "consecutive",
+    "taught_date": "2026-11-27",
+    "days_ago": 7
+   },
+   {
+    "word": "hygiene",
+    "taught_date": "2026-11-27",
+    "days_ago": 7
+   },
+   {
+    "word": "proactive",
+    "taught_date": "2026-11-27",
+    "days_ago": 7
+   },
+   {
+    "word": "breaching",
+    "taught_date": "2026-11-27",
+    "days_ago": 7
+   },
+   {
+    "word": "hospitality",
+    "taught_date": "2026-11-27",
+    "days_ago": 7
+   },
+   {
+    "word": "commendation",
+    "taught_date": "2026-11-13",
+    "days_ago": 21
+   },
+   {
+    "word": "solemn",
+    "taught_date": "2026-11-13",
+    "days_ago": 21
+   },
+   {
+    "word": "interim",
+    "taught_date": "2026-11-13",
+    "days_ago": 21
+   },
+   {
+    "word": "burgeoning",
+    "taught_date": "2026-11-13",
+    "days_ago": 21
+   },
+   {
+    "word": "facilitate",
+    "taught_date": "2026-11-13",
+    "days_ago": 21
+   },
+   {
+    "word": "omnichannel",
+    "taught_date": "2026-11-13",
+    "days_ago": 21
+   },
+   {
+    "word": "empower",
+    "taught_date": "2026-11-13",
+    "days_ago": 21
+   },
+   {
+    "word": "cordial",
+    "taught_date": "2026-11-13",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'",
+   "Equipment is Uncountable",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Prepositions: 'Depend On' vs. 'Depend With'",
+   "Articles (a / an / the): Omitting Necessary Articles Before Specific Documents",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Questions",
+   "Direct Translation: 'Eat Water' for Drinking",
+   "Using 'Garbage' or 'Waste' as a Countable Noun",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Incorrect Preposition After 'Arrive'",
+   "Articles (a / an / the): Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Price' and 'Prize'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Alcohol'"
+  ],
+  "recent_opinions": [
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation",
+   "Should households switch to smart home automation for residential energy management?",
+   "Summarizing Key Points Before Ending a Team Call",
+   "Should software development teams ban automated code generators for junior developers?",
+   "Clarifying a Task Deadline via Workplace Email",
+   "Handling a Customer's Urgent Order Change",
+   "Should teams require members to turn cameras on during routine virtual meetings?",
+   "Joining a Group Meal at a Casual Social Event",
+   "Should urban residential communities switch entirely to mandatory neighborhood composting hubs?",
+   "Proposing an Action Item in a Project Call",
+   "Should working professionals completely disconnect from work communication channels during their annual leave?",
+   "Requesting Additional Time for a Project Deliverable",
+   "Resolving a Pricing Error at Checkout",
+   "Should digital remote workers adopt the local timezone of their host country?",
+   "Politely Declining an Order at a Group Dinner"
+  ],
+  "recent_features": [
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence",
+   "Transforming Your Living Space to Support Mental Well-Being",
+   "How Modern Film Scoring Shapes Storytelling Behind the Scenes",
+   "Building Digital Resilience in an Interconnected World",
+   "Nurturing Mental Recovery During Demanding Career Seasons",
+   "Mastering Effective Service Delivery and Customer Communication",
+   "Connecting Beyond Screens: Building Real Cultural Empathy in the Digital Age",
+   "Navigating Local Food Markets Abroad with Confidence and Ease",
+   "Building an Eco-Friendly Home: Simple Choices for Daily Impact",
+   "The Evolving World of Voice Acting in Video Games and Animation",
+   "The Hidden Energy Costs of Our Connected World",
+   "Recharging the Desk-Bound Professional: Small Shifts for Daily Energy",
+   "The Hidden Cost of Price Inconsistencies at Retail Checkouts",
+   "Digital Nomads: Navigating Cultural Differences in a Hyper-Connected World",
+   "Navigating Group Dining Across Cultures with Confidence"
+  ],
+  "recent_language_notes": [
+   "labor",
+   "agenda",
+   "pendolare",
+   "hospes",
+   "reception",
+   "abbiocco",
+   "via",
+   "piazza",
+   "vicolo",
+   "ducere",
+   "gondola",
+   "struscio",
+   "merx",
+   "fresco",
+   "Mercatino",
+   "gustus",
+   "al dente",
+   "scarpetta",
+   "espresso",
+   "barista",
+   "pausa",
+   "parlare",
+   "cappuccino",
+   "magari"
+  ],
+  "recent_news_titles": [
+   "Rubio warns of growing Russia-Ukraine war spillover threats",
+   "Rubio warns Ukraine war risks spreading into other countries",
+   "Russian drone strikes near Kyiv’s German embassy as eight killed in attacks on Ukraine’s capital – Europe live",
+   "Pope Leo condemns 'racist' West Bank church attacks by Israeli settlers",
+   "Ministry of Commerce hosts small business expo",
+   "Thai military tests automated system for Cambodia border fence",
+   "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+   "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
+   "Estonia shuts its border with Russia",
+   "Estonia's border shutdown with Russia poses dilemma for families",
+   "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+   "Thailand urged to halt mining chemical exports amid cross-border river pollution",
+   "AI, leaner teams reshape hiring outlook ahead of 2027"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "The Guardian",
+   "title": "Five killed in fire at Russian nuclear research centre",
+   "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "BBC News",
+   "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "Al Jazeera",
+   "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+   "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "NPR",
+   "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Khaosod English",
+   "title": "Haaland stunned by Thai footballer’s premature goal celebration",
+   "url": "https://www.khaosodenglish.com/life/socialmedia/2026/12/04/haaland-stunned-by-thai-footballers-premature-goal-celebration/",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post Business",
+   "title": "Malaysia's AirAsia, Thai AirAsia, Thai AirAsia X to add carbon surcharge on international routes",
+   "url": "https://www.bangkokpost.com/business/general/3366420/malaysias-airasia-thai-airasia-thai-airasia-x-to-add-carbon-surcharge-on-international-routes",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "hazardous",
+   "catastrophe",
+   "reassure",
+   "gruesome",
+   "dispute",
+   "unfamiliar",
+   "break the ice",
+   "etiquette"
+  ],
+  "recycled_words": [],
+  "cover": {
+   "headline": "Five Killed in Deadly Fire at Closed Russian Nuclear Centre",
+   "paragraphs": [
+    "A fatal fire broke out at a prominent Russian nuclear research facility in the Nizhny Novgorod region, killing five people during planned industrial operations. The incident occurred on Thursday evening at an industrial site connected to the Russian Federal Nuclear Centre, also known as the All-Russian Research Institute of Experimental Physics. While authorities confirmed the deaths on Friday, emergency officials moved quickly to **reassure** the public that the site did not suffer any catastrophic damage.",
+    "The secretive research complex is situated in the closed town of Sarov, approximately 370 kilometres or 300 miles south-east of Moscow. Historically recognized as Arzamas-16, the municipality holds significant historical importance as the birthplace of the Soviet atomic bomb. Because the municipality remains a restricted, closed settlement with limited public access, independent confirmation of the tragedy is exceedingly difficult to secure, leaving observers dependent on official press releases and administrative briefings.",
+    "State officials and corporate leaders emphasized that the blaze did not affect sensitive parts of the sprawling installation. In an official communication, the institute confirmed that the deadly fire occurred at a non-nuclear production area during scheduled maintenance works. The administration stated that the fire did not compromise buildings containing fissile materials, asserting that emergency teams had fully contained the event and averted a wider **catastrophe**.",
+    "Russia's emergencies ministry reported that radiation levels in the vicinity remained entirely normal and aligned with natural background values. Emergency response teams arrived promptly at the industrial grounds, successfully managing the aftermath of the flames. The government noted that an investigation into the precise cause of the event is actively underway, while local administrators insist that ordinary community safety has not been breached.",
+    "Kremlin spokesman Dmitry Peskov acknowledged the casualties on Friday, calling the outcome unfortunate but stating that the broader crisis had been resolved. Peskov announced that the state would direct its attention toward providing immediate financial and logistical assistance to the families of the workers who lost their lives. Local community officials similarly insisted that municipal life remains calm, with no wider civic crisis declared.",
+    "Although officials have categorized the aftermath as stabilized, the tragedy underlines the inherently **hazardous** working environments within complex state weapons laboratories. The research centre, operated by the state nuclear corporation Rosatom, continues to investigate the specific mechanical or procedural failure that initiated the deadly blaze."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Three Men Sentenced to Life for Hong Kong Model's Murder",
+    "paragraphs": [
+     "A Hong Kong court has sentenced the former husband, father-in-law, and brother-in-law of model Abby Choi to life imprisonment following their conviction for her **gruesome** murder. Choi went missing in February 2023, and police subsequently discovered her dismembered body inside a suburban village house. The three men had previously admitted to preventing the lawful burial of the body but denied murder charges throughout the proceedings.",
+     "Prosecutors explained that the killing stemmed from a financial **dispute** over a luxury property valued at 60 million Hong Kong dollars, which Choi had purchased. Evidence revealed that family members purchased knives and industrial mincing machinery before the attack occurred. Although the defense raised **skeptical** questions regarding an organized plot, physical evidence, including a hammer containing the former husband's DNA, firmly convinced the jury of their collective guilt.",
+     "Delivering the verdict, High Court Judge Brian Keith condemned the horrific nature of the crime, observing that four young children were left without their mother. The ruling concludes a landmark case that profoundly shaken the territory, where violent crimes remain exceptionally rare."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Venezuelan Opposition Figure Edmundo González Returns From Spain",
+    "paragraphs": [
+     "Venezuelan opposition figure Edmundo González returned to Caracas on Thursday after spending over two years in exile in Spain. The retired diplomat arrived alongside his wife at an airport outside the capital, greeted by opposition leader María Corina Machado and enthusiastic supporters. González originally fled the country in September 2024 to avoid detention amid government pressure following a disputed presidential race.",
+     "Although international observers recognized González as the actual winner of the 2024 election, Venezuelan authorities had declared Nicolás Maduro the victor and issued an arrest warrant for González. The political landscape shifted recently after American military personnel captured Maduro in Caracas to answer drug charges, leading Washington to cooperate with acting leader Delcy Rodríguez.",
+     "Prior to landing, González published a video emphasizing his continued obligation to foster a stable democratic future for the nation. Supporters accompanied his vehicle toward the capital, as Rodríguez simultaneously announced upcoming pardons for individuals accused of political unrest."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Erling Haaland Reacts to Thai Player's Early Celebration",
+    "paragraphs": [
+     "Manchester City superstar Erling Haaland shared his amusement online after viewing a viral video of young Thai footballer Chayanon Kamutasen. The amusing incident occurred during the Channel 7 seven-a-side tournament, a popular televised youth school football competition held in Thailand. The clip gained international traction when Haaland included the footage in a reaction video uploaded to his personal YouTube platform.",
+     "Haaland expressed genuine shock as he watched Chayanon dribble past the defending goalkeeper and begin celebrating energetically before kicking the ball into the net. Haaland jokingly remarked that his own manager would be furious if he celebrated prior to the ball actually crossing the goal line.",
+     "The lighthearted reaction has delighted Thai sports fans, making the young forward's premature celebration one of the competition's most memorable highlights. Haaland's clip quickly collected thousands of views, giving the Thai youth tournament remarkable worldwide attention."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "AirAsia Group Imposes New Carbon Surcharge on International Flights",
+    "paragraphs": [
+     "A budget aviation group has introduced a mandatory carbon fee on all overseas journeys to meet United Nations emissions targets. Starting January 15, passengers travelling on AirAsia, AirAsia X, Thai AirAsia, and Thai AirAsia X will pay a fee between 2 and 15 ringgit, roughly 15 to 120 baht. The exact price depends directly on individual route distances.",
+     "The newly introduced surcharges align with policies created by the International Civil Aviation Organization, a specialized UN body that requires carriers to offset their operational impact. Airlines will utilize the accumulated revenue to purchase recognized carbon offsets and sustainable aviation fuel. Airline representatives expect the **proactive** fee structure to counterbalance approximately 30 percent of an average passenger's carbon footprint.",
+     "About 130 member nations participate in the agreement, which compels carriers to purchase credits by January 2028 or confront steep regulatory fines. Thai international travelers should anticipate these additional charges when booking overseas itineraries across regional networks."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "paragraphs": [
+    "Traveling to new destinations offers an incredible opportunity to discover authentic local cultures through food. However, walking into dining establishments in **unfamiliar** cities can sometimes trigger unexpected stress. Between regional customs, dietary expectations, and dining habits, foreign travelers often worry about committing an embarrassing social misstep while ordering meals.",
+    "The secret to dining comfortably abroad begins with careful observation. Taking a few moments to watch how local diners interact before entering an establishment will prevent most blunders. In many countries, seating yourself at empty tables without greeting host staff is seen as **unlawful** disrespect of restaurant boundaries, while in casual street eateries, claiming open chairs immediately is standard practice. Observing whether locals pay at the counter or wait for table service saves time and confusion.",
+    "Tipping practices vary tremendously across borders and require prior research. In North America, adding fifteen to twenty percent is customary and expected by service staff, whereas in East Asia, leaving extra coins on the table can confuse servers or cause discomfort. Likewise, learning basic dining gestures, such as placing utensils together when finished or using your dominant hand to receive communal plates, displays thoughtful cultural respect.",
+    "Communication can be simple even when you do not speak the local language. Using friendly body language and learning basic greetings like 'please' and 'thank you' will instantly **break the ice** with servers. Carrying a digital card that translates common dietary restrictions helps avoid kitchen errors while demonstrating that you value the restaurant's operational flow.",
+    "Ultimately, mastering regional dining **etiquette** does not mean memorizing every obscure traditional convention. It is simply about adopting a **cordial**, attentive attitude. Embracing local meals with curiosity and respect will always guarantee warmer welcomes and truly unforgettable dining memories."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Starting a Conversation with an Acquaintance at a Reception",
+   "situation": "You see a professional acquaintance standing alone at an evening networking reception and want to join them for a polite conversation.",
+   "formal": "Good evening, Marcus. May I join you for a moment, or are you expecting someone shortly?",
+   "neutral": "Hi Marcus, do you mind if I join you? How has your week been going so far?",
+   "casual": "Hey Marcus! Mind if I pull up a chair? How have things been with you lately?",
+   "useful_phrases": [
+    "Do you mind if I join you?",
+    "How has your week been treating you?",
+    "Long time no see; what have you been working on?"
+   ]
+  },
+  "trap": {
+   "title": "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "wrong": "After our morning run in the park, let's go eat water at the cafe.",
+   "right": "After our morning run in the park, let's go drink some water at the cafe.",
+   "explanation": "Thai speakers often say 'eat water' because the everyday Thai verb กิน (kin) is colloquially used for both solid food and beverages, as in กินน้ำ (kin nam). In English, 'eat' is reserved exclusively for chewing solid food, whereas liquids require the verb 'drink' or 'have'."
+  },
+  "word_bank": [
+   {
+    "word": "hazardous",
+    "pos": "adjective",
+    "definition": "involving risk or danger, especially to health or safety",
+    "thai": "อันตราย",
+    "collocations": [
+     "hazardous waste",
+     "hazardous conditions",
+     "hazardous materials"
+    ],
+    "example": "Although officials have categorized the aftermath as stabilized, the tragedy underlines the inherently **hazardous** working environments within complex state weapons laboratories."
+   },
+   {
+    "word": "catastrophe",
+    "pos": "noun",
+    "definition": "an event causing great, sudden damage or suffering",
+    "thai": "หายนะ",
+    "collocations": [
+     "humanitarian catastrophe",
+     "environmental catastrophe",
+     "a sudden catastrophe"
+    ],
+    "example": "While authorities confirmed the deaths on Friday, emergency officials moved quickly to **reassure** the public that the site did not suffer any catastrophic damage."
+   },
+   {
+    "word": "reassure",
+    "pos": "verb",
+    "definition": "to say or do something that removes doubts or fears",
+    "thai": "ให้ความมั่นใจ",
+    "collocations": [
+     "reassure the public",
+     "reassure investors",
+     "seek to reassure"
+    ],
+    "example": "While authorities confirmed the deaths on Friday, emergency officials moved quickly to **reassure** the public that the site did not suffer any catastrophic damage."
+   },
+   {
+    "word": "gruesome",
+    "pos": "adjective",
+    "definition": "causing shock or horror due to violence or cruelty",
+    "thai": "น่าสยดสยอง",
+    "collocations": [
+     "gruesome murder",
+     "gruesome details",
+     "gruesome scene"
+    ],
+    "example": "A Hong Kong court has sentenced the former husband, father-in-law, and brother-in-law of model Abby Choi to life imprisonment following their conviction for her **gruesome** murder."
+   },
+   {
+    "word": "dispute",
+    "pos": "noun",
+    "definition": "a serious disagreement or argument between people or groups",
+    "thai": "ข้อพิพาท",
+    "collocations": [
+     "financial dispute",
+     "pay dispute",
+     "resolve a dispute"
+    ],
+    "example": "Prosecutors explained that the killing stemmed from a financial **dispute** over a luxury property valued at 60 million Hong Kong dollars, which Choi had purchased."
+   },
+   {
+    "word": "unfamiliar",
+    "pos": "adjective",
+    "definition": "not known or recognized; strange",
+    "thai": "ไม่คุ้นเคย",
+    "collocations": [
+     "unfamiliar territory",
+     "unfamiliar surroundings",
+     "unfamiliar environment"
+    ],
+    "example": "However, walking into dining establishments in **unfamiliar** cities can sometimes trigger unexpected stress."
+   },
+   {
+    "word": "break the ice",
+    "pos": "idiom",
+    "definition": "to make people feel more comfortable in a social situation",
+    "thai": "ผ่อนคลายบรรยากาศ",
+    "collocations": [],
+    "example": "Using friendly body language and learning basic greetings like 'please' and 'thank you' will instantly **break the ice** with servers."
+   },
+   {
+    "word": "etiquette",
+    "pos": "noun",
+    "definition": "the customary code of polite behavior in society or a profession",
+    "thai": "มารยาท",
+    "collocations": [],
+    "example": "Ultimately, mastering regional dining **etiquette** does not mean memorizing every obscure traditional convention."
+   }
+  ],
+  "activity": {
+   "instructions": "Solve the mini crossword clues using today's words. Letter counts are provided in brackets.",
+   "items": [
+    "Extremely dangerous to human health or safety (9)",
+    "A terrible event causing widespread destruction or misery (11)",
+    "To give someone confidence and remove their doubts (8)",
+    "Horrifying and shocking, usually involving violence (8)",
+    "An ongoing argument or disagreement over money or land (7)",
+    "Not known, recognized, or experienced before (11)"
+   ],
+   "answers": [
+    "hazardous",
+    "catastrophe",
+    "reassure",
+    "gruesome",
+    "dispute",
+    "unfamiliar"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "Officials tried to reassure public after the incident occurred.",
+    "corrected": "Officials tried to reassure the public after the incident occurred.",
+    "reason": "Missing article 'the' before 'public'."
+   },
+   {
+    "sentence": "The court heard details about a gruesome murder case yesterday.",
+    "corrected": "The court heard details about a gruesome murder case yesterday.",
+    "reason": "Sentence is correct as written."
+   },
+   {
+    "sentence": "They entered into a financial dispute on property ownership.",
+    "corrected": "They entered into a financial dispute over property ownership.",
+    "reason": "Incorrect preposition; use 'over' with 'dispute'."
+   },
+   {
+    "sentence": "Navigating through an unfamiliar city can cause stress.",
+    "corrected": "Navigating through an unfamiliar city can cause stress.",
+    "reason": "Sentence is correct as written."
+   },
+   {
+    "sentence": "Good manners and proper etiquette is essential in fine dining.",
+    "corrected": "Good manners and proper etiquette are essential in fine dining.",
+    "reason": "Subject-verb agreement error; plural subject requires 'are'."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Planning outings with friends in Italy relies on friendly, polite phrases to suggest times and places.",
+   "phrases": [
+    {
+     "phrase": "Ci vediamo dopo?",
+     "pronunciation": "chee veh-DYAH-moh DOH-poh",
+     "meaning": "Shall we see each other later?"
+    },
+    {
+     "phrase": "A che ora?",
+     "pronunciation": "ah kay OH-rah",
+     "meaning": "At what time?"
+    },
+    {
+     "phrase": "D'accordo!",
+     "pronunciation": "dahk-KOR-doh",
+     "meaning": "Agreed! / Deal!"
+    }
+   ],
+   "root": {
+    "root": "planum",
+    "meaning": "flat surface or level ground",
+    "english_words": "plain, plan, plane, explain",
+    "note": "This Latin root gave Italian the idea of setting out flat designs, leading to modern planning."
+   },
+   "borrowed": {
+    "word": "fiasco",
+    "note": "Originally referring to a glass bottle in Italian, it idiomatically came to mean a total failure or complete mess."
+   },
+   "curious": {
+    "word": "apericena",
+    "pronunciation": "ah-peh-ree-CHAY-nah",
+    "meaning": "An evening drink accompanied by enough food to replace dinner.",
+    "note": "A modern blend of aperitivo (drink) and cena (dinner) popular for social gatherings."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 384,
+  "world_1": 175,
+  "world_2": 154,
+  "thailand_1": 142,
+  "thailand_2": 154,
+  "feature": 285,
+  "real_english": 184,
+  "language_lab": 110,
+  "other_language": 113,
+  "word_bank": 303,
+  "total": 2151
+ },
+ "notes": [
+  "dropped 'proactive' from recycled_words: it does not appear in the articles",
+  "dropped 'skeptical' from recycled_words: it does not appear in the articles",
+  "dropped 'unlawful' from recycled_words: it does not appear in the articles",
+  "dropped 'cordial' from recycled_words: it does not appear in the articles",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 384 words (target 470–510)",
+  "real_english: 184 words (target 260–320)",
+  "word_bank: few collocations for 'break the ice'",
+  "word_bank: few collocations for 'etiquette'",
+  "language_lab: 110 words (target 150–260)",
+  "other_language: 113 words (target 140–190)",
+  "whole issue: 2151 words (target 2300–2700)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: HTTP 503 high demand",
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok"
+ ],
+ "fallback_used": false
+}

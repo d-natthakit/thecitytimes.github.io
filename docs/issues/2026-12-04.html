@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="sepia">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE CITY TIMES · Friday, 4 December 2026</title>
+<meta name="description" content="Friday, 4 December 2026: Five Killed in Deadly Fire at Closed Russian Nuclear Centre">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&family=Noto+Serif+Thai:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* ── Colours: sepia (default) and black & white ─────────────── */
+:root{--paper:#f3ead7;--ink:#2a2118;--muted:#6b5a45;--rule:#2a2118;--box:#ebdfc6}
+html[data-theme="bw"]{--paper:#ffffff;--ink:#111111;--muted:#555555;--rule:#111111;--box:#f1f1f1}
+
+/* ── Base ───────────────────────────────────────────────────── */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Source Serif 4",Georgia,"Noto Serif Thai",serif;font-size:17px;line-height:1.62}
+.page{max-width:1080px;margin:0 auto;padding:16px 16px 48px}
+section{margin-top:30px}
+h3{font-family:"Playfair Display",serif;font-weight:700;font-size:24px;line-height:1.2;margin:0 0 6px}
+h4{font-family:"Playfair Display",serif;font-size:16px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 8px}
+p{margin:0 0 .8em}
+ol{margin:0;padding-left:1.5em}
+li{margin-bottom:4px}
+[lang="th"]{font-family:"Noto Serif Thai",serif}
+.center{text-align:center}
+.inst{font-style:italic;color:var(--muted)}
+.ex{font-style:italic;color:var(--muted)}
+.small-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+/* ── Toolbar and masthead ───────────────────────────────────── */
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px;font-size:13px}
+.toolbar nav{display:flex;gap:14px;flex-wrap:wrap}
+.toolbar a{color:var(--ink)}
+.toolbar button{font:inherit;font-size:13px;background:transparent;color:var(--ink);border:1px solid var(--rule);padding:4px 10px;cursor:pointer}
+.masthead{text-align:center}
+.ears{display:flex;justify-content:space-between;gap:12px;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);line-height:1.4}
+.ears span:first-child{text-align:left}
+.ears span:last-child{text-align:right}
+.title{font-family:"UnifrakturMaguntia",serif;font-weight:400;font-size:clamp(42px,10vw,104px);line-height:1;margin:6px 0 12px}
+.dateline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;border-top:1px solid var(--rule);border-bottom:3px double var(--rule);padding:6px 0;font-size:12px;text-transform:uppercase;letter-spacing:.1em}
+
+/* ── Articles ───────────────────────────────────────────────── */
+.kicker{font-family:"Playfair Display",serif;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;border-top:2px solid var(--rule);border-bottom:1px solid var(--rule);padding:4px 0;margin:0 0 14px}
+.meta{margin:0 0 10px;font-size:14px}
+.level{display:inline-block;border:1px solid var(--ink);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:1px 6px}
+.cover h3{font-size:clamp(30px,5vw,46px);font-weight:900;text-align:center}
+.cover .meta{text-align:center}
+.feature h3{font-size:clamp(24px,3.6vw,32px)}
+.cols{column-gap:32px;column-rule:1px solid var(--rule)}
+@media(min-width:800px){.cover .cols,.feature .cols{column-count:2}}
+.dropcap::first-letter{float:left;font-family:"Playfair Display",serif;font-weight:900;font-size:4.2em;line-height:.8;padding:6px 8px 0 0}
+.stack>article+article{margin-top:20px;padding-top:16px;border-top:1px dashed var(--muted)}
+.rw::after{content:"\21BA";font-size:.75em;vertical-align:super;margin-left:1px;color:var(--muted)}   /* ↺ after review words */
+
+/* ── Layout grids (one column on phones) ────────────────────── */
+.grid2,.pair{display:grid;gap:24px}
+.grid3,.wb-grid{display:grid;gap:12px}
+@media(min-width:760px){
+ .grid2{grid-template-columns:1fr 1fr;gap:0}
+ .grid2>*:first-child{padding-right:24px}
+ .grid2>*:last-child{padding-left:24px;border-left:1px solid var(--rule)}
+ .pair{grid-template-columns:1fr 1fr;gap:16px}
+ .grid3{grid-template-columns:repeat(3,1fr)}
+ .wb-grid{grid-template-columns:1fr 1fr}
+}
+
+/* ── Boxes, Real English, Language Lab ──────────────────────── */
+.box{border:1px solid var(--rule);background:var(--box);padding:14px 16px}
+.box ul{margin:0;padding-left:1.2em}
+.lab{border:3px double var(--rule);background:var(--box);padding:18px 16px}
+.lab>div+div{margin-top:18px;padding-top:14px;border-top:1px solid var(--rule)}
+.wrong{text-decoration:line-through;text-decoration-thickness:1px}
+.wrong::before{content:"\2717\00a0";font-weight:700}   /* ✗ */
+.right::before{content:"\2713\00a0";font-weight:700}   /* ✓ */
+
+/* ── Word Bank ──────────────────────────────────────────────── */
+.wb-card{border:1px solid var(--rule);background:var(--box);padding:12px 14px}
+.wb-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.wb-word{font-family:"Playfair Display",serif;font-weight:700;font-size:19px}
+.wb-pos{font-style:italic;color:var(--muted);font-size:14px}
+.wb-thai{font-weight:600}
+.wb-def{margin:4px 0}
+.wb-coll{font-size:14px;margin:0 0 4px}
+.wb-card .ex{font-size:14px;margin:0}
+.wb-review{margin-top:14px}
+.wb-review li{margin-bottom:6px}
+/* Thai meaning hidden behind a small "ไทย" button */
+details.th{display:inline-block;border:0;padding:0;margin:0;vertical-align:baseline}
+details.th summary{list-style:none;display:inline-block;margin:0;font-family:"Noto Serif Thai",serif;font-size:12px;font-weight:600;letter-spacing:0;text-transform:none;border:1px solid var(--rule);padding:0 6px;line-height:1.5;cursor:pointer}
+details.th summary::-webkit-details-marker{display:none}
+details.th[open] summary{display:none}
+details.th[open] summary+*{display:inline}
+
+/* ── Tables, answer key, sources, archive, footer ───────────── */
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{border-bottom:1px solid var(--rule);padding:6px 8px;text-align:left;vertical-align:top}
+th{font-family:"Playfair Display",serif;text-transform:uppercase;font-size:12px;letter-spacing:.08em;border-bottom:2px solid var(--rule)}
+details{border:1px solid var(--rule);padding:10px 14px}
+summary{cursor:pointer;font-family:"Playfair Display",serif;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+details[open] summary{margin-bottom:12px}
+.sources{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.sources a{color:inherit}
+.archive-list{list-style:none;padding:0;margin:0}
+.archive-list li{display:flex;gap:16px;align-items:baseline;border-bottom:1px solid var(--rule);padding:10px 0;margin:0}
+.archive-list .d{color:var(--muted);font-size:13px;min-width:13em}
+.archive-list a{color:var(--ink);text-decoration:none;font-weight:700}
+.archive-list a:hover{text-decoration:underline}
+@media(max-width:640px){.archive-list li{flex-wrap:wrap;gap:2px 12px}.archive-list .d{min-width:0}}
+footer{margin-top:36px;border-top:3px double var(--rule);padding-top:8px;text-align:center;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+
+/* ── Print on A4 (all hidden answers and Thai meanings are shown) ── */
+@page{size:A4;margin:14mm}
+@media print{
+ html[data-theme]{--paper:#ffffff;--box:#ffffff}
+ .toolbar{display:none}
+ body{font-size:11pt}
+ article,.box,.wb-card,tr{break-inside:avoid}
+}</style>
+</head>
+<body>
+<div class="page">
+
+<div class="toolbar">
+  <nav>
+    <a href="../index.html">Today</a>
+    <a href="../archive.html">Archive</a>
+<a href="../issues/2026-12-02.html">&larr; Previous day</a>  </nav>
+  <button id="themeBtn" type="button">Black &amp; White</button>
+</div>
+
+<header class="masthead">
+  <div class="ears">
+    <span>Daily English for<br>Thai Professionals</span>
+    <span>Levels B1+ to C1<br>About 20 minutes</span>
+  </div>
+  <h1 class="title">The City Times</h1>
+  <div class="dateline">
+    <span>Friday, 4 December 2026</span>
+    <span>Bangkok Edition</span>
+  </div>
+</header>
+
+<section class="cover">
+  <h2 class="kicker">Cover Story</h2>
+  <article>
+    <h3>Five Killed in Deadly Fire at Closed Russian Nuclear Centre</h3>
+    <p class="meta"><span class="level">C1 · 3 min</span></p>
+    <div class="cols">
+<p class="dropcap">A fatal fire broke out at a prominent Russian nuclear research facility in the Nizhny Novgorod region, killing five people during planned industrial operations. The incident occurred on Thursday evening at an industrial site connected to the Russian Federal Nuclear Centre, also known as the All-Russian Research Institute of Experimental Physics. While authorities confirmed the deaths on Friday, emergency officials moved quickly to <strong>reassure</strong> the public that the site did not suffer any catastrophic damage.</p>
+<p>The secretive research complex is situated in the closed town of Sarov, approximately 370 kilometres or 300 miles south-east of Moscow. Historically recognized as Arzamas-16, the municipality holds significant historical importance as the birthplace of the Soviet atomic bomb. Because the municipality remains a restricted, closed settlement with limited public access, independent confirmation of the tragedy is exceedingly difficult to secure, leaving observers dependent on official press releases and administrative briefings.</p>
+<p>State officials and corporate leaders emphasized that the blaze did not affect sensitive parts of the sprawling installation. In an official communication, the institute confirmed that the deadly fire occurred at a non-nuclear production area during scheduled maintenance works. The administration stated that the fire did not compromise buildings containing fissile materials, asserting that emergency teams had fully contained the event and averted a wider <strong>catastrophe</strong>.</p>
+<p>Russia&#39;s emergencies ministry reported that radiation levels in the vicinity remained entirely normal and aligned with natural background values. Emergency response teams arrived promptly at the industrial grounds, successfully managing the aftermath of the flames. The government noted that an investigation into the precise cause of the event is actively underway, while local administrators insist that ordinary community safety has not been breached.</p>
+<p>Kremlin spokesman Dmitry Peskov acknowledged the casualties on Friday, calling the outcome unfortunate but stating that the broader crisis had been resolved. Peskov announced that the state would direct its attention toward providing immediate financial and logistical assistance to the families of the workers who lost their lives. Local community officials similarly insisted that municipal life remains calm, with no wider civic crisis declared.</p>
+<p>Although officials have categorized the aftermath as stabilized, the tragedy underlines the inherently <strong>hazardous</strong> working environments within complex state weapons laboratories. The research centre, operated by the state nuclear corporation Rosatom, continues to investigate the specific mechanical or procedural failure that initiated the deadly blaze.</p>
+    </div>
+  </article>
+</section>
+
+<section class="grid2">
+  <div class="stack">
+    <h2 class="kicker">World in Brief</h2>
+<article>
+  <h3>Three Men Sentenced to Life for Hong Kong Model&#39;s Murder</h3>
+  <p class="meta"><span class="level">B1+ · 2 min</span></p>
+<p>A Hong Kong court has sentenced the former husband, father-in-law, and brother-in-law of model Abby Choi to life imprisonment following their conviction for her <strong>gruesome</strong> murder. Choi went missing in February 2023, and police subsequently discovered her dismembered body inside a suburban village house. The three men had previously admitted to preventing the lawful burial of the body but denied murder charges throughout the proceedings.</p>
+<p>Prosecutors explained that the killing stemmed from a financial <strong>dispute</strong> over a luxury property valued at 60 million Hong Kong dollars, which Choi had purchased. Evidence revealed that family members purchased knives and industrial mincing machinery before the attack occurred. Although the defense raised <strong>skeptical</strong> questions regarding an organized plot, physical evidence, including a hammer containing the former husband&#39;s DNA, firmly convinced the jury of their collective guilt.</p>
+<p>Delivering the verdict, High Court Judge Brian Keith condemned the horrific nature of the crime, observing that four young children were left without their mother. The ruling concludes a landmark case that profoundly shaken the territory, where violent crimes remain exceptionally rare.</p>
+</article>
+<article>
+  <h3>Venezuelan Opposition Figure Edmundo González Returns From Spain</h3>
+  <p class="meta"><span class="level">B1+ · 2 min</span></p>
+<p>Venezuelan opposition figure Edmundo González returned to Caracas on Thursday after spending over two years in exile in Spain. The retired diplomat arrived alongside his wife at an airport outside the capital, greeted by opposition leader María Corina Machado and enthusiastic supporters. González originally fled the country in September 2024 to avoid detention amid government pressure following a disputed presidential race.</p>
+<p>Although international observers recognized González as the actual winner of the 2024 election, Venezuelan authorities had declared Nicolás Maduro the victor and issued an arrest warrant for González. The political landscape shifted recently after American military personnel captured Maduro in Caracas to answer drug charges, leading Washington to cooperate with acting leader Delcy Rodríguez.</p>
+<p>Prior to landing, González published a video emphasizing his continued obligation to foster a stable democratic future for the nation. Supporters accompanied his vehicle toward the capital, as Rodríguez simultaneously announced upcoming pardons for individuals accused of political unrest.</p>
+</article>
+  </div>
+  <div class="stack">
+    <h2 class="kicker">Thailand Today</h2>
+<article>
+  <h3>Erling Haaland Reacts to Thai Player&#39;s Early Celebration</h3>
+  <p class="meta"><span class="level">B1+ · 1 min</span></p>
+<p>Manchester City superstar Erling Haaland shared his amusement online after viewing a viral video of young Thai footballer Chayanon Kamutasen. The amusing incident occurred during the Channel 7 seven-a-side tournament, a popular televised youth school football competition held in Thailand. The clip gained international traction when Haaland included the footage in a reaction video uploaded to his personal YouTube platform.</p>
+<p>Haaland expressed genuine shock as he watched Chayanon dribble past the defending goalkeeper and begin celebrating energetically before kicking the ball into the net. Haaland jokingly remarked that his own manager would be furious if he celebrated prior to the ball actually crossing the goal line.</p>
+<p>The lighthearted reaction has delighted Thai sports fans, making the young forward&#39;s premature celebration one of the competition&#39;s most memorable highlights. Haaland&#39;s clip quickly collected thousands of views, giving the Thai youth tournament remarkable worldwide attention.</p>
+</article>
+<article>
+  <h3>AirAsia Group Imposes New Carbon Surcharge on International Flights</h3>
+  <p class="meta"><span class="level">B1+ · 2 min</span></p>
+<p>A budget aviation group has introduced a mandatory carbon fee on all overseas journeys to meet United Nations emissions targets. Starting January 15, passengers travelling on AirAsia, AirAsia X, Thai AirAsia, and Thai AirAsia X will pay a fee between 2 and 15 ringgit, roughly 15 to 120 baht. The exact price depends directly on individual route distances.</p>
+<p>The newly introduced surcharges align with policies created by the International Civil Aviation Organization, a specialized UN body that requires carriers to offset their operational impact. Airlines will utilize the accumulated revenue to purchase recognized carbon offsets and sustainable aviation fuel. Airline representatives expect the <strong>proactive</strong> fee structure to counterbalance approximately 30 percent of an average passenger&#39;s carbon footprint.</p>
+<p>About 130 member nations participate in the agreement, which compels carriers to purchase credits by January 2028 or confront steep regulatory fines. Thai international travelers should anticipate these additional charges when booking overseas itineraries across regional networks.</p>
+</article>
+  </div>
+</section>
+
+<section class="feature">
+  <h2 class="kicker">Feature · Food &amp; Travel</h2>
+  <article>
+    <h3>Eating Out in New Cities: A Traveler&#39;s Guide to Culinary Etiquette</h3>
+    <p class="meta"><span class="level">B2 · 2 min</span></p>
+    <div class="cols">
+<p>Traveling to new destinations offers an incredible opportunity to discover authentic local cultures through food. However, walking into dining establishments in <strong>unfamiliar</strong> cities can sometimes trigger unexpected stress. Between regional customs, dietary expectations, and dining habits, foreign travelers often worry about committing an embarrassing social misstep while ordering meals.</p>
+<p>The secret to dining comfortably abroad begins with careful observation. Taking a few moments to watch how local diners interact before entering an establishment will prevent most blunders. In many countries, seating yourself at empty tables without greeting host staff is seen as <strong>unlawful</strong> disrespect of restaurant boundaries, while in casual street eateries, claiming open chairs immediately is standard practice. Observing whether locals pay at the counter or wait for table service saves time and confusion.</p>
+<p>Tipping practices vary tremendously across borders and require prior research. In North America, adding fifteen to twenty percent is customary and expected by service staff, whereas in East Asia, leaving extra coins on the table can confuse servers or cause discomfort. Likewise, learning basic dining gestures, such as placing utensils together when finished or using your dominant hand to receive communal plates, displays thoughtful cultural respect.</p>
+<p>Communication can be simple even when you do not speak the local language. Using friendly body language and learning basic greetings like &#39;please&#39; and &#39;thank you&#39; will instantly <strong>break the ice</strong> with servers. Carrying a digital card that translates common dietary restrictions helps avoid kitchen errors while demonstrating that you value the restaurant&#39;s operational flow.</p>
+<p>Ultimately, mastering regional dining <strong>etiquette</strong> does not mean memorizing every obscure traditional convention. It is simply about adopting a <strong>cordial</strong>, attentive attitude. Embracing local meals with curiosity and respect will always guarantee warmer welcomes and truly unforgettable dining memories.</p>
+    </div>
+  </article>
+</section>
+
+<section>
+  <h2 class="kicker">Real English · Say It Better · Social &amp; Small Talk</h2>
+  <h3>Starting a Conversation with an Acquaintance at a Reception</h3>
+  <p class="meta"><span class="level">B2 · 2 min</span></p>
+  <p>You see a professional acquaintance standing alone at an evening networking reception and want to join them for a polite conversation.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Register</th><th>How to say it</th></tr></thead>
+    <tbody>
+      <tr><td>Formal</td><td>Good evening, Marcus. May I join you for a moment, or are you expecting someone shortly?</td></tr>
+      <tr><td>Neutral</td><td>Hi Marcus, do you mind if I join you? How has your week been going so far?</td></tr>
+      <tr><td>Casual</td><td>Hey Marcus! Mind if I pull up a chair? How have things been with you lately?</td></tr>
+    </tbody>
+  </table></div>
+  <div class="pair" style="margin-top:16px">
+    <div class="box">
+      <h4>Useful Phrases</h4>
+      <ul><li>Do you mind if I join you?</li><li>How has your week been treating you?</li><li>Long time no see; what have you been working on?</li></ul>
+    </div>
+    <div class="box">
+      <h4>Thai Speaker's Trap</h4>
+      <p class="small-label">Direct translation from Thai</p>
+      <p><strong>Direct Translation: &#39;Eat Water&#39; vs. &#39;Drink Water&#39;</strong></p>
+      <p class="wrong">After our morning run in the park, let&#39;s go eat water at the cafe.</p>
+      <p class="right">After our morning run in the park, let&#39;s go drink some water at the cafe.</p>
+      <p>Thai speakers often say &#39;eat water&#39; because the everyday Thai verb <span lang="th">กิน</span> (kin) is colloquially used for both solid food and beverages, as in <span lang="th">กินน้ำ</span> (kin nam). In English, &#39;eat&#39; is reserved exclusively for chewing solid food, whereas liquids require the verb &#39;drink&#39; or &#39;have&#39;.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="kicker">Language Lab</h2>
+  <div class="lab">
+    <div>
+      <h4>Mini crossword clues</h4>
+      <p class="inst">Solve the mini crossword clues using today&#39;s words. Letter counts are provided in brackets.</p>
+      <ol><li>Extremely dangerous to human health or safety (9)</li><li>A terrible event causing widespread destruction or misery (11)</li><li>To give someone confidence and remove their doubts (8)</li><li>Horrifying and shocking, usually involving violence (8)</li><li>An ongoing argument or disagreement over money or land (7)</li><li>Not known, recognized, or experienced before (11)</li></ol>
+    </div>
+    <div>
+      <h4>Error Identification</h4>
+      <p class="inst">Each sentence has one mistake. Find it and correct it.</p>
+      <ol><li>Officials tried to reassure public after the incident occurred.</li><li>The court heard details about a gruesome murder case yesterday.</li><li>They entered into a financial dispute on property ownership.</li><li>Navigating through an unfamiliar city can cause stress.</li><li>Good manners and proper etiquette is essential in fine dining.</li></ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="kicker">Word Bank</h2>
+  <p class="inst">&#9733; today's new words, in <strong>bold</strong> in the articles · &#8634; review words from earlier days · tap <em>ไทย</em> for the Thai meaning</p>
+  <div class="wb-grid">
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; hazardous</span> <span class="wb-pos">adjective</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">อันตราย</span></details>
+      </div>
+      <p class="wb-def">involving risk or danger, especially to health or safety</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> hazardous waste · hazardous conditions · hazardous materials</p><p class="ex">“Although officials have categorized the aftermath as stabilized, the tragedy underlines the inherently <strong>hazardous</strong> working environments within complex state weapons laboratories.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; catastrophe</span> <span class="wb-pos">noun</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">หายนะ</span></details>
+      </div>
+      <p class="wb-def">an event causing great, sudden damage or suffering</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> humanitarian catastrophe · environmental catastrophe · a sudden catastrophe</p><p class="ex">“While authorities confirmed the deaths on Friday, emergency officials moved quickly to <strong>reassure</strong> the public that the site did not suffer any catastrophic damage.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; reassure</span> <span class="wb-pos">verb</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">ให้ความมั่นใจ</span></details>
+      </div>
+      <p class="wb-def">to say or do something that removes doubts or fears</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> reassure the public · reassure investors · seek to reassure</p><p class="ex">“While authorities confirmed the deaths on Friday, emergency officials moved quickly to <strong>reassure</strong> the public that the site did not suffer any catastrophic damage.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; gruesome</span> <span class="wb-pos">adjective</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">น่าสยดสยอง</span></details>
+      </div>
+      <p class="wb-def">causing shock or horror due to violence or cruelty</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> gruesome murder · gruesome details · gruesome scene</p><p class="ex">“A Hong Kong court has sentenced the former husband, father-in-law, and brother-in-law of model Abby Choi to life imprisonment following their conviction for her <strong>gruesome</strong> murder.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; dispute</span> <span class="wb-pos">noun</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">ข้อพิพาท</span></details>
+      </div>
+      <p class="wb-def">a serious disagreement or argument between people or groups</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> financial dispute · pay dispute · resolve a dispute</p><p class="ex">“Prosecutors explained that the killing stemmed from a financial <strong>dispute</strong> over a luxury property valued at 60 million Hong Kong dollars, which Choi had purchased.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; unfamiliar</span> <span class="wb-pos">adjective</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">ไม่คุ้นเคย</span></details>
+      </div>
+      <p class="wb-def">not known or recognized; strange</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> unfamiliar territory · unfamiliar surroundings · unfamiliar environment</p><p class="ex">“However, walking into dining establishments in <strong>unfamiliar</strong> cities can sometimes trigger unexpected stress.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; break the ice</span> <span class="wb-pos">idiom</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">ผ่อนคลายบรรยากาศ</span></details>
+      </div>
+      <p class="wb-def">to make people feel more comfortable in a social situation</p>
+<p class="ex">“Using friendly body language and learning basic greetings like &#39;please&#39; and &#39;thank you&#39; will instantly <strong>break the ice</strong> with servers.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; etiquette</span> <span class="wb-pos">noun</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">มารยาท</span></details>
+      </div>
+      <p class="wb-def">the customary code of polite behavior in society or a profession</p>
+<p class="ex">“Ultimately, mastering regional dining <strong>etiquette</strong> does not mean memorizing every obscure traditional convention.”</p>    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="kicker">Other Languages · Italian</h2>
+  <h3>Making plans</h3>
+  <p>Planning outings with friends in Italy relies on friendly, polite phrases to suggest times and places.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Italian</th><th>Say it like</th><th>Meaning</th></tr></thead>
+    <tbody>
+<tr><td lang="it"><strong>Ci vediamo dopo?</strong></td><td>chee veh-DYAH-moh DOH-poh</td><td>Shall we see each other later?</td></tr>
+<tr><td lang="it"><strong>A che ora?</strong></td><td>ah kay OH-rah</td><td>At what time?</td></tr>
+<tr><td lang="it"><strong>D&#39;accordo!</strong></td><td>dahk-KOR-doh</td><td>Agreed! / Deal!</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid3" style="margin-top:16px">
+    <div class="box">
+      <h4>Word Root</h4>
+      <p><strong lang="it">planum</strong> = flat surface or level ground</p>
+      <p><span class="small-label">In English</span> plain, plan, plane, explain</p>
+      <p class="ex">This Latin root gave Italian the idea of setting out flat designs, leading to modern planning.</p>
+    </div>
+    <div class="box">
+      <h4>Borrowed into English</h4>
+      <p><strong>fiasco</strong></p>
+      <p>Originally referring to a glass bottle in Italian, it idiomatically came to mean a total failure or complete mess.</p>
+    </div>
+    <div class="box">
+      <h4>Curious Word</h4>
+      <p><strong lang="it">apericena</strong> <span class="wb-pos">ah-peh-ree-CHAY-nah</span></p>
+      <p>An evening drink accompanied by enough food to replace dinner.</p>
+      <p class="ex">A modern blend of aperitivo (drink) and cena (dinner) popular for social gatherings.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <details>
+    <summary>Answer Key · tap to reveal</summary>
+    <h4>Mini crossword clues</h4>
+    <ol><li>hazardous</li><li>catastrophe</li><li>reassure</li><li>gruesome</li><li>dispute</li><li>unfamiliar</li></ol>
+    <h4 style="margin-top:12px">Error Identification</h4>
+    <ol><li>Officials tried to reassure the public after the incident occurred. — <em>Missing article &#39;the&#39; before &#39;public&#39;.</em></li><li>The court heard details about a gruesome murder case yesterday. — <em>Sentence is correct as written.</em></li><li>They entered into a financial dispute over property ownership. — <em>Incorrect preposition; use &#39;over&#39; with &#39;dispute&#39;.</em></li><li>Navigating through an unfamiliar city can cause stress. — <em>Sentence is correct as written.</em></li><li>Good manners and proper etiquette are essential in fine dining. — <em>Subject-verb agreement error; plural subject requires &#39;are&#39;.</em></li></ol>
+  </details>
+</section>
+
+<section class="sources">
+  <h2 class="kicker">Sources</h2>
+  <ol>
+<li><a href="https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident" rel="noopener">The Guardian — Five killed in fire at Russian nuclear research centre</a></li>
+<li><a href="https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">BBC News — Five dead in serious incident at Russian nuclear centre, officials say</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss" rel="noopener">Al Jazeera — Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder</a></li>
+<li><a href="https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return" rel="noopener">NPR — Edmundo González, Venezuela&#39;s election winner, returns from exile in Spain</a></li>
+<li><a href="https://www.khaosodenglish.com/life/socialmedia/2026/12/04/haaland-stunned-by-thai-footballers-premature-goal-celebration/" rel="noopener">Khaosod English — Haaland stunned by Thai footballer’s premature goal celebration</a></li>
+<li><a href="https://www.bangkokpost.com/business/general/3366420/malaysias-airasia-thai-airasia-thai-airasia-x-to-add-carbon-surcharge-on-international-routes" rel="noopener">Bangkok Post Business — Malaysia&#39;s AirAsia, Thai AirAsia, Thai AirAsia X to add carbon surcharge on international routes</a></li>
+  </ol>
+</section>
+
+<footer>THE CITY TIMES · Friday, 4 December 2026 · Written with AI from the sources listed above</footer>
+
+</div>
+<script>
+// Sepia ⇄ black & white switch (remembered in this browser), and open every
+// hidden answer / Thai meaning when the page is printed.
+(function(){
+  var root = document.documentElement, btn = document.getElementById('themeBtn');
+  function setTheme(t){
+    root.setAttribute('data-theme', t);
+    btn.textContent = t === 'bw' ? 'Sepia' : 'Black & White';
+    try { localStorage.setItem('city-theme', t); } catch (e) {}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('city-theme'); } catch (e) {}
+  setTheme(saved === 'bw' ? 'bw' : 'sepia');
+  btn.addEventListener('click', function(){
+    setTheme(root.getAttribute('data-theme') === 'bw' ? 'sepia' : 'bw');
+  });
+  window.addEventListener('beforeprint', function(){
+    var d = document.querySelectorAll('details');
+    for (var i = 0; i < d.length; i++) { d[i].open = true; }
+  });
+})();</script>
+</body>
+</html>
