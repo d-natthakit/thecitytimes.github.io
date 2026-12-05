@@ -1,0 +1,922 @@
+{
+ "plan": {
+  "date": "2026-12-05",
+  "date_long": "Saturday, 5 December 2026",
+  "weekday": "Sat",
+  "issue_no": 37,
+  "language": "German",
+  "phrase_theme": "the weather",
+  "feature": "Cultures / Digital Life",
+  "opinion": "two_takes",
+  "setting": "",
+  "activity": "Odd one out",
+  "trap": "Word order & questions",
+  "avoid_star_words": [
+   "accessible",
+   "adulterant",
+   "advocacy",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "architecture",
+   "arsenal",
+   "assessment",
+   "bipartisan",
+   "breaching",
+   "break the ice",
+   "broader",
+   "burgeoning",
+   "candidacy",
+   "capitalizing",
+   "catastrophe",
+   "circumvent",
+   "clarification",
+   "coercion",
+   "cognitive",
+   "collaborate",
+   "commence",
+   "commendation",
+   "compensate",
+   "compostable",
+   "compromise",
+   "concessions",
+   "conducive",
+   "consecutive",
+   "consensus",
+   "contamination",
+   "contentious",
+   "cordial",
+   "counterintelligence",
+   "counterpart",
+   "culinary",
+   "culmination",
+   "culpability",
+   "curb",
+   "curriculum",
+   "deadlock",
+   "defied",
+   "deliberate",
+   "deploy",
+   "desecration",
+   "deterrence",
+   "detonate",
+   "dilapidated",
+   "discrepancy",
+   "dislodge",
+   "disparity",
+   "disperse",
+   "disproportionate",
+   "dispute",
+   "disruption",
+   "divergent",
+   "diversify",
+   "divert",
+   "durability",
+   "empower",
+   "encroached",
+   "encroachment",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "evade",
+   "expertise",
+   "extinction",
+   "extradition",
+   "extramarital",
+   "facilitate",
+   "fall behind",
+   "fluctuations",
+   "forfeit",
+   "foster",
+   "framework",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "groomed",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "impasse",
+   "impediments",
+   "impunity",
+   "inaugural",
+   "incentives",
+   "indictment",
+   "inevitable",
+   "informant",
+   "infringes",
+   "ingested",
+   "integrate",
+   "interim",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "listing",
+   "literacy",
+   "logistics",
+   "malfunction",
+   "mandate",
+   "mayhem",
+   "measured",
+   "misconduct",
+   "misogyny",
+   "mitigate",
+   "monetize",
+   "navigate",
+   "negligent",
+   "nuanced",
+   "occupancy",
+   "omnichannel",
+   "outperform",
+   "overreliance",
+   "paramount",
+   "pivotal",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "preservation",
+   "proactive",
+   "promptly",
+   "proportionately",
+   "reassure",
+   "recap",
+   "reciprocal",
+   "rectify",
+   "recurrent",
+   "relieve",
+   "relinquish",
+   "repercussions",
+   "resilience",
+   "resilient",
+   "resolution",
+   "retaliate",
+   "retaliation",
+   "sabotage",
+   "salvage",
+   "sanctuary",
+   "scavenge",
+   "scenarios",
+   "scrutiny",
+   "secular",
+   "sedentary",
+   "settlement",
+   "skeptical",
+   "slashed",
+   "solemn",
+   "solidarity",
+   "sovereignty",
+   "spearhead",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "stamina",
+   "standoff",
+   "straying",
+   "streamline",
+   "stunning",
+   "substantive",
+   "suspended",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "tangible",
+   "tensions",
+   "tolerance",
+   "transactional",
+   "transformative",
+   "transparency",
+   "turnaround",
+   "unaccounted for",
+   "unambiguous",
+   "unanimously",
+   "undergoes",
+   "underpin",
+   "unfamiliar",
+   "unlawful",
+   "unpopulated",
+   "unprecedented",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrest",
+   "unsubstantiated",
+   "unsustainable",
+   "unveil",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "vulnerable",
+   "warrant"
+  ],
+  "review_pool": [
+   {
+    "word": "hazardous",
+    "taught_date": "2026-12-04",
+    "days_ago": 1
+   },
+   {
+    "word": "catastrophe",
+    "taught_date": "2026-12-04",
+    "days_ago": 1
+   },
+   {
+    "word": "reassure",
+    "taught_date": "2026-12-04",
+    "days_ago": 1
+   },
+   {
+    "word": "gruesome",
+    "taught_date": "2026-12-04",
+    "days_ago": 1
+   },
+   {
+    "word": "dispute",
+    "taught_date": "2026-12-04",
+    "days_ago": 1
+   },
+   {
+    "word": "unfamiliar",
+    "taught_date": "2026-12-04",
+    "days_ago": 1
+   },
+   {
+    "word": "break the ice",
+    "taught_date": "2026-12-04",
+    "days_ago": 1
+   },
+   {
+    "word": "etiquette",
+    "taught_date": "2026-12-04",
+    "days_ago": 1
+   },
+   {
+    "word": "tensions",
+    "taught_date": "2026-12-02",
+    "days_ago": 3
+   },
+   {
+    "word": "escalation",
+    "taught_date": "2026-12-02",
+    "days_ago": 3
+   },
+   {
+    "word": "desecration",
+    "taught_date": "2026-12-02",
+    "days_ago": 3
+   },
+   {
+    "word": "durability",
+    "taught_date": "2026-12-02",
+    "days_ago": 3
+   },
+   {
+    "word": "transformative",
+    "taught_date": "2026-12-02",
+    "days_ago": 3
+   },
+   {
+    "word": "resilience",
+    "taught_date": "2026-12-02",
+    "days_ago": 3
+   },
+   {
+    "word": "impunity",
+    "taught_date": "2026-12-02",
+    "days_ago": 3
+   },
+   {
+    "word": "encroached",
+    "taught_date": "2026-12-02",
+    "days_ago": 3
+   },
+   {
+    "word": "contentious",
+    "taught_date": "2026-11-28",
+    "days_ago": 7
+   },
+   {
+    "word": "infringes",
+    "taught_date": "2026-11-28",
+    "days_ago": 7
+   },
+   {
+    "word": "uphold",
+    "taught_date": "2026-11-28",
+    "days_ago": 7
+   },
+   {
+    "word": "preliminary",
+    "taught_date": "2026-11-28",
+    "days_ago": 7
+   },
+   {
+    "word": "turnaround",
+    "taught_date": "2026-11-28",
+    "days_ago": 7
+   },
+   {
+    "word": "intervention",
+    "taught_date": "2026-11-28",
+    "days_ago": 7
+   },
+   {
+    "word": "cognitive",
+    "taught_date": "2026-11-28",
+    "days_ago": 7
+   },
+   {
+    "word": "frown upon",
+    "taught_date": "2026-11-28",
+    "days_ago": 7
+   },
+   {
+    "word": "groomed",
+    "taught_date": "2026-11-14",
+    "days_ago": 21
+   },
+   {
+    "word": "misconduct",
+    "taught_date": "2026-11-14",
+    "days_ago": 21
+   },
+   {
+    "word": "listing",
+    "taught_date": "2026-11-14",
+    "days_ago": 21
+   },
+   {
+    "word": "undergoes",
+    "taught_date": "2026-11-14",
+    "days_ago": 21
+   },
+   {
+    "word": "scrutiny",
+    "taught_date": "2026-11-14",
+    "days_ago": 21
+   },
+   {
+    "word": "inevitable",
+    "taught_date": "2026-11-14",
+    "days_ago": 21
+   },
+   {
+    "word": "unaccounted for",
+    "taught_date": "2026-11-14",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'",
+   "Equipment is Uncountable",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Prepositions: 'Depend On' vs. 'Depend With'",
+   "Articles (a / an / the): Omitting Necessary Articles Before Specific Documents",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Questions",
+   "Direct Translation: 'Eat Water' for Drinking",
+   "Using 'Garbage' or 'Waste' as a Countable Noun",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Incorrect Preposition After 'Arrive'",
+   "Articles (a / an / the): Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Price' and 'Prize'",
+   "Word Order in Indirect Questions"
+  ],
+  "recent_opinions": [
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation",
+   "Should households switch to smart home automation for residential energy management?",
+   "Summarizing Key Points Before Ending a Team Call",
+   "Should software development teams ban automated code generators for junior developers?",
+   "Clarifying a Task Deadline via Workplace Email",
+   "Handling a Customer's Urgent Order Change",
+   "Should teams require members to turn cameras on during routine virtual meetings?",
+   "Joining a Group Meal at a Casual Social Event",
+   "Should urban residential communities switch entirely to mandatory neighborhood composting hubs?",
+   "Proposing an Action Item in a Project Call",
+   "Should working professionals completely disconnect from work communication channels during their annual leave?",
+   "Requesting Additional Time for a Project Deliverable",
+   "Resolving a Pricing Error at Checkout",
+   "Should digital remote workers adopt the local timezone of their host country?"
+  ],
+  "recent_features": [
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence",
+   "Transforming Your Living Space to Support Mental Well-Being",
+   "How Modern Film Scoring Shapes Storytelling Behind the Scenes",
+   "Building Digital Resilience in an Interconnected World",
+   "Nurturing Mental Recovery During Demanding Career Seasons",
+   "Mastering Effective Service Delivery and Customer Communication",
+   "Connecting Beyond Screens: Building Real Cultural Empathy in the Digital Age",
+   "Navigating Local Food Markets Abroad with Confidence and Ease",
+   "Building an Eco-Friendly Home: Simple Choices for Daily Impact",
+   "The Evolving World of Voice Acting in Video Games and Animation",
+   "The Hidden Energy Costs of Our Connected World",
+   "Recharging the Desk-Bound Professional: Small Shifts for Daily Energy",
+   "The Hidden Cost of Price Inconsistencies at Retail Checkouts",
+   "Digital Nomads: Navigating Cultural Differences in a Hyper-Connected World"
+  ],
+  "recent_language_notes": [
+   "machen",
+   "Zeitgeist",
+   "Vorspeise",
+   "werk / wirken",
+   "Doppelgänger",
+   "Feierabendbier",
+   "Haus",
+   "Poltergeist",
+   "Fernweh",
+   "weg",
+   "autobahn",
+   "Zugzwang",
+   "fahren",
+   "Autobahn",
+   "Schwarzfahren",
+   "kaufen",
+   "Glockenspiel",
+   "Hamsterkauf",
+   "essen",
+   "delicatessen",
+   "Kummerspeck",
+   "trinken",
+   "Pretzel",
+   "Kaffeeklatsch",
+   "sprechen",
+   "Kindergarten",
+   "Feierabend"
+  ],
+  "recent_news_titles": [
+   "Five killed in fire at Russian nuclear research centre",
+   "Five dead in serious incident at Russian nuclear centre, officials say",
+   "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+   "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+   "Haaland stunned by Thai footballer’s premature goal celebration",
+   "Malaysia's AirAsia, Thai AirAsia, Thai AirAsia X to add carbon surcharge on international routes",
+   "Rubio warns of growing Russia-Ukraine war spillover threats",
+   "Rubio warns Ukraine war risks spreading into other countries",
+   "Russian drone strikes near Kyiv’s German embassy as eight killed in attacks on Ukraine’s capital – Europe live",
+   "Pope Leo condemns 'racist' West Bank church attacks by Israeli settlers",
+   "Ministry of Commerce hosts small business expo",
+   "Thai military tests automated system for Cambodia border fence"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "BBC News",
+   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "Al Jazeera",
+   "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "The Guardian",
+   "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
+   "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "Al Jazeera",
+   "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+   "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Bangkok Post",
+   "title": "Solar panel revision gets nod",
+   "url": "https://www.bangkokpost.com/thailand/general/3366585/solar-panel-revision-gets-nod",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post Business",
+   "title": "BoT seeks to enhance small firms' access to loans with alternative data",
+   "url": "https://www.bangkokpost.com/business/general/3366755/bot-seeks-to-enhance-small-firms-access-to-loans-with-alternative-data",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "reprimanded",
+   "stipulation",
+   "posthumous",
+   "clemency",
+   "bolstered",
+   "comprehensive",
+   "digital footprints",
+   "unsolicited"
+  ],
+  "recycled_words": [
+   "scrutiny",
+   "inevitable",
+   "hazardous",
+   "misconduct"
+  ],
+  "cover": {
+   "headline": "Former US Security Adviser John Bolton Given Six-Month Prison Sentence",
+   "paragraphs": [
+    "Former national security adviser John Bolton has been sentenced to six months in prison after pleading guilty to unlawfully retaining classified government records. The 78-year-old foreign policy veteran, who served during Donald Trump's first administration until his dismissal in September 2019, agreed to a plea deal with federal prosecutors in June. Alongside the custodial sentence, Bolton faces a 2.25-million-dollar financial penalty and the formal forfeiture of his federal retirement pension after more than four decades of continuous public service.",
+    "The charges against Bolton centered on his transmission of extensive, diary-style reflections containing top-secret government intelligence to his wife and daughter through unvetted, non-governmental email accounts. Significant portions of that sensitive material subsequently formed the core foundation of his published memoir, The Room Where It Happened. The controversial book depicted Donald Trump as uninformed regarding critical geopolitical matters, prompting intense White House legal challenges attempting to halt its publication prior to release.",
+    "Federal prosecutors had originally requested a five-year prison term, presenting Bolton's own previous statements in which he publicly condemned other government officials for mishandling sensitive state records. Prosecutors highlighted Bolton's harsh public criticism of former Secretary of State Hillary Clinton over her use of a private email server, as well as his rebuke of current defense officials who inadvertently shared operation details in unauthorized group chats.",
+    "During the sentencing proceeding, Judge Theodore Chuang formally **reprimanded** Bolton, noting that someone with decades of diplomatic experience absolutely should have recognized the legal boundaries surrounding national secrets. While the judge acknowledged Bolton's personal __misconduct__ was not as severe as cases where senior officials secured lenient treatment, he noted that lower-ranking government workers frequently faced harsh penalties for comparable mistakes. Judge Chuang declared that the judicial system could not uphold two conflicting sets of rules for high-ranking figures versus ordinary civil servants, requiring equal legal __scrutiny__.",
+    "Bolton spoke with visible emotion in court, acknowledging deep remorse for his contradictory behavior and admitting that his past criticisms of others constituted indefensible hypocrisy. He clarified that he documented his daily White House experiences solely to preserve an accurate historical record during a time of intense domestic transformation, rather than intending to assist foreign adversaries. Judge Chuang established an explicit **stipulation** requiring Bolton to surrender to prison authorities on 8 February.",
+    "Abbe Lowell, Bolton's defense counsel, stated that the judicial decision acknowledged the ambassador's lifetime of public service and sincere efforts to make amends. Meanwhile, federal intelligence officials declared that the prison term serves as an unmistakable warning to all security clearance holders that unauthorized handling of sensitive files brings serious accountability regardless of personal status. Following the ruling, Trump released public remarks labeling Bolton a total failure whose punishment was entirely appropriate."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Trump Issues Posthumous Pardon for Jazz Legend Billie Holiday",
+    "paragraphs": [
+     "President Donald Trump has granted a **posthumous** presidential pardon to celebrated jazz singer Billie Holiday. The vocalist, renowned for her haunting anti-lynching anthem Strange Fruit, had faced decades of federal law enforcement pressure over narcotics violations before dying in 1959.",
+     "Holiday served a prison sentence in 1947 after pleading guilty to drug possession. Trump previously highlighted Holiday as a potential figure for a planned national sculpture garden commemorating historic American icons. The move grants official **clemency** alongside recent pardons for baseball player Pete Rose and boxer Joe Louis.",
+     "The administration also issued dozens of additional pardons this week. These measures wiped clean records for several individuals convicted of non-violent drug offenses and environmental law infractions."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Supreme Court Clears Path for Execution of Fort Hood Gunman",
+    "paragraphs": [
+     "The US Supreme Court has rejected an emergency petition to delay the execution of Nidal Hasan, clearing the way for his death sentence by firing squad. Hasan, a former military psychiatrist, murdered 13 personnel at Texas's Fort Hood base in 2009.",
+     "Defense attorneys argued that Hasan should receive an opportunity to file a federal habeas corpus petition in civilian court before being put to death. Justice Department lawyers countered that military appeals had run their course and further legal delays were unwarranted.",
+     "Hasan's capital punishment marks the first execution stemming from a military court-martial since 1961. The scheduled sentence was briefly postponed by two days to facilitate travel for victims' relatives and survivors."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Ministry Adjusts Household Solar Subsidy Program to Boost Adoption",
+    "paragraphs": [
+     "A loan spending screening committee has approved revised terms for Thailand's household solar rooftop scheme. Finance permanent secretary Lavaron Sangsnit confirmed that the original 50-billion-baht total budget remains intact while individual incentives are adjusted.",
+     "Deputy Interior Minister Paleepole Suebwonglee explained that proposed subsidies would rise from 50,000 baht to between 70,000 and 75,000 baht per household. To lower upfront entry barriers, the government plans to cut bank guarantee obligations and reduce panel insurance deposits.",
+     "The program is **bolstered** by expanding system options to three or four kilowatts, allowing homeowners without plans to resell excess power to participate. The cabinet is scheduled to review the revised measures next Tuesday."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Bank of Thailand to Harness Alternative Data for Small Business Loans",
+    "paragraphs": [
+     "The Bank of Thailand is advancing its Data Exchange initiative to broaden financing access for small and medium-sized enterprises (SMEs). Central bank governor Vitai Ratanakorn announced that the framework aims to finalize institutional guidelines by early 2027.",
+     "Under the initiative, commercial lenders will evaluate tax records, utility payments, and corporate registration files alongside traditional credit histories. This setup provides a more **comprehensive** view of borrower liquidity and real earning capacity, helping firms that lack standard collateral.",
+     "The central bank noted that uneven recovery trends have left small businesses vulnerable despite strong investments in high-tech sectors. Central bank officials stated that incorporating diverse data sources will help mitigate credit risk across the wider economy."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "paragraphs": [
+    "Every click, comment, and casual upload creates an indelible record across the internet. In contemporary society, personal and professional identities intertwine on shared platforms. What once felt like temporary social chatter can now endure indefinitely. As global search engines and archiving tools evolve, managing our online presence has shifted from an occasional chore into an essential cultural skill.",
+    "Most professionals understand that prospective employers and colleagues routinely search their online histories. However, cultural expectations regarding digital expression vary widely. A joke shared on an open network might resonate with close peers while appearing unprofessional to an international client. Without mindful curation, old statements can resurface out of context, creating unforeseen personal complications.",
+    "Maintaining healthy **digital footprints** does not require erasing your personal voice or retreating from modern communication. Instead, it invites a deliberate mindset about what belongs in public forums versus private spaces. Conducting regular reviews of past posts, tightening privacy settings, and removing **unsolicited** tags on outdated photographs help ensure that your digital self accurately mirrors your current values and maturity.",
+    "Furthermore, participating thoughtfully in professional networks offers significant benefits. Sharing relevant industry insights and engaging in respectful discussions builds credibility over time. When used intentionally, public profiles can serve as living portfolios rather than unpredictable liabilities. Taking ownership of your online presence ensures your digital history supports your personal aspirations."
+   ],
+   "source_ids": []
+  },
+  "two_takes": {
+   "question": "Should urban professionals maintain active public social media accounts for career visibility?",
+   "view_a": {
+    "title": "Visibility Drives Opportunity",
+    "text": "Maintaining a public profile is an exceptional networking tool. Online platforms allow professionals to share insights, join industry discussions, and connect with global peers. Although some worry about privacy risks, an active online presence demonstrates currency and engagement. Even if unexpected __scrutiny__ can feel uncomfortable, thoughtful contributors steadily expand their career horizons. In today's interconnected landscape, hiding behind private accounts makes an __inevitable__ isolation from emerging workplace networks. Visibility builds personal credibility and ensures relevant stakeholders notice your accomplishments."
+   },
+   "view_b": {
+    "title": "Discretion Protects Boundaries",
+    "text": "Keeping personal profiles private remains the smartest professional approach. Constant broadcasting blurs boundaries between personal time and workplace performance. While public posts might occasionally attract career leads, an unvetted remark can prove __hazardous__ to your reputation years later. Privacy safeguards personal freedom, allowing individuals to speak candidly with genuine friends without constant anxiety about executive judgment. It seems reasonable to assume that real expertise is demonstrated through substantive daily results, not continuous digital self-promotion."
+   },
+   "phrases": [
+    {
+     "phrase": "Although some worry about privacy risks",
+     "function": "concession"
+    },
+    {
+     "phrase": "It seems reasonable to assume that",
+     "function": "hedging"
+    },
+    {
+     "phrase": "While public posts might occasionally attract career leads",
+     "function": "contrast"
+    }
+   ]
+  },
+  "trap": {
+   "title": "Word Order in Reported Wh- Questions",
+   "wrong": "She asked me where did I work before.",
+   "right": "She asked me where I worked before.",
+   "explanation": "Thai speakers often retain auxiliary question order in reported questions because Thai phrasing follows a direct sequence such as 'เธอถามฉันว่าฉันทำงานที่ไหน'. In English indirect speech, the clause adopts standard subject-verb statement order and drops auxiliary verbs like 'did'."
+  },
+  "word_bank": [
+   {
+    "word": "reprimanded",
+    "pos": "verb",
+    "definition": "officially criticized or scolded someone for doing something wrong",
+    "thai": "ถูกตำหนิอย่างเป็นทางการ",
+    "collocations": [
+     "sharply reprimanded",
+     "formally reprimanded",
+     "reprimanded by authorities"
+    ],
+    "example": "During the sentencing proceeding, Judge Theodore Chuang formally **reprimanded** Bolton, noting that someone with decades of diplomatic experience absolutely should have recognized the legal boundaries surrounding national secrets."
+   },
+   {
+    "word": "stipulation",
+    "pos": "noun",
+    "definition": "a clear condition or requirement that must be agreed to",
+    "thai": "ข้อกำหนดหรือเงื่อนไข",
+    "collocations": [
+     "contractual stipulation",
+     "clear stipulation",
+     "under the stipulation"
+    ],
+    "example": "Judge Chuang established an explicit **stipulation** requiring Bolton to surrender to prison authorities on 8 February."
+   },
+   {
+    "word": "posthumous",
+    "pos": "adjective",
+    "definition": "happening, awarded, or published after a person's death",
+    "thai": "เกิดขึ้นหรือได้รับหลังเสียชีวิต",
+    "collocations": [
+     "posthumous pardon",
+     "posthumous award",
+     "posthumous fame"
+    ],
+    "example": "President Donald Trump has granted a **posthumous** presidential pardon to celebrated jazz singer Billie Holiday."
+   },
+   {
+    "word": "clemency",
+    "pos": "noun",
+    "definition": "kindness or mercy shown by someone in power toward a criminal",
+    "thai": "การผ่อนผันโทษหรือการอภัยโทษ",
+    "collocations": [
+     "grant clemency",
+     "appeal for clemency",
+     "executive clemency"
+    ],
+    "example": "The move grants official **clemency** alongside recent pardons for baseball player Pete Rose and boxer Joe Louis."
+   },
+   {
+    "word": "bolstered",
+    "pos": "verb",
+    "definition": "strengthened, improved, or supported something",
+    "thai": "เสริมกำลังหรือหนุนให้แข็งแรงขึ้น",
+    "collocations": [
+     "bolstered confidence",
+     "bolstered by evidence",
+     "bolstered defenses"
+    ],
+    "example": "The program is **bolstered** by expanding system options to three or four kilowatts, allowing homeowners without plans to resell excess power to participate."
+   },
+   {
+    "word": "comprehensive",
+    "pos": "adjective",
+    "definition": "including everything or almost everything necessary; thorough",
+    "thai": "ครอบคลุมทุกด้านหรือรอบด้าน",
+    "collocations": [
+     "comprehensive review",
+     "comprehensive study",
+     "comprehensive approach"
+    ],
+    "example": "This setup provides a more **comprehensive** view of borrower liquidity and real earning capacity, helping firms that lack standard collateral."
+   },
+   {
+    "word": "digital footprints",
+    "pos": "noun",
+    "definition": "the record of all online activities, posts, and data left by a person",
+    "thai": "ร่องรอยกิจกรรมบนโลกดิจิทัล",
+    "collocations": [
+     "track digital footprints",
+     "manage digital footprints",
+     "erase digital footprints"
+    ],
+    "example": "Maintaining healthy **digital footprints** does not require erasing your personal voice or retreating from modern communication."
+   },
+   {
+    "word": "unsolicited",
+    "pos": "adjective",
+    "definition": "not asked for and given or sent without request",
+    "thai": "ที่ไม่ได้รับการร้องขอหรือไม่ต้องการ",
+    "collocations": [
+     "unsolicited advice",
+     "unsolicited calls",
+     "unsolicited feedback"
+    ],
+    "example": "Conducting regular reviews of past posts, tightening privacy settings, and removing **unsolicited** tags on outdated photographs help ensure that your digital self accurately mirrors your current values and maturity."
+   },
+   {
+    "word": "scrutiny",
+    "pos": "noun",
+    "definition": "careful and thorough examination of something or someone",
+    "thai": "การตรวจสอบอย่างละเอียดถี่ถ้วน",
+    "collocations": [],
+    "example": "Judge Chuang declared that the judicial system could not uphold two conflicting sets of rules for high-ranking figures versus ordinary civil servants, requiring equal legal __scrutiny__."
+   },
+   {
+    "word": "inevitable",
+    "pos": "adjective",
+    "definition": "certain to happen and impossible to prevent",
+    "thai": "หลีกเลี่ยงไม่ได้",
+    "collocations": [],
+    "example": "In today's interconnected landscape, hiding behind private accounts makes an __inevitable__ isolation from emerging workplace networks."
+   },
+   {
+    "word": "hazardous",
+    "pos": "adjective",
+    "definition": "dangerous, especially to health, safety, or well-being",
+    "thai": "เป็นอันตราย",
+    "collocations": [],
+    "example": "While public posts might occasionally attract career leads, an unvetted remark can prove __hazardous__ to your reputation years later."
+   },
+   {
+    "word": "misconduct",
+    "pos": "noun",
+    "definition": "unacceptable, bad, or improper professional behavior",
+    "thai": "การประพฤติมิชอบ",
+    "collocations": [],
+    "example": "While the judge acknowledged Bolton's personal __misconduct__ was not as severe as cases where senior officials secured lenient treatment, he noted that lower-ranking government workers frequently faced harsh penalties for comparable mistakes."
+   }
+  ],
+  "activity": {
+   "instructions": "In each item, choose the one word that DOES NOT commonly collocate with the capitalized word.",
+   "items": [
+    "REPRIMAND: (a) sharply (b) severely (c) officially (d) proudly",
+    "STIPULATION: (a) contractual (b) strict (c) juicy (d) clear",
+    "CLEMENCY: (a) grant (b) beg (c) seek (d) bake",
+    "BOLSTER: (a) morale (b) economy (c) mistake (d) defense",
+    "COMPREHENSIVE: (a) report (b) exam (c) guide (d) liquid",
+    "UNSOLICITED: (a) proposal (b) advice (c) email (d) hunger"
+   ],
+   "answers": [
+    "(d) proudly — reprimand implies disapproval or scolding, so it cannot be done proudly.",
+    "(c) juicy — stipulation refers to legal or formal terms, which cannot be juicy.",
+    "(d) bake — clemency is legal mercy and connects with verbs like grant, beg, or seek, not cooking actions.",
+    "(c) mistake — bolster means to strengthen or support, which applies to morale, defenses, or economies, not errors.",
+    "(d) liquid — comprehensive describes broad, detailed coverage of information, not physical substances.",
+    "(d) hunger — unsolicited describes unasked-for information, messages, or offers, not biological sensations."
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "The former adviser received a six-month sentence after facing public scrutiny for his action.",
+    "corrected": "The former adviser received a six-month sentence after facing public scrutiny for his actions.",
+    "reason": "plural noun needed for repeated deeds"
+   },
+   {
+    "sentence": "Supporters were delighted when the singer received a posthumous pardon in honour for her legacy.",
+    "corrected": "Supporters were delighted when the singer received a posthumous pardon in honour of her legacy.",
+    "reason": "wrong preposition after 'in honour'"
+   },
+   {
+    "sentence": "The energy ministry decided to adjust household subsidies for bolster renewable adoption.",
+    "corrected": "The energy ministry decided to adjust household subsidies to bolster renewable adoption.",
+    "reason": "infinitive of purpose requires 'to'"
+   },
+   {
+    "sentence": "Using alternative financial data helps small businesses avoid inevitable delays during loan evaluation.",
+    "corrected": "Using alternative financial data helps small businesses avoid an inevitable delay during loan evaluation.",
+    "reason": "uncountable abstract phrase or singular article"
+   },
+   {
+    "sentence": "Leaving improper digital footprints can produce hazardous consequences to someone's long-term career.",
+    "corrected": "Leaving improper digital footprints can produce hazardous consequences for someone's long-term career.",
+    "reason": "wrong preposition after 'consequences'"
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Talking about the weather is the ultimate social icebreaker across Germany, Austria, and Switzerland.",
+   "phrases": [
+    {
+     "phrase": "Wie ist das Wetter?",
+     "pronunciation": "vee ist dahs VET-ter",
+     "meaning": "How is the weather?"
+    },
+    {
+     "phrase": "Es regnet heute.",
+     "pronunciation": "es REHG-net HOY-teh",
+     "meaning": "It is raining today."
+    },
+    {
+     "phrase": "Die Sonne scheint.",
+     "pronunciation": "dee ZON-neh shy-nt",
+     "meaning": "The sun is shining."
+    }
+   ],
+   "root": {
+    "root": "Wetter",
+    "meaning": "weather or atmospheric conditions",
+    "english_words": "weather, wither, wind",
+    "note": "Both German 'Wetter' and English 'weather' share Proto-Germanic ancestry referring to air currents and atmospheric conditions."
+   },
+   "borrowed": {
+    "word": "foehn",
+    "note": "English borrowed this meteorological term from the German 'Föhn', which names a warm, dry south wind blowing down Alpine slopes."
+   },
+   "curious": {
+    "word": "Kaiserwetter",
+    "pronunciation": "KY-zer-vet-ter",
+    "meaning": "glorious, cloudless sunny weather",
+    "note": "This colorful idiom literally means emperor weather, recalling bright sunny days once associated with public royal celebrations."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 447,
+  "world_1": 115,
+  "world_2": 113,
+  "thailand_1": 108,
+  "thailand_2": 113,
+  "feature": 222,
+  "real_english": 252,
+  "language_lab": 136,
+  "other_language": 114,
+  "word_bank": 449,
+  "total": 2325
+ },
+ "notes": [
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "world_1: 115 words (target 140–160)",
+  "world_2: 113 words (target 140–160)",
+  "thailand_1: 108 words (target 140–160)",
+  "thailand_2: 113 words (target 140–160)",
+  "feature: 222 words (target 310–370)",
+  "other_language: 114 words (target 140–190)",
+  "sentences over 35 words: cover.paragraphs[2] (39 words)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: ok"
+ ],
+ "fallback_used": false
+}
