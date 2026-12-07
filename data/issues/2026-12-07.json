@@ -1,0 +1,900 @@
+{
+ "plan": {
+  "date": "2026-12-07",
+  "date_long": "Monday, 7 December 2026",
+  "weekday": "Mon",
+  "issue_no": 39,
+  "language": "French",
+  "phrase_theme": "the weather",
+  "feature": "Health & Wellbeing",
+  "opinion": "say_it_better",
+  "setting": "workplace email",
+  "activity": "Collocation match",
+  "trap": "Articles (a / an / the)",
+  "avoid_star_words": [
+   "accessible",
+   "advocacy",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "architecture",
+   "arsenal",
+   "assessment",
+   "bipartisan",
+   "bolstered",
+   "breaching",
+   "break the ice",
+   "broader",
+   "burgeoning",
+   "candidacy",
+   "capitalizing",
+   "catalyst",
+   "catastrophe",
+   "circumvent",
+   "clarification",
+   "clemency",
+   "cognitive",
+   "collaborate",
+   "commence",
+   "commendation",
+   "compensate",
+   "compostable",
+   "comprehensive",
+   "compromise",
+   "concessions",
+   "condemned",
+   "conducive",
+   "consecutive",
+   "contamination",
+   "contentious",
+   "cordial",
+   "counterintelligence",
+   "counterpart",
+   "culmination",
+   "culpability",
+   "curb",
+   "curriculum",
+   "deadlock",
+   "deliberate",
+   "deploy",
+   "desecration",
+   "deterrence",
+   "detonate",
+   "digital footprints",
+   "dilapidated",
+   "discrepancy",
+   "dislodge",
+   "disparity",
+   "disperse",
+   "disproportionate",
+   "dispute",
+   "disruption",
+   "divergent",
+   "diversify",
+   "divert",
+   "durability",
+   "embroiled",
+   "empower",
+   "encroached",
+   "encroachment",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "evade",
+   "expertise",
+   "extradition",
+   "extramarital",
+   "facilitate",
+   "fall behind",
+   "fallout",
+   "forfeit",
+   "framework",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "groomed",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "impasse",
+   "impediments",
+   "impunity",
+   "inaugural",
+   "incentives",
+   "indictment",
+   "inevitable",
+   "informant",
+   "infringes",
+   "ingested",
+   "insurgency",
+   "integrate",
+   "interim",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "listing",
+   "literacy",
+   "logistics",
+   "malfunction",
+   "mandate",
+   "mayhem",
+   "measured",
+   "misconduct",
+   "misogyny",
+   "mitigate",
+   "monetize",
+   "navigate",
+   "negligent",
+   "nuanced",
+   "occupancy",
+   "omnichannel",
+   "outperform",
+   "overreliance",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "preservation",
+   "proactive",
+   "promptly",
+   "proportionately",
+   "reassure",
+   "recap",
+   "reciprocal",
+   "rectify",
+   "recurrent",
+   "relieve",
+   "relinquish",
+   "repercussions",
+   "reprimanded",
+   "resilience",
+   "resilient",
+   "resolution",
+   "retaliate",
+   "retaliation",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scenarios",
+   "scrutiny",
+   "secular",
+   "sedentary",
+   "settlement",
+   "skeptical",
+   "slashed",
+   "solemn",
+   "solidarity",
+   "sovereignty",
+   "spearhead",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "stamina",
+   "standoff",
+   "stipulation",
+   "straying",
+   "streamline",
+   "stunning",
+   "substantive",
+   "suspended",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "tangible",
+   "tensions",
+   "tolerance",
+   "transactional",
+   "transformative",
+   "transparency",
+   "turnaround",
+   "unaccounted for",
+   "unambiguous",
+   "unanimously",
+   "undergoes",
+   "underpin",
+   "unfamiliar",
+   "unison",
+   "unlawful",
+   "unpopulated",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrest",
+   "unsolicited",
+   "unsubstantiated",
+   "unsustainable",
+   "unveil",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "vulnerable",
+   "warrant"
+  ],
+  "review_pool": [
+   {
+    "word": "catalyst",
+    "taught_date": "2026-12-06",
+    "days_ago": 1
+   },
+   {
+    "word": "condemned",
+    "taught_date": "2026-12-06",
+    "days_ago": 1
+   },
+   {
+    "word": "embroiled",
+    "taught_date": "2026-12-06",
+    "days_ago": 1
+   },
+   {
+    "word": "fallout",
+    "taught_date": "2026-12-06",
+    "days_ago": 1
+   },
+   {
+    "word": "headway",
+    "taught_date": "2026-12-06",
+    "days_ago": 1
+   },
+   {
+    "word": "insurgency",
+    "taught_date": "2026-12-06",
+    "days_ago": 1
+   },
+   {
+    "word": "unison",
+    "taught_date": "2026-12-06",
+    "days_ago": 1
+   },
+   {
+    "word": "hazardous",
+    "taught_date": "2026-12-04",
+    "days_ago": 3
+   },
+   {
+    "word": "catastrophe",
+    "taught_date": "2026-12-04",
+    "days_ago": 3
+   },
+   {
+    "word": "reassure",
+    "taught_date": "2026-12-04",
+    "days_ago": 3
+   },
+   {
+    "word": "gruesome",
+    "taught_date": "2026-12-04",
+    "days_ago": 3
+   },
+   {
+    "word": "dispute",
+    "taught_date": "2026-12-04",
+    "days_ago": 3
+   },
+   {
+    "word": "unfamiliar",
+    "taught_date": "2026-12-04",
+    "days_ago": 3
+   },
+   {
+    "word": "break the ice",
+    "taught_date": "2026-12-04",
+    "days_ago": 3
+   },
+   {
+    "word": "etiquette",
+    "taught_date": "2026-12-04",
+    "days_ago": 3
+   },
+   {
+    "word": "take steps",
+    "taught_date": "2026-11-30",
+    "days_ago": 7
+   },
+   {
+    "word": "paramount",
+    "taught_date": "2026-11-30",
+    "days_ago": 7
+   },
+   {
+    "word": "vigilant",
+    "taught_date": "2026-11-30",
+    "days_ago": 7
+   },
+   {
+    "word": "standoff",
+    "taught_date": "2026-11-30",
+    "days_ago": 7
+   },
+   {
+    "word": "unravels",
+    "taught_date": "2026-11-30",
+    "days_ago": 7
+   },
+   {
+    "word": "divert",
+    "taught_date": "2026-11-30",
+    "days_ago": 7
+   },
+   {
+    "word": "compromise",
+    "taught_date": "2026-11-30",
+    "days_ago": 7
+   },
+   {
+    "word": "underpin",
+    "taught_date": "2026-11-30",
+    "days_ago": 7
+   },
+   {
+    "word": "culpability",
+    "taught_date": "2026-11-16",
+    "days_ago": 21
+   },
+   {
+    "word": "repercussions",
+    "taught_date": "2026-11-16",
+    "days_ago": 21
+   },
+   {
+    "word": "impediments",
+    "taught_date": "2026-11-16",
+    "days_ago": 21
+   },
+   {
+    "word": "encroachment",
+    "taught_date": "2026-11-16",
+    "days_ago": 21
+   },
+   {
+    "word": "sovereignty",
+    "taught_date": "2026-11-16",
+    "days_ago": 21
+   },
+   {
+    "word": "clarification",
+    "taught_date": "2026-11-16",
+    "days_ago": 21
+   },
+   {
+    "word": "unambiguous",
+    "taught_date": "2026-11-16",
+    "days_ago": 21
+   },
+   {
+    "word": "promptly",
+    "taught_date": "2026-11-16",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'",
+   "Equipment is Uncountable",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Prepositions: 'Depend On' vs. 'Depend With'",
+   "Articles (a / an / the): Omitting Necessary Articles Before Specific Documents",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Questions",
+   "Direct Translation: 'Eat Water' for Drinking",
+   "Using 'Garbage' or 'Waste' as a Countable Noun",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Incorrect Preposition After 'Arrive'",
+   "Articles (a / an / the): Omitting Articles Before Singular Countable Nouns"
+  ],
+  "recent_opinions": [
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation",
+   "Should households switch to smart home automation for residential energy management?",
+   "Summarizing Key Points Before Ending a Team Call",
+   "Should software development teams ban automated code generators for junior developers?",
+   "Clarifying a Task Deadline via Workplace Email",
+   "Handling a Customer's Urgent Order Change",
+   "Should teams require members to turn cameras on during routine virtual meetings?",
+   "Joining a Group Meal at a Casual Social Event",
+   "Should urban residential communities switch entirely to mandatory neighborhood composting hubs?",
+   "Proposing an Action Item in a Project Call",
+   "Should working professionals completely disconnect from work communication channels during their annual leave?",
+   "Requesting Additional Time for a Project Deliverable"
+  ],
+  "recent_features": [
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence",
+   "Transforming Your Living Space to Support Mental Well-Being",
+   "How Modern Film Scoring Shapes Storytelling Behind the Scenes",
+   "Building Digital Resilience in an Interconnected World",
+   "Nurturing Mental Recovery During Demanding Career Seasons",
+   "Mastering Effective Service Delivery and Customer Communication",
+   "Connecting Beyond Screens: Building Real Cultural Empathy in the Digital Age",
+   "Navigating Local Food Markets Abroad with Confidence and Ease",
+   "Building an Eco-Friendly Home: Simple Choices for Daily Impact",
+   "The Evolving World of Voice Acting in Video Games and Animation",
+   "The Hidden Energy Costs of Our Connected World",
+   "Recharging the Desk-Bound Professional: Small Shifts for Daily Energy"
+  ],
+  "recent_language_notes": [
+   "travail",
+   "bureau",
+   "métro-boulot-dodo",
+   "hospes (Latin)",
+   "concierge",
+   "pied-à-terre",
+   "tourner (Latin: tornare)",
+   "cul-de-sac",
+   "boussole",
+   "voie",
+   "route",
+   "dépaysement",
+   "vente (Latin: vendere)",
+   "boutique",
+   "lèche-vitrine",
+   "goût (Latin: gustus)",
+   "menu",
+   "terroir",
+   "café",
+   "croissant",
+   "flâner",
+   "parler",
+   "tête-à-tête",
+   "retrouvailles"
+  ],
+  "recent_news_titles": [
+   "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "One Australian hostage killed by militants in Pakistan mine attack",
+   "US executes Fort Hood shooter by military firing squad",
+   "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+   "Govt presses for joint inspections",
+   "World Bank aims to match record $100 billion funding round for poorest nations",
+   "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "Ex-Trump adviser John Bolton sentenced to six months in prison",
+   "Donald Trump posthumously pardons jazz great Billie Holiday",
+   "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+   "Solar panel revision gets nod",
+   "BoT seeks to enhance small firms' access to loans with alternative data",
+   "Five killed in fire at Russian nuclear research centre",
+   "Five dead in serious incident at Russian nuclear centre, officials say",
+   "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+   "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+   "Haaland stunned by Thai footballer’s premature goal celebration",
+   "Malaysia's AirAsia, Thai AirAsia, Thai AirAsia X to add carbon surcharge on international routes"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "DW",
+   "title": "US military kills 2 in Caribbean boat strike",
+   "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "The Guardian",
+   "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "BBC News",
+   "title": "Eisenkot says he's ready to form Israeli government",
+   "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "Al Jazeera",
+   "title": "Context as Eisenkot says he has formed a new government in Israel",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "world_2 (second source)",
+   "source": "NPR",
+   "title": "Israel's Gadi Eisenkot announces formation of government",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_1",
+   "source": "Bangkok Post Business",
+   "title": "Go Wholesale shifts strategy at new branch",
+   "url": "https://www.bangkokpost.com/business/general/3367720/go-wholesale-shifts-strategy-at-new-branch",
+   "thin": false
+  },
+  {
+   "id": "S7",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "Prachin Buri de-tox effort kicks off",
+   "url": "https://www.bangkokpost.com/thailand/general/3367585/prachin-buri-detox-effort-kicks-off",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "coalition",
+   "implementation",
+   "intensified",
+   "unilateral",
+   "expedite",
+   "hazardous"
+  ],
+  "recycled_words": [
+   "fallout",
+   "reassure",
+   "promptly"
+  ],
+  "cover": {
+   "headline": "US Military Kills Two in Latest Boat Strike in the Caribbean Sea",
+   "paragraphs": [
+    "The United States military announced on Sunday that it had carried out a lethal strike against a small vessel in the Caribbean Sea, killing two people onboard whom officials described as narcoterrorists. The operation marks a continuation of high-seas military actions undertaken by the administration of President Donald Trump. US Southern Command confirmed the incident through a social media post, sharing black-and-white aerial footage that depicted a motionless boat vanishing in a violent explosion.",
+    "Military officials asserted that the vessel was navigating along established maritime trafficking routes. They claimed that confirmed intelligence linked the boat directly to illicit drug smuggling activities. However, defense authorities offered no physical evidence or detailed documentation to demonstrate that illicit cargo was actually onboard at the time of the **unilateral** strike.",
+    "The deadly incident has **intensified** an ongoing legal and political debate regarding the administration's maritime operations. Since September 2025, when the White House declared an aggressive campaign against alleged drug cartels, US military forces have killed at least 248 individuals in boat strikes across the Caribbean and Eastern Pacific Ocean. President Trump has repeatedly described these actions as necessary measures within an armed conflict against international drug cartels.",
+    "Despite official claims that these strikes effectively reduce drug flow into the United States, foreign policy experts and legal scholars remain highly doubtful. Democratic lawmakers and military lawyers argue that targeting small vessels without prior judicial review constitutes extrajudicial killing on international waters. They emphasize that the political leadership has consistently failed to provide public evidence backing its serious claims.",
+    "The persistent political __fallout__ from these lethal missions has led to formal legal challenges against the administration. At least two major lawsuits have been filed in court. One suit was initiated by an Ecuadorian fisherman who survived a similar attack, while another was brought by the grieving relatives of two Trinidadian citizens killed in a separate strike.",
+    "As international critics question the legality and long-term efficacy of these strikes, the administration continues to defend its aggressive strategy. Opponents urge immediate congressional oversight to review the rules of engagement, warning that summary military strikes risk harming innocent civilian mariners while failing to address the complex root causes of international drug trafficking."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Eisenkot Prepares to Form Emergency Israeli Government",
+    "paragraphs": [
+     "Former military chief Gadi Eisenkot has informed Israel's president that he is prepared to establish a new emergency government. His declaration came just hours before a key political deadline was set to expire.",
+     "Eisenkot's political party, Yashar, won 48 seats alongside opposition partners in recent elections. He received the presidential mandate after securing backing from two Arab-led political groups. However, previous negotiations with ultra-Orthodox parties failed to produce a formal political agreement.",
+     "To assume leadership and replace Benjamin Netanyahu, Eisenkot must now win a simple majority in a confidence vote in parliament within seven days. To succeed, his proposed **coalition** must depend on votes from independent or far-right lawmakers who previously supported Netanyahu."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Eisenkot Announces Formation of New Israeli Administration",
+    "paragraphs": [
+     "Gadi Eisenkot has officially notified President Isaac Herzog that he has successfully put together a governing alliance ready for parliamentary approval. The announcement marks a critical moment in Israeli politics that could end Benjamin Netanyahu's prolonged tenure as prime minister.",
+     "Eisenkot now faces the immediate task of securing approval in the Knesset. Winning the mandatory vote of confidence would officially clear his path to becoming the country's 15th prime minister.",
+     "Netanyahu strongly criticized the move, accusing his rival of choosing a minority administration that relies on political factions hostile to the state. The political transition remains subject to the upcoming parliamentary vote scheduled for this week."
+    ],
+    "source_ids": [
+     "S4",
+     "S5"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Go Wholesale Opens Localized Store Format in Lat Phrao",
+    "paragraphs": [
+     "Food wholesaler Go Wholesale has launched its newest branch in the Hin Wang neighborhood of Lat Phrao district. Occupying about 3,000 square meters, the compact venue represents the firm's first store located directly within a residential community.",
+     "The smaller layout caters to local street vendors and small restaurant operators who prefer buying daily inventory rather than maintaining heavy storage stock. The store also features a dedicated commercial kitchen service supplying ready-to-cook ingredients to help local operators reduce preparation times.",
+     "Company executive Ricardo Boarotto explained that the business model helps gather useful customer data. While physical stores remain vital for direct customer engagement, online purchasing already accounts for roughly 40 percent of total sales, prompting plans to __reassure__ local buyers and __**expedite__** service delivery."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   },
+   {
+    "headline": "Authorities Begin Cleanup of Toxic Waste in Prachin Buri",
+    "paragraphs": [
+     "Thai environmental authorities have launched a cleanup operation to collect illegally dumped toxic industrial waste in Prachin Buri province. The **hazardous** material is being loaded onto specialized transport trucks for safe processing at a cement treatment facility located in Saraburi.",
+     "Previous technical inspections revealed that the abandoned materials contained dangerous heavy metals, including lead and copper, mixed with shredded electrical cables. Before leaving the site, every truck undergoes rigorous screening using advanced X-ray tools to ensure safety standards during transit.",
+     "Official representatives confirmed that this cleanup initiative marks the initial step in addressing 16 illegal dumping sites nationwide. Government agencies aim to demonstrate tangible cleaning progress within 60 days while pursuing legal action against responsible parties."
+    ],
+    "source_ids": [
+     "S7"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "paragraphs": [
+    "Long hours spent at office desks can cause significant physical strain, leading to chronic back pain, muscle fatigue, and reduced productivity. Many working professionals overlook how improper posture gradually drains daily energy levels, making regular office tasks feel unnecessarily exhausting. Making subtle, deliberate adjustments to your workspace environment can prevent long-term physical discomfort and significantly boost daily focus.",
+    "Achieving proper workplace ergonomics begins with correct seat adjustments. Position your office chair so that your feet rest flat on the floor, keeping your knees at a 90-degree angle. Ensure that your lumbar spine is fully supported by the backrest, which reduces lower back strain and prevents slouching during long working sessions.",
+    "Monitor placement plays a vital role in preventing upper body strain. Position your screen directly at eye level, roughly an arm's length away, to avoid bending your neck forward. Misaligned display monitors force neck muscles to work continuously, leading to tension headaches and fatigue by late afternoon.",
+    "The **implementation** of brief movement breaks throughout the workday is equally necessary for physical wellbeing. Standing up, stretching, or walking for just two minutes every hour stimulates blood circulation and releases muscle tightness. These short physical breaks give your eyes and mind a necessary rest, helping you sustain overall physical vitality.",
+    "By paying close attention to workspace setup and incorporating movement routines, professionals can easily protect their physical health. Taking these small steps creates a comfortable, sustainable routine that keeps you active, focused, and energized throughout your busy workweek."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Updating a Team on Project Adjustments",
+   "situation": "You need to send an email to your project team to explain that the project timeline has shifted and to request updated task completions.",
+   "formal": "Please be advised that the project schedule has been revised. Kindly review the updated schedule and submit your revised task deliverables at your earliest convenience.",
+   "neutral": "I am writing to inform everyone that our project timeline has changed. Please check the updated schedule and submit your completed tasks __promptly__.",
+   "casual": "Hey team, heads up that our project timeline got moved around a bit. Please take a look at the new dates and send over your finished tasks as soon as you can.",
+   "useful_phrases": [
+    "Please be advised that...",
+    "Kindly review the updated schedule...",
+    "Heads up that..."
+   ]
+  },
+  "trap": {
+   "title": "Omitting Articles Before Singular Countable Nouns",
+   "wrong": "I sent email to client regarding project update yesterday.",
+   "right": "I sent an email to the client regarding the project update yesterday.",
+   "explanation": "In English, singular countable nouns like 'email', 'client', or 'update' require an article (a, an, or the) or a possessive pronoun before them. Thai speakers often omit these because Thai does not use structural articles like 'a' or 'the' (e.g., 'ส่งอีเมลให้ลูกค้า')."
+  },
+  "word_bank": [
+   {
+    "word": "coalition",
+    "pos": "n.",
+    "definition": "a temporary union of political parties or groups working together for a shared purpose",
+    "thai": "พรรคร่วมรัฐบาล / การรวมกลุ่มกัน",
+    "collocations": [
+     "form a coalition",
+     "coalition government",
+     "ruling coalition"
+    ],
+    "example": "To succeed, his proposed **coalition** must depend on votes from independent or far-right lawmakers who previously supported Netanyahu."
+   },
+   {
+    "word": "implementation",
+    "pos": "n.",
+    "definition": "the act of putting a plan, decision, or system into official effect",
+    "thai": "การดำเนินการ / การนำไปปฏิบัติ",
+    "collocations": [
+     "successful implementation",
+     "implementation plan",
+     "delay the implementation"
+    ],
+    "example": "The **implementation** of brief movement breaks throughout the workday is equally necessary for physical wellbeing."
+   },
+   {
+    "word": "intensified",
+    "pos": "v.",
+    "definition": "became or made stronger, greater, or more extreme",
+    "thai": "ทวีความรุนแรงขึ้น / เข้มข้นขึ้น",
+    "collocations": [
+     "intensified efforts",
+     "intensified competition",
+     "intensified scrutiny"
+    ],
+    "example": "The deadly incident has **intensified** an ongoing legal and political debate regarding the administration's maritime operations."
+   },
+   {
+    "word": "unilateral",
+    "pos": "adj.",
+    "definition": "done or decided by only one person, group, or country without agreement from others",
+    "thai": "ที่ทำโดยฝ่ายเดียว",
+    "collocations": [
+     "unilateral decision",
+     "unilateral action",
+     "unilateral agreement"
+    ],
+    "example": "However, defense authorities offered no physical evidence or detailed documentation to demonstrate that illicit cargo was actually onboard at the time of the **unilateral** strike."
+   },
+   {
+    "word": "expedite",
+    "pos": "v.",
+    "definition": "to make a process happen faster or more efficiently",
+    "thai": "เร่งรัด / ทำให้เร็วขึ้น",
+    "collocations": [
+     "expedite the process",
+     "expedite delivery",
+     "expedite approval"
+    ],
+    "example": "While physical stores remain vital for direct customer engagement, online purchasing already accounts for roughly 40 percent of total sales, prompting plans to __reassure__ local buyers and __**expedite__** service delivery."
+   },
+   {
+    "word": "hazardous",
+    "pos": "adj.",
+    "definition": "involving risk or danger, especially to health or safety",
+    "thai": "อันตราย",
+    "collocations": [
+     "hazardous waste",
+     "hazardous materials",
+     "hazardous conditions"
+    ],
+    "example": "The **hazardous** material is being loaded onto specialized transport trucks for safe processing at a cement treatment facility located in Saraburi."
+   },
+   {
+    "word": "fallout",
+    "pos": "n.",
+    "definition": "the unpleasant results or consequences that follow a controversial event",
+    "thai": "ผลกระทบที่ตามมา",
+    "collocations": [],
+    "example": "The persistent political __fallout__ from these lethal missions has led to formal legal challenges against the administration."
+   },
+   {
+    "word": "reassure",
+    "pos": "v.",
+    "definition": "to say or do something that removes someone's doubts or fears",
+    "thai": "ให้ความมั่นใจ / เรียกความเชื่อมั่น",
+    "collocations": [],
+    "example": "While physical stores remain vital for direct customer engagement, online purchasing already accounts for roughly 40 percent of total sales, prompting plans to __reassure__ local buyers and __**expedite__** service delivery."
+   },
+   {
+    "word": "promptly",
+    "pos": "adv.",
+    "definition": "with little or no delay; immediately or at the scheduled time",
+    "thai": "อย่างทันท่วงที / ตรงเวลา",
+    "collocations": [],
+    "example": "Please check the updated schedule and submit your completed tasks __promptly__."
+   }
+  ],
+  "activity": {
+   "instructions": "Match each word on the left with its correct collocation partner on the right: (waste, government, decision, delivery, efforts, plan).",
+   "items": [
+    "1. coalition — ?",
+    "2. implementation — ?",
+    "3. intensified — ?",
+    "4. unilateral — ?",
+    "5. expedite — ?",
+    "6. hazardous — ?"
+   ],
+   "answers": [
+    "1. government (coalition government)",
+    "2. plan (implementation plan)",
+    "3. efforts (intensified efforts)",
+    "4. decision (unilateral decision)",
+    "5. delivery (expedite delivery)",
+    "6. waste (hazardous waste)"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "The military forces executed a unilateral strike without consult their international partners.",
+    "corrected": "The military forces executed a unilateral strike without consulting their international partners.",
+    "reason": "Prepositions like 'without' must be followed by a gerund (-ing form)."
+   },
+   {
+    "sentence": "Political leaders are attempting to form a ruling coalition for stabilize the country.",
+    "corrected": "Political leaders are attempting to form a ruling coalition to stabilize the country.",
+    "reason": "Use 'to' followed by the base verb to express purpose."
+   },
+   {
+    "sentence": "Authorities expedited the shipment of hazardous waste so it could be processed prompt.",
+    "corrected": "Authorities expedited the shipment of hazardous waste so it could be processed promptly.",
+    "reason": "An adverb ('promptly') is required to modify the verb 'processed'."
+   },
+   {
+    "sentence": "The government released a statement to reassure public after the environmental incident.",
+    "corrected": "The government released a statement to reassure the public after the environmental incident.",
+    "reason": "The definite article 'the' is required before 'public' when referring to citizens."
+   },
+   {
+    "sentence": "Ongoing legal challenges have intensified concern on the safety of deep-sea operations.",
+    "corrected": "Ongoing legal challenges have intensified concern over the safety of deep-sea operations.",
+    "reason": "The correct preposition after 'concern' in this context is 'over' or 'about'."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Weather is a classic daily conversation starter in France, whether commenting on sudden rain or enjoying a bright sunlit day.",
+   "phrases": [
+    {
+     "phrase": "Quel temps fait-il ?",
+     "pronunciation": "kel tahm fay teel",
+     "meaning": "What is the weather like?"
+    },
+    {
+     "phrase": "Il fait beau",
+     "pronunciation": "eel fay boh",
+     "meaning": "The weather is nice"
+    },
+    {
+     "phrase": "Il pleut",
+     "pronunciation": "eel pluh",
+     "meaning": "It is raining"
+    }
+   ],
+   "root": {
+    "root": "nubes",
+    "meaning": "cloud (from Latin)",
+    "english_words": "nebulous, nebula",
+    "note": "This classical root gave French words related to cloudiness, which entered English to describe vague or cloudy ideas."
+   },
+   "borrowed": {
+    "word": "avalanche",
+    "note": "Borrowed from French, this word originally described a mass of snow sliding rapidly down a mountainside."
+   },
+   "curious": {
+    "word": "grisaille",
+    "pronunciation": "gree-zye",
+    "meaning": "a gloomy grey sky or dull weather",
+    "note": "This term captures both literal grey weather and a somber, monochrome mood in artistic contexts."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 364,
+  "world_1": 113,
+  "world_2": 106,
+  "thailand_1": 123,
+  "thailand_2": 116,
+  "feature": 246,
+  "real_english": 190,
+  "language_lab": 106,
+  "other_language": 115,
+  "word_bank": 359,
+  "total": 2041
+ },
+ "notes": [
+  "dropped 'unauthorized' from star_words: it does not appear in the articles",
+  "dropped 'subsequent' from star_words: it does not appear in the articles",
+  "dropped 'headway' from recycled_words: it does not appear in the articles",
+  "★ words repeated within 30 days: hazardous",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 364 words (target 470–510)",
+  "world_1: 113 words (target 140–160)",
+  "world_2: 106 words (target 140–160)",
+  "thailand_1: 123 words (target 140–160)",
+  "thailand_2: 116 words (target 140–160)",
+  "feature: 246 words (target 310–370)",
+  "real_english: 190 words (target 260–320)",
+  "language_lab: 106 words (target 150–260)",
+  "other_language: 115 words (target 140–190)",
+  "whole issue: 2041 words (target 2300–2700)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok"
+ ],
+ "fallback_used": false
+}

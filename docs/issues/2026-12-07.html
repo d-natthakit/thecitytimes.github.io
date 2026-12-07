@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="sepia">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE CITY TIMES · Monday, 7 December 2026</title>
+<meta name="description" content="Monday, 7 December 2026: US Military Kills Two in Latest Boat Strike in the Caribbean Sea">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&family=Noto+Serif+Thai:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* ── Colours: sepia (default) and black & white ─────────────── */
+:root{--paper:#f3ead7;--ink:#2a2118;--muted:#6b5a45;--rule:#2a2118;--box:#ebdfc6}
+html[data-theme="bw"]{--paper:#ffffff;--ink:#111111;--muted:#555555;--rule:#111111;--box:#f1f1f1}
+
+/* ── Base ───────────────────────────────────────────────────── */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Source Serif 4",Georgia,"Noto Serif Thai",serif;font-size:17px;line-height:1.62}
+.page{max-width:1080px;margin:0 auto;padding:16px 16px 48px}
+section{margin-top:30px}
+h3{font-family:"Playfair Display",serif;font-weight:700;font-size:24px;line-height:1.2;margin:0 0 6px}
+h4{font-family:"Playfair Display",serif;font-size:16px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 8px}
+p{margin:0 0 .8em}
+ol{margin:0;padding-left:1.5em}
+li{margin-bottom:4px}
+[lang="th"]{font-family:"Noto Serif Thai",serif}
+.center{text-align:center}
+.inst{font-style:italic;color:var(--muted)}
+.ex{font-style:italic;color:var(--muted)}
+.small-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+/* ── Toolbar and masthead ───────────────────────────────────── */
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px;font-size:13px}
+.toolbar nav{display:flex;gap:14px;flex-wrap:wrap}
+.toolbar a{color:var(--ink)}
+.toolbar button{font:inherit;font-size:13px;background:transparent;color:var(--ink);border:1px solid var(--rule);padding:4px 10px;cursor:pointer}
+.masthead{text-align:center}
+.ears{display:flex;justify-content:space-between;gap:12px;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);line-height:1.4}
+.ears span:first-child{text-align:left}
+.ears span:last-child{text-align:right}
+.title{font-family:"UnifrakturMaguntia",serif;font-weight:400;font-size:clamp(42px,10vw,104px);line-height:1;margin:6px 0 12px}
+.dateline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;border-top:1px solid var(--rule);border-bottom:3px double var(--rule);padding:6px 0;font-size:12px;text-transform:uppercase;letter-spacing:.1em}
+
+/* ── Articles ───────────────────────────────────────────────── */
+.kicker{font-family:"Playfair Display",serif;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;border-top:2px solid var(--rule);border-bottom:1px solid var(--rule);padding:4px 0;margin:0 0 14px}
+.meta{margin:0 0 10px;font-size:14px}
+.level{display:inline-block;border:1px solid var(--ink);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:1px 6px}
+.cover h3{font-size:clamp(30px,5vw,46px);font-weight:900;text-align:center}
+.cover .meta{text-align:center}
+.feature h3{font-size:clamp(24px,3.6vw,32px)}
+.cols{column-gap:32px;column-rule:1px solid var(--rule)}
+@media(min-width:800px){.cover .cols,.feature .cols{column-count:2}}
+.dropcap::first-letter{float:left;font-family:"Playfair Display",serif;font-weight:900;font-size:4.2em;line-height:.8;padding:6px 8px 0 0}
+.stack>article+article{margin-top:20px;padding-top:16px;border-top:1px dashed var(--muted)}
+.rw::after{content:"\21BA";font-size:.75em;vertical-align:super;margin-left:1px;color:var(--muted)}   /* ↺ after review words */
+
+/* ── Layout grids (one column on phones) ────────────────────── */
+.grid2,.pair{display:grid;gap:24px}
+.grid3,.wb-grid{display:grid;gap:12px}
+@media(min-width:760px){
+ .grid2{grid-template-columns:1fr 1fr;gap:0}
+ .grid2>*:first-child{padding-right:24px}
+ .grid2>*:last-child{padding-left:24px;border-left:1px solid var(--rule)}
+ .pair{grid-template-columns:1fr 1fr;gap:16px}
+ .grid3{grid-template-columns:repeat(3,1fr)}
+ .wb-grid{grid-template-columns:1fr 1fr}
+}
+
+/* ── Boxes, Real English, Language Lab ──────────────────────── */
+.box{border:1px solid var(--rule);background:var(--box);padding:14px 16px}
+.box ul{margin:0;padding-left:1.2em}
+.lab{border:3px double var(--rule);background:var(--box);padding:18px 16px}
+.lab>div+div{margin-top:18px;padding-top:14px;border-top:1px solid var(--rule)}
+.wrong{text-decoration:line-through;text-decoration-thickness:1px}
+.wrong::before{content:"\2717\00a0";font-weight:700}   /* ✗ */
+.right::before{content:"\2713\00a0";font-weight:700}   /* ✓ */
+
+/* ── Word Bank ──────────────────────────────────────────────── */
+.wb-card{border:1px solid var(--rule);background:var(--box);padding:12px 14px}
+.wb-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.wb-word{font-family:"Playfair Display",serif;font-weight:700;font-size:19px}
+.wb-pos{font-style:italic;color:var(--muted);font-size:14px}
+.wb-thai{font-weight:600}
+.wb-def{margin:4px 0}
+.wb-coll{font-size:14px;margin:0 0 4px}
+.wb-card .ex{font-size:14px;margin:0}
+.wb-review{margin-top:14px}
+.wb-review li{margin-bottom:6px}
+/* Thai meaning hidden behind a small "ไทย" button */
+details.th{display:inline-block;border:0;padding:0;margin:0;vertical-align:baseline}
+details.th summary{list-style:none;display:inline-block;margin:0;font-family:"Noto Serif Thai",serif;font-size:12px;font-weight:600;letter-spacing:0;text-transform:none;border:1px solid var(--rule);padding:0 6px;line-height:1.5;cursor:pointer}
+details.th summary::-webkit-details-marker{display:none}
+details.th[open] summary{display:none}
+details.th[open] summary+*{display:inline}
+
+/* ── Tables, answer key, sources, archive, footer ───────────── */
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{border-bottom:1px solid var(--rule);padding:6px 8px;text-align:left;vertical-align:top}
+th{font-family:"Playfair Display",serif;text-transform:uppercase;font-size:12px;letter-spacing:.08em;border-bottom:2px solid var(--rule)}
+details{border:1px solid var(--rule);padding:10px 14px}
+summary{cursor:pointer;font-family:"Playfair Display",serif;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+details[open] summary{margin-bottom:12px}
+.sources{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.sources a{color:inherit}
+.archive-list{list-style:none;padding:0;margin:0}
+.archive-list li{display:flex;gap:16px;align-items:baseline;border-bottom:1px solid var(--rule);padding:10px 0;margin:0}
+.archive-list .d{color:var(--muted);font-size:13px;min-width:13em}
+.archive-list a{color:var(--ink);text-decoration:none;font-weight:700}
+.archive-list a:hover{text-decoration:underline}
+@media(max-width:640px){.archive-list li{flex-wrap:wrap;gap:2px 12px}.archive-list .d{min-width:0}}
+footer{margin-top:36px;border-top:3px double var(--rule);padding-top:8px;text-align:center;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+
+/* ── Print on A4 (all hidden answers and Thai meanings are shown) ── */
+@page{size:A4;margin:14mm}
+@media print{
+ html[data-theme]{--paper:#ffffff;--box:#ffffff}
+ .toolbar{display:none}
+ body{font-size:11pt}
+ article,.box,.wb-card,tr{break-inside:avoid}
+}</style>
+</head>
+<body>
+<div class="page">
+
+<div class="toolbar">
+  <nav>
+    <a href="../index.html">Today</a>
+    <a href="../archive.html">Archive</a>
+<a href="../issues/2026-12-06.html">&larr; Previous day</a>  </nav>
+  <button id="themeBtn" type="button">Black &amp; White</button>
+</div>
+
+<header class="masthead">
+  <div class="ears">
+    <span>Daily English for<br>Thai Professionals</span>
+    <span>Levels B1+ to C1<br>About 20 minutes</span>
+  </div>
+  <h1 class="title">The City Times</h1>
+  <div class="dateline">
+    <span>Monday, 7 December 2026</span>
+    <span>Bangkok Edition</span>
+  </div>
+</header>
+
+<section class="cover">
+  <h2 class="kicker">Cover Story</h2>
+  <article>
+    <h3>US Military Kills Two in Latest Boat Strike in the Caribbean Sea</h3>
+    <p class="meta"><span class="level">C1 · 3 min</span></p>
+    <div class="cols">
+<p class="dropcap">The United States military announced on Sunday that it had carried out a lethal strike against a small vessel in the Caribbean Sea, killing two people onboard whom officials described as narcoterrorists. The operation marks a continuation of high-seas military actions undertaken by the administration of President Donald Trump. US Southern Command confirmed the incident through a social media post, sharing black-and-white aerial footage that depicted a motionless boat vanishing in a violent explosion.</p>
+<p>Military officials asserted that the vessel was navigating along established maritime trafficking routes. They claimed that confirmed intelligence linked the boat directly to illicit drug smuggling activities. However, defense authorities offered no physical evidence or detailed documentation to demonstrate that illicit cargo was actually onboard at the time of the <strong>unilateral</strong> strike.</p>
+<p>The deadly incident has <strong>intensified</strong> an ongoing legal and political debate regarding the administration&#39;s maritime operations. Since September 2025, when the White House declared an aggressive campaign against alleged drug cartels, US military forces have killed at least 248 individuals in boat strikes across the Caribbean and Eastern Pacific Ocean. President Trump has repeatedly described these actions as necessary measures within an armed conflict against international drug cartels.</p>
+<p>Despite official claims that these strikes effectively reduce drug flow into the United States, foreign policy experts and legal scholars remain highly doubtful. Democratic lawmakers and military lawyers argue that targeting small vessels without prior judicial review constitutes extrajudicial killing on international waters. They emphasize that the political leadership has consistently failed to provide public evidence backing its serious claims.</p>
+<p>The persistent political <span class="rw">fallout</span> from these lethal missions has led to formal legal challenges against the administration. At least two major lawsuits have been filed in court. One suit was initiated by an Ecuadorian fisherman who survived a similar attack, while another was brought by the grieving relatives of two Trinidadian citizens killed in a separate strike.</p>
+<p>As international critics question the legality and long-term efficacy of these strikes, the administration continues to defend its aggressive strategy. Opponents urge immediate congressional oversight to review the rules of engagement, warning that summary military strikes risk harming innocent civilian mariners while failing to address the complex root causes of international drug trafficking.</p>
+    </div>
+  </article>
+</section>
+
+<section class="grid2">
+  <div class="stack">
+    <h2 class="kicker">World in Brief</h2>
+<article>
+  <h3>Eisenkot Prepares to Form Emergency Israeli Government</h3>
+  <p class="meta"><span class="level">B1+ · 1 min</span></p>
+<p>Former military chief Gadi Eisenkot has informed Israel&#39;s president that he is prepared to establish a new emergency government. His declaration came just hours before a key political deadline was set to expire.</p>
+<p>Eisenkot&#39;s political party, Yashar, won 48 seats alongside opposition partners in recent elections. He received the presidential mandate after securing backing from two Arab-led political groups. However, previous negotiations with ultra-Orthodox parties failed to produce a formal political agreement.</p>
+<p>To assume leadership and replace Benjamin Netanyahu, Eisenkot must now win a simple majority in a confidence vote in parliament within seven days. To succeed, his proposed <strong>coalition</strong> must depend on votes from independent or far-right lawmakers who previously supported Netanyahu.</p>
+</article>
+<article>
+  <h3>Eisenkot Announces Formation of New Israeli Administration</h3>
+  <p class="meta"><span class="level">B1+ · 1 min</span></p>
+<p>Gadi Eisenkot has officially notified President Isaac Herzog that he has successfully put together a governing alliance ready for parliamentary approval. The announcement marks a critical moment in Israeli politics that could end Benjamin Netanyahu&#39;s prolonged tenure as prime minister.</p>
+<p>Eisenkot now faces the immediate task of securing approval in the Knesset. Winning the mandatory vote of confidence would officially clear his path to becoming the country&#39;s 15th prime minister.</p>
+<p>Netanyahu strongly criticized the move, accusing his rival of choosing a minority administration that relies on political factions hostile to the state. The political transition remains subject to the upcoming parliamentary vote scheduled for this week.</p>
+</article>
+  </div>
+  <div class="stack">
+    <h2 class="kicker">Thailand Today</h2>
+<article>
+  <h3>Go Wholesale Opens Localized Store Format in Lat Phrao</h3>
+  <p class="meta"><span class="level">B1+ · 1 min</span></p>
+<p>Food wholesaler Go Wholesale has launched its newest branch in the Hin Wang neighborhood of Lat Phrao district. Occupying about 3,000 square meters, the compact venue represents the firm&#39;s first store located directly within a residential community.</p>
+<p>The smaller layout caters to local street vendors and small restaurant operators who prefer buying daily inventory rather than maintaining heavy storage stock. The store also features a dedicated commercial kitchen service supplying ready-to-cook ingredients to help local operators reduce preparation times.</p>
+<p>Company executive Ricardo Boarotto explained that the business model helps gather useful customer data. While physical stores remain vital for direct customer engagement, online purchasing already accounts for roughly 40 percent of total sales, prompting plans to <span class="rw">reassure</span> local buyers and <span class="rw"><strong>expedite</span></strong> service delivery.</p>
+</article>
+<article>
+  <h3>Authorities Begin Cleanup of Toxic Waste in Prachin Buri</h3>
+  <p class="meta"><span class="level">B1+ · 1 min</span></p>
+<p>Thai environmental authorities have launched a cleanup operation to collect illegally dumped toxic industrial waste in Prachin Buri province. The <strong>hazardous</strong> material is being loaded onto specialized transport trucks for safe processing at a cement treatment facility located in Saraburi.</p>
+<p>Previous technical inspections revealed that the abandoned materials contained dangerous heavy metals, including lead and copper, mixed with shredded electrical cables. Before leaving the site, every truck undergoes rigorous screening using advanced X-ray tools to ensure safety standards during transit.</p>
+<p>Official representatives confirmed that this cleanup initiative marks the initial step in addressing 16 illegal dumping sites nationwide. Government agencies aim to demonstrate tangible cleaning progress within 60 days while pursuing legal action against responsible parties.</p>
+</article>
+  </div>
+</section>
+
+<section class="feature">
+  <h2 class="kicker">Feature · Health &amp; Wellbeing</h2>
+  <article>
+    <h3>Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces</h3>
+    <p class="meta"><span class="level">B2 · 2 min</span></p>
+    <div class="cols">
+<p>Long hours spent at office desks can cause significant physical strain, leading to chronic back pain, muscle fatigue, and reduced productivity. Many working professionals overlook how improper posture gradually drains daily energy levels, making regular office tasks feel unnecessarily exhausting. Making subtle, deliberate adjustments to your workspace environment can prevent long-term physical discomfort and significantly boost daily focus.</p>
+<p>Achieving proper workplace ergonomics begins with correct seat adjustments. Position your office chair so that your feet rest flat on the floor, keeping your knees at a 90-degree angle. Ensure that your lumbar spine is fully supported by the backrest, which reduces lower back strain and prevents slouching during long working sessions.</p>
+<p>Monitor placement plays a vital role in preventing upper body strain. Position your screen directly at eye level, roughly an arm&#39;s length away, to avoid bending your neck forward. Misaligned display monitors force neck muscles to work continuously, leading to tension headaches and fatigue by late afternoon.</p>
+<p>The <strong>implementation</strong> of brief movement breaks throughout the workday is equally necessary for physical wellbeing. Standing up, stretching, or walking for just two minutes every hour stimulates blood circulation and releases muscle tightness. These short physical breaks give your eyes and mind a necessary rest, helping you sustain overall physical vitality.</p>
+<p>By paying close attention to workspace setup and incorporating movement routines, professionals can easily protect their physical health. Taking these small steps creates a comfortable, sustainable routine that keeps you active, focused, and energized throughout your busy workweek.</p>
+    </div>
+  </article>
+</section>
+
+<section>
+  <h2 class="kicker">Real English · Say It Better · Workplace Email</h2>
+  <h3>Updating a Team on Project Adjustments</h3>
+  <p class="meta"><span class="level">B2 · 2 min</span></p>
+  <p>You need to send an email to your project team to explain that the project timeline has shifted and to request updated task completions.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Register</th><th>How to say it</th></tr></thead>
+    <tbody>
+      <tr><td>Formal</td><td>Please be advised that the project schedule has been revised. Kindly review the updated schedule and submit your revised task deliverables at your earliest convenience.</td></tr>
+      <tr><td>Neutral</td><td>I am writing to inform everyone that our project timeline has changed. Please check the updated schedule and submit your completed tasks <span class="rw">promptly</span>.</td></tr>
+      <tr><td>Casual</td><td>Hey team, heads up that our project timeline got moved around a bit. Please take a look at the new dates and send over your finished tasks as soon as you can.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="pair" style="margin-top:16px">
+    <div class="box">
+      <h4>Useful Phrases</h4>
+      <ul><li>Please be advised that...</li><li>Kindly review the updated schedule...</li><li>Heads up that...</li></ul>
+    </div>
+    <div class="box">
+      <h4>Thai Speaker's Trap</h4>
+      <p class="small-label">Articles (a / an / the)</p>
+      <p><strong>Omitting Articles Before Singular Countable Nouns</strong></p>
+      <p class="wrong">I sent email to client regarding project update yesterday.</p>
+      <p class="right">I sent an email to the client regarding the project update yesterday.</p>
+      <p>In English, singular countable nouns like &#39;email&#39;, &#39;client&#39;, or &#39;update&#39; require an article (a, an, or the) or a possessive pronoun before them. Thai speakers often omit these because Thai does not use structural articles like &#39;a&#39; or &#39;the&#39; (e.g., &#39;<span lang="th">ส่งอีเมลให้ลูกค้า</span>&#39;).</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="kicker">Language Lab</h2>
+  <div class="lab">
+    <div>
+      <h4>Collocation match</h4>
+      <p class="inst">Match each word on the left with its correct collocation partner on the right: (waste, government, decision, delivery, efforts, plan).</p>
+      <ol><li>1. coalition — ?</li><li>2. implementation — ?</li><li>3. intensified — ?</li><li>4. unilateral — ?</li><li>5. expedite — ?</li><li>6. hazardous — ?</li></ol>
+    </div>
+    <div>
+      <h4>Error Identification</h4>
+      <p class="inst">Each sentence has one mistake. Find it and correct it.</p>
+      <ol><li>The military forces executed a unilateral strike without consult their international partners.</li><li>Political leaders are attempting to form a ruling coalition for stabilize the country.</li><li>Authorities expedited the shipment of hazardous waste so it could be processed prompt.</li><li>The government released a statement to reassure public after the environmental incident.</li><li>Ongoing legal challenges have intensified concern on the safety of deep-sea operations.</li></ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="kicker">Word Bank</h2>
+  <p class="inst">&#9733; today's new words, in <strong>bold</strong> in the articles · &#8634; review words from earlier days · tap <em>ไทย</em> for the Thai meaning</p>
+  <div class="wb-grid">
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; coalition</span> <span class="wb-pos">n.</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">พรรคร่วมรัฐบาล / การรวมกลุ่มกัน</span></details>
+      </div>
+      <p class="wb-def">a temporary union of political parties or groups working together for a shared purpose</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> form a coalition · coalition government · ruling coalition</p><p class="ex">“To succeed, his proposed <strong>coalition</strong> must depend on votes from independent or far-right lawmakers who previously supported Netanyahu.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; implementation</span> <span class="wb-pos">n.</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">การดำเนินการ / การนำไปปฏิบัติ</span></details>
+      </div>
+      <p class="wb-def">the act of putting a plan, decision, or system into official effect</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> successful implementation · implementation plan · delay the implementation</p><p class="ex">“The <strong>implementation</strong> of brief movement breaks throughout the workday is equally necessary for physical wellbeing.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; intensified</span> <span class="wb-pos">v.</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">ทวีความรุนแรงขึ้น / เข้มข้นขึ้น</span></details>
+      </div>
+      <p class="wb-def">became or made stronger, greater, or more extreme</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> intensified efforts · intensified competition · intensified scrutiny</p><p class="ex">“The deadly incident has <strong>intensified</strong> an ongoing legal and political debate regarding the administration&#39;s maritime operations.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; unilateral</span> <span class="wb-pos">adj.</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">ที่ทำโดยฝ่ายเดียว</span></details>
+      </div>
+      <p class="wb-def">done or decided by only one person, group, or country without agreement from others</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> unilateral decision · unilateral action · unilateral agreement</p><p class="ex">“However, defense authorities offered no physical evidence or detailed documentation to demonstrate that illicit cargo was actually onboard at the time of the <strong>unilateral</strong> strike.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; expedite</span> <span class="wb-pos">v.</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">เร่งรัด / ทำให้เร็วขึ้น</span></details>
+      </div>
+      <p class="wb-def">to make a process happen faster or more efficiently</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> expedite the process · expedite delivery · expedite approval</p><p class="ex">“While physical stores remain vital for direct customer engagement, online purchasing already accounts for roughly 40 percent of total sales, prompting plans to <span class="rw">reassure</span> local buyers and <span class="rw"><strong>expedite</span></strong> service delivery.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; hazardous</span> <span class="wb-pos">adj.</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">อันตราย</span></details>
+      </div>
+      <p class="wb-def">involving risk or danger, especially to health or safety</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> hazardous waste · hazardous materials · hazardous conditions</p><p class="ex">“The <strong>hazardous</strong> material is being loaded onto specialized transport trucks for safe processing at a cement treatment facility located in Saraburi.”</p>    </div>
+  </div>
+  <div class="box wb-review">
+    <h4>Review Words</h4>
+    <ul>
+<li><span class="rw"><strong>fallout</strong></span> <span class="wb-pos">n.</span> · the unpleasant results or consequences that follow a controversial event <details class="th"><summary>ไทย</summary><span lang="th">ผลกระทบที่ตามมา</span></details> <small>(from 6 Dec)</small></li>
+<li><span class="rw"><strong>reassure</strong></span> <span class="wb-pos">v.</span> · to say or do something that removes someone&#39;s doubts or fears <details class="th"><summary>ไทย</summary><span lang="th">ให้ความมั่นใจ / เรียกความเชื่อมั่น</span></details> <small>(from 4 Dec)</small></li>
+<li><span class="rw"><strong>promptly</strong></span> <span class="wb-pos">adv.</span> · with little or no delay; immediately or at the scheduled time <details class="th"><summary>ไทย</summary><span lang="th">อย่างทันท่วงที / ตรงเวลา</span></details> <small>(from 16 Nov)</small></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2 class="kicker">Other Languages · French</h2>
+  <h3>The weather</h3>
+  <p>Weather is a classic daily conversation starter in France, whether commenting on sudden rain or enjoying a bright sunlit day.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>French</th><th>Say it like</th><th>Meaning</th></tr></thead>
+    <tbody>
+<tr><td lang="fr"><strong>Quel temps fait-il ?</strong></td><td>kel tahm fay teel</td><td>What is the weather like?</td></tr>
+<tr><td lang="fr"><strong>Il fait beau</strong></td><td>eel fay boh</td><td>The weather is nice</td></tr>
+<tr><td lang="fr"><strong>Il pleut</strong></td><td>eel pluh</td><td>It is raining</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid3" style="margin-top:16px">
+    <div class="box">
+      <h4>Word Root</h4>
+      <p><strong lang="fr">nubes</strong> = cloud (from Latin)</p>
+      <p><span class="small-label">In English</span> nebulous, nebula</p>
+      <p class="ex">This classical root gave French words related to cloudiness, which entered English to describe vague or cloudy ideas.</p>
+    </div>
+    <div class="box">
+      <h4>Borrowed into English</h4>
+      <p><strong>avalanche</strong></p>
+      <p>Borrowed from French, this word originally described a mass of snow sliding rapidly down a mountainside.</p>
+    </div>
+    <div class="box">
+      <h4>Curious Word</h4>
+      <p><strong lang="fr">grisaille</strong> <span class="wb-pos">gree-zye</span></p>
+      <p>a gloomy grey sky or dull weather</p>
+      <p class="ex">This term captures both literal grey weather and a somber, monochrome mood in artistic contexts.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <details>
+    <summary>Answer Key · tap to reveal</summary>
+    <h4>Collocation match</h4>
+    <ol><li>1. government (coalition government)</li><li>2. plan (implementation plan)</li><li>3. efforts (intensified efforts)</li><li>4. decision (unilateral decision)</li><li>5. delivery (expedite delivery)</li><li>6. waste (hazardous waste)</li></ol>
+    <h4 style="margin-top:12px">Error Identification</h4>
+    <ol><li>The military forces executed a unilateral strike without consulting their international partners. — <em>Prepositions like &#39;without&#39; must be followed by a gerund (-ing form).</em></li><li>Political leaders are attempting to form a ruling coalition to stabilize the country. — <em>Use &#39;to&#39; followed by the base verb to express purpose.</em></li><li>Authorities expedited the shipment of hazardous waste so it could be processed promptly. — <em>An adverb (&#39;promptly&#39;) is required to modify the verb &#39;processed&#39;.</em></li><li>The government released a statement to reassure the public after the environmental incident. — <em>The definite article &#39;the&#39; is required before &#39;public&#39; when referring to citizens.</em></li><li>Ongoing legal challenges have intensified concern over the safety of deep-sea operations. — <em>The correct preposition after &#39;concern&#39; in this context is &#39;over&#39; or &#39;about&#39;.</em></li></ol>
+  </details>
+</section>
+
+<section class="sources">
+  <h2 class="kicker">Sources</h2>
+  <ol>
+<li><a href="https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf" rel="noopener">DW — US military kills 2 in Caribbean boat strike</a></li>
+<li><a href="https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean" rel="noopener">The Guardian — US military kills 2 in strike on alleged drug boat in Caribbean</a></li>
+<li><a href="https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss" rel="noopener">BBC News — Eisenkot says he&#39;s ready to form Israeli government</a></li>
+<li><a href="https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss" rel="noopener">Al Jazeera — Context as Eisenkot says he has formed a new government in Israel</a></li>
+<li><a href="https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government" rel="noopener">NPR — Israel&#39;s Gadi Eisenkot announces formation of government</a></li>
+<li><a href="https://www.bangkokpost.com/business/general/3367720/go-wholesale-shifts-strategy-at-new-branch" rel="noopener">Bangkok Post Business — Go Wholesale shifts strategy at new branch</a></li>
+<li><a href="https://www.bangkokpost.com/thailand/general/3367585/prachin-buri-detox-effort-kicks-off" rel="noopener">Bangkok Post — Prachin Buri de-tox effort kicks off</a></li>
+  </ol>
+</section>
+
+<footer>THE CITY TIMES · Monday, 7 December 2026 · Written with AI from the sources listed above</footer>
+
+</div>
+<script>
+// Sepia ⇄ black & white switch (remembered in this browser), and open every
+// hidden answer / Thai meaning when the page is printed.
+(function(){
+  var root = document.documentElement, btn = document.getElementById('themeBtn');
+  function setTheme(t){
+    root.setAttribute('data-theme', t);
+    btn.textContent = t === 'bw' ? 'Sepia' : 'Black & White';
+    try { localStorage.setItem('city-theme', t); } catch (e) {}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('city-theme'); } catch (e) {}
+  setTheme(saved === 'bw' ? 'bw' : 'sepia');
+  btn.addEventListener('click', function(){
+    setTheme(root.getAttribute('data-theme') === 'bw' ? 'sepia' : 'bw');
+  });
+  window.addEventListener('beforeprint', function(){
+    var d = document.querySelectorAll('details');
+    for (var i = 0; i < d.length; i++) { d[i].open = true; }
+  });
+})();</script>
+</body>
+</html>
