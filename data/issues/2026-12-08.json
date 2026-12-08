@@ -1,0 +1,917 @@
+{
+ "plan": {
+  "date": "2026-12-08",
+  "date_long": "Tuesday, 8 December 2026",
+  "weekday": "Tue",
+  "issue_no": 40,
+  "language": "Italian",
+  "phrase_theme": "the weather",
+  "feature": "Tech & Science",
+  "opinion": "two_takes",
+  "setting": "",
+  "activity": "Gap fill",
+  "trap": "Prepositions",
+  "avoid_star_words": [
+   "accessible",
+   "advocacy",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "architecture",
+   "arsenal",
+   "assessment",
+   "bipartisan",
+   "bolstered",
+   "breaching",
+   "break the ice",
+   "broader",
+   "burgeoning",
+   "candidacy",
+   "catalyst",
+   "catastrophe",
+   "circumvent",
+   "clarification",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "collaborate",
+   "commence",
+   "commendation",
+   "compensate",
+   "compostable",
+   "comprehensive",
+   "compromise",
+   "concessions",
+   "condemned",
+   "conducive",
+   "consecutive",
+   "contamination",
+   "contentious",
+   "cordial",
+   "counterintelligence",
+   "counterpart",
+   "culmination",
+   "culpability",
+   "curb",
+   "curriculum",
+   "deadlock",
+   "deliberate",
+   "deploy",
+   "desecration",
+   "deterrence",
+   "detonate",
+   "digital footprints",
+   "dilapidated",
+   "discrepancy",
+   "dislodge",
+   "disparity",
+   "disperse",
+   "disproportionate",
+   "dispute",
+   "disruption",
+   "divergent",
+   "diversify",
+   "divert",
+   "durability",
+   "embroiled",
+   "empower",
+   "encroached",
+   "encroachment",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "evade",
+   "expedite",
+   "expertise",
+   "extradition",
+   "extramarital",
+   "facilitate",
+   "fall behind",
+   "fallout",
+   "forfeit",
+   "framework",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "groomed",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "impasse",
+   "impediments",
+   "implementation",
+   "impunity",
+   "inaugural",
+   "incentives",
+   "indictment",
+   "inevitable",
+   "informant",
+   "infringes",
+   "ingested",
+   "insurgency",
+   "integrate",
+   "intensified",
+   "interim",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "listing",
+   "literacy",
+   "logistics",
+   "malfunction",
+   "mandate",
+   "mayhem",
+   "measured",
+   "misconduct",
+   "misogyny",
+   "mitigate",
+   "navigate",
+   "negligent",
+   "nuanced",
+   "occupancy",
+   "omnichannel",
+   "outperform",
+   "overreliance",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "preservation",
+   "proactive",
+   "promptly",
+   "proportionately",
+   "reassure",
+   "recap",
+   "reciprocal",
+   "rectify",
+   "recurrent",
+   "relieve",
+   "relinquish",
+   "repercussions",
+   "reprimanded",
+   "resilience",
+   "resilient",
+   "resolution",
+   "retaliate",
+   "retaliation",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scrutiny",
+   "sedentary",
+   "settlement",
+   "skeptical",
+   "slashed",
+   "solemn",
+   "solidarity",
+   "sovereignty",
+   "spearhead",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "standoff",
+   "stipulation",
+   "straying",
+   "streamline",
+   "stunning",
+   "substantive",
+   "suspended",
+   "systematically",
+   "take steps",
+   "tangible",
+   "tensions",
+   "tolerance",
+   "transactional",
+   "transformative",
+   "transparency",
+   "turnaround",
+   "unaccounted for",
+   "unambiguous",
+   "unanimously",
+   "undergoes",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unpopulated",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrest",
+   "unsolicited",
+   "unsubstantiated",
+   "unsustainable",
+   "unveil",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "vulnerable"
+  ],
+  "review_pool": [
+   {
+    "word": "coalition",
+    "taught_date": "2026-12-07",
+    "days_ago": 1
+   },
+   {
+    "word": "implementation",
+    "taught_date": "2026-12-07",
+    "days_ago": 1
+   },
+   {
+    "word": "intensified",
+    "taught_date": "2026-12-07",
+    "days_ago": 1
+   },
+   {
+    "word": "unilateral",
+    "taught_date": "2026-12-07",
+    "days_ago": 1
+   },
+   {
+    "word": "expedite",
+    "taught_date": "2026-12-07",
+    "days_ago": 1
+   },
+   {
+    "word": "hazardous",
+    "taught_date": "2026-12-07",
+    "days_ago": 1
+   },
+   {
+    "word": "reprimanded",
+    "taught_date": "2026-12-05",
+    "days_ago": 3
+   },
+   {
+    "word": "stipulation",
+    "taught_date": "2026-12-05",
+    "days_ago": 3
+   },
+   {
+    "word": "posthumous",
+    "taught_date": "2026-12-05",
+    "days_ago": 3
+   },
+   {
+    "word": "clemency",
+    "taught_date": "2026-12-05",
+    "days_ago": 3
+   },
+   {
+    "word": "bolstered",
+    "taught_date": "2026-12-05",
+    "days_ago": 3
+   },
+   {
+    "word": "comprehensive",
+    "taught_date": "2026-12-05",
+    "days_ago": 3
+   },
+   {
+    "word": "digital footprints",
+    "taught_date": "2026-12-05",
+    "days_ago": 3
+   },
+   {
+    "word": "unsolicited",
+    "taught_date": "2026-12-05",
+    "days_ago": 3
+   },
+   {
+    "word": "pivotal",
+    "taught_date": "2026-12-01",
+    "days_ago": 7
+   },
+   {
+    "word": "broader",
+    "taught_date": "2026-12-01",
+    "days_ago": 7
+   },
+   {
+    "word": "retaliate",
+    "taught_date": "2026-12-01",
+    "days_ago": 7
+   },
+   {
+    "word": "systematically",
+    "taught_date": "2026-12-01",
+    "days_ago": 7
+   },
+   {
+    "word": "contamination",
+    "taught_date": "2026-12-01",
+    "days_ago": 7
+   },
+   {
+    "word": "measured",
+    "taught_date": "2026-12-01",
+    "days_ago": 7
+   },
+   {
+    "word": "curriculum",
+    "taught_date": "2026-12-01",
+    "days_ago": 7
+   },
+   {
+    "word": "skeptical",
+    "taught_date": "2026-12-01",
+    "days_ago": 7
+   },
+   {
+    "word": "malfunction",
+    "taught_date": "2026-11-17",
+    "days_ago": 21
+   },
+   {
+    "word": "vulnerable",
+    "taught_date": "2026-11-17",
+    "days_ago": 21
+   },
+   {
+    "word": "candidacy",
+    "taught_date": "2026-11-17",
+    "days_ago": 21
+   },
+   {
+    "word": "unanimously",
+    "taught_date": "2026-11-17",
+    "days_ago": 21
+   },
+   {
+    "word": "reciprocal",
+    "taught_date": "2026-11-17",
+    "days_ago": 21
+   },
+   {
+    "word": "preservation",
+    "taught_date": "2026-11-17",
+    "days_ago": 21
+   },
+   {
+    "word": "diversify",
+    "taught_date": "2026-11-17",
+    "days_ago": 21
+   },
+   {
+    "word": "integrate",
+    "taught_date": "2026-11-17",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'",
+   "Equipment is Uncountable",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Prepositions: 'Depend On' vs. 'Depend With'",
+   "Articles (a / an / the): Omitting Necessary Articles Before Specific Documents",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Questions",
+   "Direct Translation: 'Eat Water' for Drinking",
+   "Using 'Garbage' or 'Waste' as a Countable Noun",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Incorrect Preposition After 'Arrive'"
+  ],
+  "recent_opinions": [
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation",
+   "Should households switch to smart home automation for residential energy management?",
+   "Summarizing Key Points Before Ending a Team Call",
+   "Should software development teams ban automated code generators for junior developers?",
+   "Clarifying a Task Deadline via Workplace Email",
+   "Handling a Customer's Urgent Order Change",
+   "Should teams require members to turn cameras on during routine virtual meetings?",
+   "Joining a Group Meal at a Casual Social Event",
+   "Should urban residential communities switch entirely to mandatory neighborhood composting hubs?",
+   "Proposing an Action Item in a Project Call",
+   "Should working professionals completely disconnect from work communication channels during their annual leave?"
+  ],
+  "recent_features": [
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence",
+   "Transforming Your Living Space to Support Mental Well-Being",
+   "How Modern Film Scoring Shapes Storytelling Behind the Scenes",
+   "Building Digital Resilience in an Interconnected World",
+   "Nurturing Mental Recovery During Demanding Career Seasons",
+   "Mastering Effective Service Delivery and Customer Communication",
+   "Connecting Beyond Screens: Building Real Cultural Empathy in the Digital Age",
+   "Navigating Local Food Markets Abroad with Confidence and Ease",
+   "Building an Eco-Friendly Home: Simple Choices for Daily Impact",
+   "The Evolving World of Voice Acting in Video Games and Animation",
+   "The Hidden Energy Costs of Our Connected World"
+  ],
+  "recent_language_notes": [
+   "planum",
+   "fiasco",
+   "apericena",
+   "labor",
+   "agenda",
+   "pendolare",
+   "hospes",
+   "reception",
+   "abbiocco",
+   "via",
+   "piazza",
+   "vicolo",
+   "ducere",
+   "gondola",
+   "struscio",
+   "merx",
+   "fresco",
+   "Mercatino",
+   "gustus",
+   "al dente",
+   "scarpetta",
+   "espresso",
+   "barista",
+   "pausa",
+   "parlare",
+   "cappuccino",
+   "magari"
+  ],
+  "recent_news_titles": [
+   "US military kills 2 in Caribbean boat strike",
+   "US military kills 2 in strike on alleged drug boat in Caribbean",
+   "Eisenkot says he's ready to form Israeli government",
+   "Context as Eisenkot says he has formed a new government in Israel",
+   "Israel's Gadi Eisenkot announces formation of government",
+   "Go Wholesale shifts strategy at new branch",
+   "Prachin Buri de-tox effort kicks off",
+   "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "One Australian hostage killed by militants in Pakistan mine attack",
+   "US executes Fort Hood shooter by military firing squad",
+   "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+   "Govt presses for joint inspections",
+   "World Bank aims to match record $100 billion funding round for poorest nations",
+   "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "Ex-Trump adviser John Bolton sentenced to six months in prison",
+   "Donald Trump posthumously pardons jazz great Billie Holiday",
+   "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+   "Solar panel revision gets nod",
+   "BoT seeks to enhance small firms' access to loans with alternative data"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "DW",
+   "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+   "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "BBC News",
+   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "The Guardian",
+   "title": "Two teens charged with murder over killing of chef in New York subway",
+   "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "Al Jazeera",
+   "title": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
+   "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Khaosod English",
+   "title": "Vietnamese influencer Dan Thy dies of cancer at 23",
+   "url": "https://www.khaosodenglish.com/life/socialmedia/2026/12/08/vietnamese-influencer-dan-thy-dies-of-cancer-at-23/",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "PM Anutin, deputies accused of shady duty-free deal",
+   "url": "https://www.bangkokpost.com/thailand/politics/3368539/pm-anutin-deputies-accused-of-shady-dutyfree-deal",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "impending",
+   "drawdown",
+   "accountability",
+   "unauthorized",
+   "condolences",
+   "shortfall",
+   "foster",
+   "bear in mind"
+  ],
+  "recycled_words": [
+   "intensified",
+   "comprehensive",
+   "skeptical"
+  ],
+  "cover": {
+   "headline": "Trump Warns of Global Troop Withdrawal and Ukraine Aid Freeze Amid Shutdown Threat",
+   "paragraphs": [
+    "US President Donald Trump has issued a severe warning that he will freeze all foreign assistance to Ukraine and pull back American military forces from Europe and Asia if Congress fails to pass a government funding bill before Friday night. The statement has heightened fears of an **impending** legislative crisis in Washington as lawmakers attempt to avert the fourth government shutdown since Trump returned to office in 2025. Writing on his Truth Social platform, Trump declared that a budget lapse forced by opposition lawmakers would leave the administration unable to maintain overseas operations or deliver support to allies.",
+    "The threat coincided with revelations that Defense Secretary Pete Hegseth prepared a draft directive instructing military leaders to prepare for an abrupt halt to Ukraine support. Reports from major media outlets indicate the document directs the US European Command to suspend all activities supporting Kyiv and begin a **drawdown** of personnel in the region. According to leaked details, the memo argues that these drastic measures are required due to insufficient operational funding and the need to prioritize domestic military readiness during a funding gap.",
+    "The potential operational pause comes as lawmakers struggle to resolve deep political divides over federal spending. Congressional Democrats are seeking to place restrictions on executive war powers regarding recent military actions against Iran, while opposing a massive presidential request to elevate defense spending to 1.5 trillion dollars for 2027. That figure represents a dramatic increase over the 901 billion dollars approved for the 2026 fiscal year, making a quick consensus unlikely before the Friday deadline.",
+    "If negotiations fail, the resulting shutdown will disrupt government services and leave hundreds of thousands of federal employees without pay directly before the winter holidays. The political impasse reopens memories of the record 43-day shutdown in late 2025, which caused widespread travel disruptions and economic friction. European allies are particularly concerned, as the US currently maintains between 80,000 and 100,000 troops stationed across the continent.",
+    "Without a spending agreement passed by both legislative chambers, federal agencies will lose funding at midnight on Friday. While some observers remain __skeptical__ that the administration will execute a complete military withdrawal, the threat adds immense pressure to ongoing budget talks. Lawmakers now face a tight deadline to draft a short-term spending compromise or risk severe disruptions to both domestic operations and international security alignments."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Two Teenagers Indicted After Fatal New York Subway Attack",
+    "paragraphs": [
+     "Two teenagers have been formally charged with second-degree murder following the death of Liang Jie Cai, a 37-year-old chef who was fatally beaten in a New York subway station last month. Liang died on Friday after spending nine days in a coma, sparking public outrage and community protests across the city. Authorities announced that the charges were upgraded after a grand jury evaluated the severity of the violence.",
+     "District Attorney Eric Gonzalez stated that court proceedings require full **accountability** despite the young age of the suspects. The 17-year-old suspect faces trial as an adult, while the cases for two younger boys, aged 15 and 13, will be handled through the family court system due to state age limits on criminal prosecution. Community leaders assembled outside the courthouse on Monday to demand justice and express growing fear over violent incidents targeting Asian residents.",
+     "The diplomatic fallout has reached international channels as well. A spokesperson for China's foreign ministry confirmed that officials filed a formal protest with US authorities, urging them to punish the perpetrators severely under the law. Local authorities assured the public that they are pursuing all legal options to ensure a fair trial for the victim's family."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Search Underway for Canadian Pilot Following Cuba Leaflet Stunt",
+    "paragraphs": [
+     "United States authorities are actively searching for Steven Mylrea, a 37-year-old Canadian pilot who conducted an **unauthorized** flight over Cuba before crash-landing his light aircraft twice in Florida. Mylrea flew over Havana on Friday to drop political leaflets before attempting an emergency landing on Summerland Key. He subsequently crashed a second time two days later in the Everglades region.",
+     "Local law enforcement officials reported that Mylrea appears to be safe and is actively evading contact while sharing messages on social media platforms. The Cuban government strongly criticized the flight, describing the action as a flagrant violation of national airspace. Canadian foreign ministry representatives confirmed they are gathering details from American officials regarding the citizen's condition and legal status.",
+     "Search teams from the National Park Service continue to monitor the Everglades area where the aircraft went down. Although the pilot issued online messages calling for peaceful local demonstrations, emergency personnel are emphasizing the need to locate him quickly due to environmental hazards in the remote wetland terrain."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Popular Vietnamese Creator Dan Thy Passes Away at 23",
+    "paragraphs": [
+     "The online community is mourning the loss of Vietnamese TikTok creator Dan Thy, who died on December 6 at age 23 following a battle with leukaemia. Known for her cheerful makeup tutorials and humor, Dan Thy gathered over 16 million followers across social platforms. News of her passing triggered a wave of tributes from fans and fellow digital creators across Southeast Asia.",
+     "Thai influencer Atom Tattapol shared heartfelt **condolences** online, describing Dan Thy as an inspirational role model who brought immense joy to her audience. Dan Thy had publicly revealed her diagnosis in May 2026, documenting her ongoing medical treatments and maintaining an optimistic outlook despite mounting health struggles and high hospital expenses.",
+     "The creator's family expressed gratitude for the public support while requesting privacy for the upcoming funeral services. Social media users across Thailand continue to share her videos to honor her creative spirit and vibrant legacy."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Opposition Debates Duty-Free Contract Changes in Parliament",
+    "paragraphs": [
+     "Opposition lawmakers led by the People's Party have launched a debate against Prime Minister Anutin Charnvirakul and senior cabinet members over controversial contract adjustments for airport duty-free concessions. Opposition representatives argued that the revised terms created a significant revenue **shortfall** for state enterprises while benefitting large commercial operators.",
+     "During parliamentary discussions, opposition leaders claimed that officials ignored warnings from anti-corruption agencies regarding financial risks. They further alleged that the administration addressed the loss by increasing passenger service charges by 390 baht per ticket. They argued that this fee hike shifted an undue burden onto everyday travelers to compensate for private sector concessions.",
+     "The debate has __intensified__ political pressure on the government as lawmakers question the oversight of state contracts. Government representatives defended their actions as necessary measures to maintain airport operational stability, while parliament prepares for a crucial motion of no-confidence vote later this week."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "paragraphs": [
+    "Modern communication infrastructure is undergoing a subtle yet profound transformation high above the atmosphere. For decades, global connectivity relied primarily on heavy geostationary satellites parked in distant orbits thousands of kilometers above Earth. Today, low-Earth orbit satellite constellations are revolutionizing how information travels, offering high-speed Internet access to remote regions, maritime vessels, and aviation networks that traditional infrastructure failed to reach efficiently.",
+    "To understand this shift, one must **bear in mind** the fundamental mechanics of latency and signal travel time. Geostationary systems orbit at extreme altitudes to match Earth's rotation, which introduces noticeable delays during data transmission. In contrast, smaller satellites orbiting much closer to the ground dramatically shorten the physical path that signals must travel. This reduced latency enables seamless video conferencing, real-time cloud computing, and instantaneous emergency communication in areas where laying fiber-optic cables remains physically or economically impractical.",
+    "Building these dense orbital networks requires a __comprehensive__ engineering effort involving frequent launch schedules, automated trajectory adjustments, and sophisticated inter-satellite laser communications. Instead of relying on a single massive node, modern satellite networks function like a distributed grid in space. If one satellite experiences operational difficulties or orbital decay, neighboring units automatically reroute signals across the mesh network to maintain uninterrupted service for users below.",
+    "Beyond commercial consumer access, satellite constellations play a crucial role in scientific measurement and environmental surveillance. Advanced sensor arrays onboard small satellites monitor deforestation patterns, track ocean temperature fluctuations, and gather high-resolution atmospheric data. By providing continuous real-time coverage, these systems **foster** deeper insights into climate shifts and assist emergency responders during natural disasters by delivering accurate mapping when ground power grids fail.",
+    "As thousands of new hardware units populate low orbits, space management and regulatory coordination become increasingly critical. Engineers are developing active de-orbiting mechanisms and tracking protocols to prevent physical collisions and manage orbital debris responsibly. Balancing expanded global coverage with environmental stewardship of orbit will remain a central priority for tech companies, aerospace agencies, and international regulators in the coming decade."
+   ],
+   "source_ids": []
+  },
+  "two_takes": {
+   "question": "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "view_a": {
+    "title": "Promoting Health and Sustainability",
+    "text": "Offering stipends to employees who walk or bike to work is a brilliant initiative. __Although initial costs exist__, the return on investment through reduced healthcare expenses and increased energy is substantial. __Granted that not everyone lives close by__, flexible reward structures can still encourage hybrid commuting. Companies have a duty to reduce carbon emissions, and direct financial rewards effectively alter daily behaviors."
+   },
+   "view_b": {
+    "title": "Unfairness and Practical Barriers",
+    "text": "Direct financial incentives create unnecessary friction and penalize staff based on geography. __While fitness incentives sound ideal__, workers living in distant suburbs simply cannot commute on foot or bike. __Even so__, pushing wellness programs through payroll bonuses feels intrusive. Organizations should instead invest in universal office amenities like shower facilities or public transport passes that benefit the entire team equally."
+   },
+   "phrases": [
+    {
+     "phrase": "Although initial costs exist",
+     "function": "concession"
+    },
+    {
+     "phrase": "Granted that not everyone lives close by",
+     "function": "hedging"
+    },
+    {
+     "phrase": "While fitness incentives sound ideal",
+     "function": "contrast"
+    }
+   ]
+  },
+  "trap": {
+   "title": "Preposition After 'Depend'",
+   "wrong": "Our monthly salary depends with our performance score.",
+   "right": "Our monthly salary depends on our performance score.",
+   "explanation": "Thai speakers often confuse prepositions by translating the Thai phrase 'ขึ้นอยู่กับ' (khuen yu kap) directly as 'depend with'. In standard English, the verb 'depend' always takes the preposition 'on' or 'upon'. Always use 'depend on' when describing reliance or conditions."
+  },
+  "word_bank": [
+   {
+    "word": "impending",
+    "pos": "adjective",
+    "definition": "about to happen soon, especially something dangerous or unwanted",
+    "thai": "ที่ใกล้จะเกิดขึ้น",
+    "collocations": [
+     "impending crisis",
+     "impending threat",
+     "impending disaster"
+    ],
+    "example": "The statement has heightened fears of an **impending** legislative crisis in Washington as lawmakers attempt to avert the fourth government shutdown since Trump returned to office in 2025."
+   },
+   {
+    "word": "drawdown",
+    "pos": "noun",
+    "definition": "a gradual reduction in the size or number of military forces or resources",
+    "thai": "การลดจำนวนกำลังพลหรือทรัพยากร",
+    "collocations": [
+     "troop drawdown",
+     "gradual drawdown",
+     "drawdown of forces"
+    ],
+    "example": "Reports from major media outlets indicate the document directs the US European Command to suspend all activities supporting Kyiv and begin a **drawdown** of personnel in the region."
+   },
+   {
+    "word": "accountability",
+    "pos": "noun",
+    "definition": "the state of being responsible for actions and expected to explain them",
+    "thai": "ความรับผิดชอบ",
+    "collocations": [
+     "full accountability",
+     "hold somebody to accountability",
+     "promote accountability"
+    ],
+    "example": "District Attorney Eric Gonzalez stated that court proceedings require full **accountability** despite the young age of the suspects."
+   },
+   {
+    "word": "unauthorized",
+    "pos": "adjective",
+    "definition": "without official permission or approval",
+    "thai": "ที่ได้รับอนุญาต",
+    "collocations": [
+     "unauthorized access",
+     "unauthorized flight",
+     "unauthorized use"
+    ],
+    "example": "United States authorities are actively searching for Steven Mylrea, a 37-year-old Canadian pilot who conducted an **unauthorized** flight over Cuba before crash-landing his light aircraft twice in Florida."
+   },
+   {
+    "word": "condolences",
+    "pos": "noun (plural)",
+    "definition": "expressions of sympathy, especially on the occasion of a death",
+    "thai": "คำแสดงความเสียใจ",
+    "collocations": [
+     "offer condolences",
+     "heartfelt condolences",
+     "deepest condolences"
+    ],
+    "example": "Thai influencer Atom Tattapol shared heartfelt **condolences** online, describing Dan Thy as an inspirational role model who brought immense joy to her audience."
+   },
+   {
+    "word": "shortfall",
+    "pos": "noun",
+    "definition": "an amount that is less than what is needed or expected",
+    "thai": "จำนวนที่ขาดแคลนหรือขาดมือ",
+    "collocations": [
+     "revenue shortfall",
+     "budget shortfall",
+     "face a shortfall"
+    ],
+    "example": "Opposition representatives argued that the revised terms created a significant revenue **shortfall** for state enterprises while benefitting large commercial operators."
+   },
+   {
+    "word": "foster",
+    "pos": "verb",
+    "definition": "to encourage the development or growth of something desirable",
+    "thai": "ส่งเสริมหรือสนับสนุน",
+    "collocations": [
+     "foster collaboration",
+     "foster economic growth",
+     "foster innovation"
+    ],
+    "example": "By providing continuous real-time coverage, these systems **foster** deeper insights into climate shifts and assist emergency responders during natural disasters by delivering accurate mapping when ground power grids fail."
+   },
+   {
+    "word": "bear in mind",
+    "pos": "phrase",
+    "definition": "to remember and consider a specific fact when making a decision or judgment",
+    "thai": "คำนึงถึง หรือพึงระลึกไว้",
+    "collocations": [
+     "bear in mind that",
+     "always bear in mind",
+     "important to bear in mind"
+    ],
+    "example": "To understand this shift, one must **bear in mind** the fundamental mechanics of latency and signal travel time."
+   },
+   {
+    "word": "intensified",
+    "pos": "verb",
+    "definition": "became greater, stronger, or more extreme",
+    "thai": "เข้มข้นขึ้น หรือรุนแรงขึ้น",
+    "collocations": [],
+    "example": "The debate has __intensified__ political pressure on the government as lawmakers question the oversight of state contracts."
+   },
+   {
+    "word": "comprehensive",
+    "pos": "adjective",
+    "definition": "including all or nearly all elements or aspects of something",
+    "thai": "ครอบคลุมและสมบูรณ์",
+    "collocations": [],
+    "example": "Building these dense orbital networks requires a __comprehensive__ engineering effort involving frequent launch schedules, automated trajectory adjustments, and sophisticated inter-satellite laser communications."
+   },
+   {
+    "word": "skeptical",
+    "pos": "adjective",
+    "definition": "having doubts or reservations about a claim or situation",
+    "thai": "กังขา หรือไม่ค่อยเชื่อ",
+    "collocations": [],
+    "example": "While some observers remain __skeptical__ that the administration will execute a complete military withdrawal, the threat adds immense pressure to ongoing budget talks."
+   }
+  ],
+  "activity": {
+   "instructions": "Complete the sentences below using the words in the box: [impending, drawdown, accountability, unauthorized, shortfall, foster]. Change word forms if necessary.",
+   "items": [
+    "The finance team warned the board about a potential budget ______ before the fiscal year ended.",
+    "Security teams quickly blocked the user after detecting an ______ attempt to access private files.",
+    "Strong leadership helps to ______ a positive culture of trust and open communication in the office.",
+    "The military command announced a planned ______ of personnel from the overseas base.",
+    "Public officials must show clear ______ when managing taxpayers money.",
+    "Residents began preparing emergency kits after hearing warnings of an ______ storm."
+   ],
+   "answers": [
+    "shortfall",
+    "unauthorized",
+    "foster",
+    "drawdown",
+    "accountability",
+    "impending"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "Trump warns of global troop withdrawal amid a shutdown threat, making observers feel skeptical about the timeline.",
+    "corrected": "Trump warns of global troop withdrawal amid a shutdown threat, making observers feel skeptical of the timeline.",
+    "reason": "Wrong preposition after 'skeptical' (use 'of' or 'about' depending on context, but 'skeptical of' is standard for claims/timelines)."
+   },
+   {
+    "sentence": "Lawmakers are demanding full accountability from officials to bear in mind public interest during negotiations.",
+    "corrected": "Lawmakers are demanding full accountability from officials to bear in mind the public interest during negotiations.",
+    "reason": "Missing definite article 'the' before 'public interest'."
+   },
+   {
+    "sentence": "The pilot was arrested after making an unauthorized flight and dropped leaflets over foreign territory.",
+    "corrected": "The pilot was arrested after making an unauthorized flight and dropping leaflets over foreign territory.",
+    "reason": "Incorrect parallel structure; 'dropping' matches 'making'."
+   },
+   {
+    "sentence": "Thousands of fans sent condolences online to honor the Vietnam popular creator who passed away.",
+    "corrected": "Thousands of fans sent condolences online to honor the popular Vietnamese creator who passed away.",
+    "reason": "Incorrect adjective form; use nationality adjective 'Vietnamese' instead of country noun 'Vietnam'."
+   },
+   {
+    "sentence": "Opposition members expressed concern that the proposed contract modifications would foster a severe revenue shortfall.",
+    "corrected": "Opposition members expressed concern that the proposed contract modifications would cause a severe revenue shortfall.",
+    "reason": "Improper collocation/word choice; 'foster' is used for positive qualities, whereas 'cause' fits negative outcomes like shortfalls."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Whether planning a morning commute in Rome or discussing weekend plans in Milan, talking about the weather is an essential daily icebreaker in Italy.",
+   "phrases": [
+    {
+     "phrase": "Che tempo fa?",
+     "pronunciation": "keh TEM-poh fah",
+     "meaning": "What is the weather like?"
+    },
+    {
+     "phrase": "Fa caldo today.",
+     "pronunciation": "fah KAHL-doh",
+     "meaning": "It is hot today."
+    },
+    {
+     "phrase": "Piove a dirotto.",
+     "pronunciation": "PYOH-veh ah dee-ROT-toh",
+     "meaning": "It is pouring with rain."
+    }
+   ],
+   "root": {
+    "root": "tempus",
+    "meaning": "time or season",
+    "english_words": "temporary, temperature, tempo",
+    "note": "This Latin root developed into the Italian word tempo, which refers to both physical time and local weather conditions."
+   },
+   "borrowed": {
+    "word": "sirocco",
+    "note": "English borrowed this word from Italian to describe the hot, dusty Mediterranean wind blowing from the Sahara Desert."
+   },
+   "curious": {
+    "word": "chemtrail",
+    "pronunciation": "no-vo-lah-RAH-teh",
+    "meaning": "scattered, fluffy clouds resembling a flock of sheep",
+    "note": "Italians use the poetic phrase 'nubi a pecorelle' to describe a mackerel sky that traditionally predicts upcoming rain."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 387,
+  "world_1": 198,
+  "world_2": 166,
+  "thailand_1": 148,
+  "thailand_2": 145,
+  "feature": 330,
+  "real_english": 221,
+  "language_lab": 180,
+  "other_language": 128,
+  "word_bank": 460,
+  "total": 2573
+ },
+ "notes": [
+  "dropped 'coalition' from recycled_words: it does not appear in the articles",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 387 words (target 470–510)",
+  "world_1: 198 words (target 140–160)",
+  "real_english: 221 words (target 260–320)",
+  "sentences over 35 words: cover.paragraphs[0] (40 words)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: no answer within 240s",
+  "gemini-3.6-flash: ok",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok"
+ ],
+ "fallback_used": false
+}
