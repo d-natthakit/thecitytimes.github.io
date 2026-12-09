@@ -1,0 +1,904 @@
+{
+ "plan": {
+  "date": "2026-12-09",
+  "date_long": "Wednesday, 9 December 2026",
+  "weekday": "Wed",
+  "issue_no": 41,
+  "language": "German",
+  "phrase_theme": "feelings",
+  "feature": "Arts & Entertainment",
+  "opinion": "say_it_better",
+  "setting": "meetings & calls",
+  "activity": "Word forms",
+  "trap": "Tenses & time expressions",
+  "avoid_star_words": [
+   "accessible",
+   "accountability",
+   "advocacy",
+   "allocation",
+   "anticipate",
+   "architecture",
+   "arsenal",
+   "assessment",
+   "bear in mind",
+   "bipartisan",
+   "bolstered",
+   "breaching",
+   "break the ice",
+   "broader",
+   "burgeoning",
+   "candidacy",
+   "catalyst",
+   "catastrophe",
+   "circumvent",
+   "clarification",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "collaborate",
+   "commence",
+   "commendation",
+   "compensate",
+   "compostable",
+   "comprehensive",
+   "compromise",
+   "concessions",
+   "condemned",
+   "condolences",
+   "conducive",
+   "consecutive",
+   "contamination",
+   "contentious",
+   "cordial",
+   "counterintelligence",
+   "counterpart",
+   "culmination",
+   "culpability",
+   "curb",
+   "curriculum",
+   "deadlock",
+   "deliberate",
+   "deploy",
+   "desecration",
+   "deterrence",
+   "detonate",
+   "digital footprints",
+   "dilapidated",
+   "dislodge",
+   "disparity",
+   "disproportionate",
+   "dispute",
+   "disruption",
+   "divergent",
+   "diversify",
+   "divert",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "empower",
+   "encroached",
+   "encroachment",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "evade",
+   "expedite",
+   "expertise",
+   "extradition",
+   "extramarital",
+   "facilitate",
+   "fall behind",
+   "fallout",
+   "forfeit",
+   "foster",
+   "framework",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "groomed",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "inaugural",
+   "incentives",
+   "indictment",
+   "inevitable",
+   "informant",
+   "infringes",
+   "ingested",
+   "insurgency",
+   "integrate",
+   "intensified",
+   "interim",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "listing",
+   "literacy",
+   "logistics",
+   "malfunction",
+   "mayhem",
+   "measured",
+   "misconduct",
+   "misogyny",
+   "mitigate",
+   "navigate",
+   "negligent",
+   "occupancy",
+   "omnichannel",
+   "outperform",
+   "overreliance",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "preservation",
+   "proactive",
+   "promptly",
+   "proportionately",
+   "reassure",
+   "recap",
+   "reciprocal",
+   "recurrent",
+   "relieve",
+   "relinquish",
+   "repercussions",
+   "reprimanded",
+   "resilience",
+   "resilient",
+   "resolution",
+   "retaliate",
+   "retaliation",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scrutiny",
+   "sedentary",
+   "settlement",
+   "shortfall",
+   "skeptical",
+   "slashed",
+   "solemn",
+   "solidarity",
+   "sovereignty",
+   "spearhead",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "standoff",
+   "stipulation",
+   "straying",
+   "streamline",
+   "stunning",
+   "substantive",
+   "suspended",
+   "systematically",
+   "take steps",
+   "tangible",
+   "tensions",
+   "tolerance",
+   "transactional",
+   "transformative",
+   "transparency",
+   "turnaround",
+   "unaccounted for",
+   "unambiguous",
+   "unanimously",
+   "unauthorized",
+   "undergoes",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unpopulated",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrest",
+   "unsolicited",
+   "unsubstantiated",
+   "unsustainable",
+   "unveil",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "vulnerable"
+  ],
+  "review_pool": [
+   {
+    "word": "impending",
+    "taught_date": "2026-12-08",
+    "days_ago": 1
+   },
+   {
+    "word": "drawdown",
+    "taught_date": "2026-12-08",
+    "days_ago": 1
+   },
+   {
+    "word": "accountability",
+    "taught_date": "2026-12-08",
+    "days_ago": 1
+   },
+   {
+    "word": "unauthorized",
+    "taught_date": "2026-12-08",
+    "days_ago": 1
+   },
+   {
+    "word": "condolences",
+    "taught_date": "2026-12-08",
+    "days_ago": 1
+   },
+   {
+    "word": "shortfall",
+    "taught_date": "2026-12-08",
+    "days_ago": 1
+   },
+   {
+    "word": "foster",
+    "taught_date": "2026-12-08",
+    "days_ago": 1
+   },
+   {
+    "word": "bear in mind",
+    "taught_date": "2026-12-08",
+    "days_ago": 1
+   },
+   {
+    "word": "catalyst",
+    "taught_date": "2026-12-06",
+    "days_ago": 3
+   },
+   {
+    "word": "condemned",
+    "taught_date": "2026-12-06",
+    "days_ago": 3
+   },
+   {
+    "word": "embroiled",
+    "taught_date": "2026-12-06",
+    "days_ago": 3
+   },
+   {
+    "word": "fallout",
+    "taught_date": "2026-12-06",
+    "days_ago": 3
+   },
+   {
+    "word": "headway",
+    "taught_date": "2026-12-06",
+    "days_ago": 3
+   },
+   {
+    "word": "insurgency",
+    "taught_date": "2026-12-06",
+    "days_ago": 3
+   },
+   {
+    "word": "unison",
+    "taught_date": "2026-12-06",
+    "days_ago": 3
+   },
+   {
+    "word": "tensions",
+    "taught_date": "2026-12-02",
+    "days_ago": 7
+   },
+   {
+    "word": "escalation",
+    "taught_date": "2026-12-02",
+    "days_ago": 7
+   },
+   {
+    "word": "desecration",
+    "taught_date": "2026-12-02",
+    "days_ago": 7
+   },
+   {
+    "word": "durability",
+    "taught_date": "2026-12-02",
+    "days_ago": 7
+   },
+   {
+    "word": "transformative",
+    "taught_date": "2026-12-02",
+    "days_ago": 7
+   },
+   {
+    "word": "resilience",
+    "taught_date": "2026-12-02",
+    "days_ago": 7
+   },
+   {
+    "word": "impunity",
+    "taught_date": "2026-12-02",
+    "days_ago": 7
+   },
+   {
+    "word": "encroached",
+    "taught_date": "2026-12-02",
+    "days_ago": 7
+   },
+   {
+    "word": "counterintelligence",
+    "taught_date": "2026-11-18",
+    "days_ago": 21
+   },
+   {
+    "word": "jeopardising",
+    "taught_date": "2026-11-18",
+    "days_ago": 21
+   },
+   {
+    "word": "transactional",
+    "taught_date": "2026-11-18",
+    "days_ago": 21
+   },
+   {
+    "word": "reciprocal",
+    "taught_date": "2026-11-18",
+    "days_ago": 21
+   },
+   {
+    "word": "unpopulated",
+    "taught_date": "2026-11-18",
+    "days_ago": 21
+   },
+   {
+    "word": "occupancy",
+    "taught_date": "2026-11-18",
+    "days_ago": 21
+   },
+   {
+    "word": "jurisdiction",
+    "taught_date": "2026-11-18",
+    "days_ago": 21
+   },
+   {
+    "word": "recap",
+    "taught_date": "2026-11-18",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'",
+   "Equipment is Uncountable",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Prepositions: 'Depend On' vs. 'Depend With'",
+   "Articles (a / an / the): Omitting Necessary Articles Before Specific Documents",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Questions",
+   "Direct Translation: 'Eat Water' for Drinking",
+   "Using 'Garbage' or 'Waste' as a Countable Noun",
+   "Using 'Since' Instead of 'For' with Duration"
+  ],
+  "recent_opinions": [
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation",
+   "Should households switch to smart home automation for residential energy management?",
+   "Summarizing Key Points Before Ending a Team Call",
+   "Should software development teams ban automated code generators for junior developers?",
+   "Clarifying a Task Deadline via Workplace Email",
+   "Handling a Customer's Urgent Order Change",
+   "Should teams require members to turn cameras on during routine virtual meetings?",
+   "Joining a Group Meal at a Casual Social Event",
+   "Should urban residential communities switch entirely to mandatory neighborhood composting hubs?",
+   "Proposing an Action Item in a Project Call"
+  ],
+  "recent_features": [
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence",
+   "Transforming Your Living Space to Support Mental Well-Being",
+   "How Modern Film Scoring Shapes Storytelling Behind the Scenes",
+   "Building Digital Resilience in an Interconnected World",
+   "Nurturing Mental Recovery During Demanding Career Seasons",
+   "Mastering Effective Service Delivery and Customer Communication",
+   "Connecting Beyond Screens: Building Real Cultural Empathy in the Digital Age",
+   "Navigating Local Food Markets Abroad with Confidence and Ease",
+   "Building an Eco-Friendly Home: Simple Choices for Daily Impact",
+   "The Evolving World of Voice Acting in Video Games and Animation"
+  ],
+  "recent_language_notes": [
+   "Wetter",
+   "foehn",
+   "Kaiserwetter",
+   "machen",
+   "Zeitgeist",
+   "Vorspeise",
+   "werk / wirken",
+   "Doppelgänger",
+   "Feierabendbier",
+   "Haus",
+   "Poltergeist",
+   "Fernweh",
+   "weg",
+   "autobahn",
+   "Zugzwang",
+   "fahren",
+   "Autobahn",
+   "Schwarzfahren",
+   "kaufen",
+   "Glockenspiel",
+   "Hamsterkauf",
+   "essen",
+   "delicatessen",
+   "Kummerspeck",
+   "trinken",
+   "Pretzel",
+   "Kaffeeklatsch",
+   "sprechen",
+   "Kindergarten",
+   "Feierabend"
+  ],
+  "recent_news_titles": [
+   "Trump threatens Ukraine aid cuts if US government shuts down",
+   "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "Two teens charged with murder over killing of chef in New York subway",
+   "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
+   "Vietnamese influencer Dan Thy dies of cancer at 23",
+   "PM Anutin, deputies accused of shady duty-free deal",
+   "US military kills 2 in Caribbean boat strike",
+   "US military kills 2 in strike on alleged drug boat in Caribbean",
+   "Eisenkot says he's ready to form Israeli government",
+   "Context as Eisenkot says he has formed a new government in Israel",
+   "Israel's Gadi Eisenkot announces formation of government",
+   "Go Wholesale shifts strategy at new branch",
+   "Prachin Buri de-tox effort kicks off",
+   "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "One Australian hostage killed by militants in Pakistan mine attack",
+   "US executes Fort Hood shooter by military firing squad",
+   "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+   "Govt presses for joint inspections",
+   "World Bank aims to match record $100 billion funding round for poorest nations"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "NPR",
+   "title": "A far-right party will lead a German state for the first time since the Nazi era",
+   "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "BBC News",
+   "title": "Far right takes power in German state for first time since World War Two",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "The Guardian",
+   "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+   "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "Al Jazeera",
+   "title": "Syria lights night sky with joy two years after Assad overthrow",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "world_2 (second source)",
+   "source": "BBC News",
+   "title": "Two years after Assad, optimism gives way to realism in Syria",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_1",
+   "source": "Khaosod English",
+   "title": "Phuket officials find 78 jet skis operating without licences in three-day crackdown",
+   "url": "https://www.khaosodenglish.com/news/2026/12/09/phuket-officials-find-78-jet-skis-operating-without-licences-in-three-day-crackdown/",
+   "thin": false
+  },
+  {
+   "id": "S7",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "Bangkok, 24 provinces warned of storms and heavy wind",
+   "url": "https://www.bangkokpost.com/thailand/general/3369224/bangkok-24-provinces-warned-of-storms-and-heavy-wind",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "defectors",
+   "sluggish",
+   "prominent",
+   "deposed",
+   "volatile",
+   "curation",
+   "immersive",
+   "align"
+  ],
+  "recycled_words": [
+   "bear in mind"
+  ],
+  "cover": {
+   "headline": "Far-Right Party Secures Leadership of German State for First Time Since 1945",
+   "paragraphs": [
+    "Lawmakers in the eastern German state of Saxony-Anhalt have elected Ulrich Siegmund of the Alternative for Germany (AfD) as state governor. The controversial vote marks the first time a far-right politician will lead a regional government in Germany since the end of World War II. Siegmund, thirty-six, failed to win the initial round of voting on Tuesday by a single vote. However, he prevailed on the second secret ballot with an absolute majority of forty-four votes, indicating that at least five non-AfD lawmakers broke ranks to back him.",
+    "The political scene in the Magdeburg legislature descended into intense friction following the historic result. Multiple members turned their backs to Siegmund during his official swearing-in ceremony, while others walked out of the chamber entirely. A false fire alarm sounded through the hall, briefly interrupting proceedings while demonstrations swelled outdoors. More than two thousand people gathered outside the parliament building to voice anger over the election, and several vocal demonstrators inside the public gallery were forcibly removed.",
+    "Mainstream parties in Germany have long maintained an official strategy called a firewall, explicitly designed to isolate the AfD and block far-right politicians from state power due to the nation's wartime history. Siegmund's regional branch had even been officially classified by domestic intelligence officials as a proven right-wing extremist organization, an assertion the party strongly disputes as politically motivated. The breach of this cordon by five parliamentary **defectors** effectively dismantles that consensus, sending shockwaves through the federal political landscape.",
+    "Chancellor Friedrich Merz called the election a profound turning point for the nation, acknowledging that many citizens felt deeply worried or afraid. Merz insisted that Germany's democratic institutions remained strong and capable of defending themselves. Nevertheless, the development represents a heavy blow to his unpopular federal coalition, which is already grappling with state election losses, internal discord, and a chronically **sluggish** economy. The chancellor's own party had led Saxony-Anhalt for twenty-four continuous years until this defeat.",
+    "Now leading the state administration, the AfD gains substantial control over regional policy, including local policing, public education, and deportation enforcement. Siegmund has promised a rigorous deportation offensive and proposed cutting social benefits that he claims encourage foreign exploitation. His agenda also includes legalizing homeschooling, banning rainbow flags on school property, and seeking withdrawal from regional public broadcasting, changes that could reshape civil governance significantly across the state."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Houthi Projectile Damages Landmark Skyscraper in Riyadh",
+    "paragraphs": [
+     "A projectile launched by Yemen's Houthi group struck Saudi Arabia's iconic Kingdom Tower in central Riyadh early Wednesday morning. Saudi civil defense authorities confirmed that thirteen people, comprising seven citizens and six foreign residents, sustained injuries. The strike blew out glass doors across the street and caused material damage around the base of the three-hundred-meter skyscraper.",
+     "The attack marks the third strike on a building in Riyadh's central commercial district within a week. Cross-border **tensions** have surged following an **escalation** of Houthi strikes on critical infrastructure, which has unravelled a 2022 UN-brokered truce with the Saudi-led coalition. Days earlier, projectiles hit the **prominent** Al Faisaliah Tower as well as key corporate sites.",
+     "Billionaire Alwaleed bin Talal, whose holding company owns Kingdom Tower, announced immediate repairs following the incident. Meanwhile, hostilities remain intense after Houthi forces recently seized coastal areas along the Red Sea, threatening international shipping lanes through the strategic Bab el-Mandeb Strait."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Syrians Mark Two Years Since Fall of Bashar al-Assad",
+    "paragraphs": [
+     "Thousands of people gathered in Damascus to mark the second anniversary of the overthrow of former president Bashar al-Assad. Festive gatherings lit up the night sky across the capital, celebrating the collapse of a regime that suppressed public dissent for decades. A generation of young Syrians is now growing up without the constant violence of civil war.",
+     "Despite the milestone, public optimism has increasingly given way to difficult economic realities. Assad was **deposed** by rebel groups after devastating urban fighting, but deep structural destruction remains visible across former front lines. Although President Ahmed al-Sharaa leads the post-Assad transitional government, many local citizens view the administration with skepticism.",
+     "Daily life for ordinary families remains defined by extreme economic hardship, high unemployment, and shortages of official assistance. While personal freedom has replaced decades of widespread fear, communities now face the arduous, long-term challenge of rebuilding damaged infrastructure and restoring basic public livelihoods."
+    ],
+    "source_ids": [
+     "S4",
+     "S5"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Phuket Authorities Target Unlicensed Jet Ski Rentals",
+    "paragraphs": [
+     "Phuket officials identified seventy-eight jet skis operating without proper permits during an intensive three-day inspection drive across the island. The government crackdown ran from 5 to 7 December in response to mounting concerns regarding maritime safety and waterway law enforcement. Authorities confirmed that these watercraft had begun servicing tourists before obtaining mandatory documentation.",
+     "Deputy government spokesperson Ploytalay Laksameesangchan stated that **unauthorized** vessels created genuine hazards for swimmers, fishermen, and local residents. Operators who violated regulations were fined under the Navigation in Thai Waters Act, which imposes monetary penalties reaching up to ten thousand baht per vessel. Harbour officials warned that offenders could also face a six-month suspension of their operating credentials.",
+     "Maritime inspectors emphasized that businesses must complete formal registration procedures and acquire valid permits before resuming commercial services. The government plans to sustain regular field checks along Phuket's coastline to protect the aquatic environment and maintain visitor confidence."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   },
+   {
+    "headline": "Storm Alert Issued for Bangkok and 24 Provinces",
+    "paragraphs": [
+     "The Thai Meteorological Department has warned residents in Bangkok and twenty-four provinces to prepare for gusty winds and thunderstorms starting Wednesday. A cold air mass originating from China is interacting with warm, moist easterly winds over the Gulf of Thailand, triggering **volatile** weather patterns across the upper half of the country.",
+     "According to the agency, unstable atmospheric conditions will strike the Northeast and Eastern regions first before spreading to the Central Plains and Bangkok. Forecasters urged the public to avoid open fields, tall trees, and unstable billboards during heavy squalls. Farmers were also advised to secure valuable agricultural crops against sudden wind damage.",
+     "Weather officials warned that southern provinces will face heavier monsoon downpours from 12 to 15 December. Accumulated rainfall across the south could cause dangerous flash floods and forest runoff in low-lying areas and foothill communities."
+    ],
+    "source_ids": [
+     "S7"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "paragraphs": [
+    "Traditional art spaces have long relied on quiet contemplation, white walls, and framed canvases that visitors admire from a polite distance. In recent years, however, cultural institutions have experienced a profound shift toward dynamic, interactive exhibitions. Rather than acting as passive spectators, modern audiences increasingly seek spaces where they can participate, touch, listen, and actively co-create meaning within the exhibition hall.",
+    "This evolution owes much to creative **curation** that blends physical scenography with emerging projection technology. Museums and indie galleries are reimagining historic masterpieces by surrounding viewers with sensory narratives, motion-activated soundscapes, and digital installations. This **immersive** approach dismantles the intimidation that casual museum visitors often feel, transforming scholarly collections into vibrant storytelling environments that appeal to diverse age groups.",
+    "Nevertheless, curators must __bear in mind__ that technology should enhance emotional resonance rather than merely deliver empty spectacles. When digital effects completely overshadow substance, exhibitions risk becoming superficial photo backdrops rather than thoughtful creative encounters. Leading designers prioritize narrative clarity and artistic intent, ensuring that interactive components invite reflection rather than simple digital distraction.",
+    "For everyday professionals, this cultural trend offers compelling creative inspiration beyond leisure. Experiencing interactive storytelling expands how we think about communicating complex messages, whether in marketing campaigns or public presentations. By demonstrating how varied senses can connect with an audience, modern exhibition spaces prove that great ideas resonate strongest when people are invited to become part of the story."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Intervening to Clarify Project Scope During a Call",
+   "situation": "A colleague is introducing ambitious new deliverables during a client conference call that exceed the agreed timetable and budget.",
+   "formal": "I must interject to confirm that these proposals **align** with our contracted project scope and approved timeline.",
+   "neutral": "Before we proceed, let us make sure these new points fit within our agreed scope and deadline.",
+   "casual": "Hold on a second, let's double-check that this doesn't push us past our budget or deadline.",
+   "useful_phrases": [
+    "align with our contracted project scope",
+    "fit within our agreed scope",
+    "push us past our budget"
+   ]
+  },
+  "trap": {
+   "title": "Using 'Since' Instead of 'For' to Describe Duration",
+   "wrong": "We have discussed this agenda item since twenty minutes.",
+   "right": "We have discussed this agenda item for twenty minutes.",
+   "explanation": "Thai speakers often use 'since' when expressing duration because the Thai word 'มา' or 'ตั้งแต่' can blur the boundary between a duration and a starting moment. In English, use 'since' only with a specific starting point in time (such as 'since 9:00 AM' or 'since Monday'). Use 'for' to measure a period or duration of time (such as 'for twenty minutes')."
+  },
+  "word_bank": [
+   {
+    "word": "defectors",
+    "pos": "noun",
+    "definition": "people who leave their own political party, country, or group to join an opposing one",
+    "thai": "ผู้แปรพักตร์",
+    "collocations": [
+     "political defectors",
+     "high-profile defectors",
+     "party defectors"
+    ],
+    "example": "The breach of this cordon by five parliamentary **defectors** effectively dismantles that consensus, sending shockwaves through the federal political landscape."
+   },
+   {
+    "word": "sluggish",
+    "pos": "adjective",
+    "definition": "moving, reacting, or developing much more slowly than usual",
+    "thai": "ซบเซา, เชื่องช้า",
+    "collocations": [
+     "sluggish economy",
+     "sluggish growth",
+     "sluggish market"
+    ],
+    "example": "Nevertheless, the development represents a heavy blow to his unpopular federal coalition, which is already grappling with state election losses, internal discord, and a chronically **sluggish** economy."
+   },
+   {
+    "word": "prominent",
+    "pos": "adjective",
+    "definition": "important, famous, or easily noticeable",
+    "thai": "โดดเด่น, มีชื่อเสียง",
+    "collocations": [
+     "prominent landmark",
+     "prominent figure",
+     "prominent role"
+    ],
+    "example": "Days earlier, projectiles hit the **prominent** Al Faisaliah Tower as well as key corporate sites."
+   },
+   {
+    "word": "deposed",
+    "pos": "verb",
+    "definition": "removed quickly and formally from a position of political power",
+    "thai": "ถูกปลดออกจากตำแหน่ง",
+    "collocations": [
+     "deposed leader",
+     "deposed president",
+     "deposed ruler"
+    ],
+    "example": "Assad was **deposed** by rebel groups after devastating urban fighting, but deep structural destruction remains visible across former front lines."
+   },
+   {
+    "word": "volatile",
+    "pos": "adjective",
+    "definition": "likely to change suddenly and unexpectedly, especially by getting worse",
+    "thai": "แปรปรวน, ไม่แน่นอน",
+    "collocations": [
+     "volatile weather",
+     "volatile market",
+     "volatile situation"
+    ],
+    "example": "A cold air mass originating from China is interacting with warm, moist easterly winds over the Gulf of Thailand, triggering **volatile** weather patterns across the upper half of the country."
+   },
+   {
+    "word": "curation",
+    "pos": "noun",
+    "definition": "the selection, organisation, and presentation of content, items, or art",
+    "thai": "การคัดสรรและจัดแสดง",
+    "collocations": [
+     "careful curation",
+     "content curation",
+     "digital curation"
+    ],
+    "example": "This evolution owes much to creative **curation** that blends physical scenography with emerging projection technology."
+   },
+   {
+    "word": "immersive",
+    "pos": "adjective",
+    "definition": "providing an experience that completely surrounds and deeply involves someone",
+    "thai": "เสมือนจริง, ที่ให้ความรู้สึกร่วมอย่างลึกซึ้ง",
+    "collocations": [
+     "immersive experience",
+     "immersive technology",
+     "immersive environment"
+    ],
+    "example": "This **immersive** approach dismantles the intimidation that casual museum visitors often feel, transforming scholarly collections into vibrant storytelling environments that appeal to diverse age groups."
+   },
+   {
+    "word": "align",
+    "pos": "verb",
+    "definition": "to bring into agreement, correct balance, or proper positioning with something else",
+    "thai": "ปรับให้สอดคล้อง",
+    "collocations": [
+     "align closely",
+     "align with goals",
+     "align strategies"
+    ],
+    "example": "I must interject to confirm that these proposals **align** with our contracted project scope and approved timeline."
+   },
+   {
+    "word": "bear in mind",
+    "pos": "phrase",
+    "definition": "to remember or consider a specific fact when making a judgment",
+    "thai": "คำนึงถึง, จำใส่ใจไว้",
+    "collocations": [],
+    "example": "Nevertheless, curators must __bear in mind__ that technology should enhance emotional resonance rather than merely deliver empty spectacles."
+   }
+  ],
+  "activity": {
+   "instructions": "Complete each sentence with the correct form of the word in brackets.",
+   "items": [
+    "The museum owes its international success to the lead ______ who selected the artefacts. (curation)",
+    "Financial analysts warned that political ______ could shake investor confidence in the region. (volatile)",
+    "The team spent two weeks checking the ______ of their marketing campaign with corporate values. (align)",
+    "Visitors were captivated as virtual projections ______ them in historic landscapes. (immersive)",
+    "After the border opened, three diplomats chose to ______ from the oppressive regime. (defectors)",
+    "Factory production declined sharply due to the ______ of seasonal consumer demand. (sluggish)"
+   ],
+   "answers": [
+    "curator",
+    "volatility",
+    "alignment",
+    "immersed",
+    "defect",
+    "sluggishness"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "The regional party celebrated its historic victory on the election last weekend.",
+    "corrected": "The regional party celebrated its historic victory in the election last weekend.",
+    "reason": "incorrect preposition after 'victory'"
+   },
+   {
+    "sentence": "Engineers are inspecting the prominent skyscraper to ensure it is structurally safety.",
+    "corrected": "Engineers are inspecting the prominent skyscraper to ensure it is structurally safe.",
+    "reason": "noun used instead of adjective"
+   },
+   {
+    "sentence": "Rebel factions have deposed the dictator two years ago after prolonged unrest.",
+    "corrected": "Rebel factions deposed the dictator two years ago after prolonged unrest.",
+    "reason": "present perfect with past time marker"
+   },
+   {
+    "sentence": "Phuket police announced a campaign to prevent tourists to rent unlicensed watercraft.",
+    "corrected": "Phuket police announced a campaign to prevent tourists from renting unlicensed watercraft.",
+    "reason": "wrong preposition pattern with 'prevent'"
+   },
+   {
+    "sentence": "When planning outdoor activities this week, residents must bear with mind the storm warnings.",
+    "corrected": "When planning outdoor activities this week, residents must bear in mind the storm warnings.",
+    "reason": "incorrect preposition in fixed idiom"
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Talking about our emotional landscape helps us connect authentically with colleagues and friends. German offers precise, nuanced expressions to convey how we feel inside.",
+   "phrases": [
+    {
+     "phrase": "Ich freue mich.",
+     "pronunciation": "ikh FROY-eh mikh",
+     "meaning": "I am pleased / I am looking forward to it."
+    },
+    {
+     "phrase": "Mir geht es gut.",
+     "pronunciation": "meer gayt es goot",
+     "meaning": "I am doing well."
+    },
+    {
+     "phrase": "Ich bin erleichtert.",
+     "pronunciation": "ikh bin air-LYKH-tert",
+     "meaning": "I am relieved."
+    }
+   ],
+   "root": {
+    "root": "fühlen",
+    "meaning": "to feel or perceive",
+    "english_words": "feel, feeling, feeler",
+    "note": "Shared Germanic roots show why English and German express sensation and mood with similar core sounds."
+   },
+   "borrowed": {
+    "word": "Schadenfreude",
+    "note": "English borrowed this compound directly to describe the secret pleasure derived from another person's misfortune."
+   },
+   "curious": {
+    "word": "Weltschmerz",
+    "pronunciation": "VELT-shmerts",
+    "meaning": "world-weariness",
+    "note": "It describes the deep sadness that comes from realising physical reality will never match our ideals."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 388,
+  "world_1": 153,
+  "world_2": 150,
+  "thailand_1": 149,
+  "thailand_2": 138,
+  "feature": 233,
+  "real_english": 180,
+  "language_lab": 158,
+  "other_language": 120,
+  "word_bank": 362,
+  "total": 2187
+ },
+ "notes": [
+  "dropped 'tensions' from recycled_words: it does not appear in the articles",
+  "dropped 'escalation' from recycled_words: it does not appear in the articles",
+  "dropped 'unauthorized' from recycled_words: it does not appear in the articles",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 388 words (target 470–510)",
+  "feature: 233 words (target 310–370)",
+  "real_english: 180 words (target 260–320)",
+  "other_language: 120 words (target 140–190)",
+  "whole issue: 2187 words (target 2300–2700)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: ok"
+ ],
+ "fallback_used": false
+}
