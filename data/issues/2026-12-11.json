@@ -1,0 +1,868 @@
+{
+ "plan": {
+  "date": "2026-12-11",
+  "date_long": "Friday, 11 December 2026",
+  "weekday": "Fri",
+  "issue_no": 43,
+  "language": "French",
+  "phrase_theme": "feelings",
+  "feature": "Food & Travel",
+  "opinion": "say_it_better",
+  "setting": "social & small talk",
+  "activity": "Mini crossword clues",
+  "trap": "Direct translation from Thai",
+  "avoid_star_words": [
+   "accessible",
+   "accountability",
+   "advocacy",
+   "align",
+   "allocation",
+   "anticipate",
+   "architecture",
+   "arsenal",
+   "assessment",
+   "bear in mind",
+   "bolstered",
+   "breaching",
+   "break the ice",
+   "broader",
+   "burgeoning",
+   "candidacy",
+   "catalyst",
+   "catastrophe",
+   "circumvent",
+   "clarification",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "collaborate",
+   "commence",
+   "commendation",
+   "compensate",
+   "compostable",
+   "comprehensive",
+   "compromise",
+   "concessions",
+   "condemned",
+   "condolences",
+   "conducive",
+   "consecutive",
+   "contamination",
+   "contentious",
+   "cordial",
+   "counterintelligence",
+   "counterpart",
+   "culmination",
+   "culpability",
+   "curation",
+   "curb",
+   "curriculum",
+   "deadlock",
+   "defectors",
+   "deliberate",
+   "deploy",
+   "deposed",
+   "desecration",
+   "detonate",
+   "digital footprints",
+   "dilapidated",
+   "dislodge",
+   "disparity",
+   "disproportionate",
+   "dispute",
+   "disruption",
+   "divergent",
+   "diversify",
+   "divert",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "empower",
+   "encroached",
+   "encroachment",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "evade",
+   "expedite",
+   "expertise",
+   "extradition",
+   "facilitate",
+   "fall behind",
+   "fallout",
+   "forfeit",
+   "foster",
+   "framework",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "groomed",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "immersive",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "inaugural",
+   "incentives",
+   "indictment",
+   "inevitable",
+   "informant",
+   "infringes",
+   "ingested",
+   "insurgency",
+   "integrate",
+   "intensified",
+   "interim",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "listing",
+   "literacy",
+   "logistics",
+   "malfunction",
+   "mayhem",
+   "measured",
+   "misconduct",
+   "mitigate",
+   "navigate",
+   "occupancy",
+   "omnichannel",
+   "outperform",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "preservation",
+   "proactive",
+   "prominent",
+   "promptly",
+   "reassure",
+   "recap",
+   "reciprocal",
+   "recurrent",
+   "relieve",
+   "relinquish",
+   "repercussions",
+   "reprimanded",
+   "resilience",
+   "resilient",
+   "resolution",
+   "retaliate",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scrutiny",
+   "settlement",
+   "shortfall",
+   "skeptical",
+   "slashed",
+   "sluggish",
+   "solemn",
+   "solidarity",
+   "sovereignty",
+   "spearhead",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "standoff",
+   "stipulation",
+   "straying",
+   "streamline",
+   "stunning",
+   "substantive",
+   "suspended",
+   "systematically",
+   "take steps",
+   "tangible",
+   "tensions",
+   "transactional",
+   "transformative",
+   "turnaround",
+   "unaccounted for",
+   "unambiguous",
+   "unanimously",
+   "unauthorized",
+   "undergoes",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unpopulated",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrest",
+   "unsolicited",
+   "unveil",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "volatile",
+   "vulnerable"
+  ],
+  "review_pool": [
+   {
+    "word": "impending",
+    "taught_date": "2026-12-08",
+    "days_ago": 3
+   },
+   {
+    "word": "drawdown",
+    "taught_date": "2026-12-08",
+    "days_ago": 3
+   },
+   {
+    "word": "accountability",
+    "taught_date": "2026-12-08",
+    "days_ago": 3
+   },
+   {
+    "word": "unauthorized",
+    "taught_date": "2026-12-08",
+    "days_ago": 3
+   },
+   {
+    "word": "condolences",
+    "taught_date": "2026-12-08",
+    "days_ago": 3
+   },
+   {
+    "word": "shortfall",
+    "taught_date": "2026-12-08",
+    "days_ago": 3
+   },
+   {
+    "word": "foster",
+    "taught_date": "2026-12-08",
+    "days_ago": 3
+   },
+   {
+    "word": "bear in mind",
+    "taught_date": "2026-12-08",
+    "days_ago": 3
+   },
+   {
+    "word": "hazardous",
+    "taught_date": "2026-12-04",
+    "days_ago": 7
+   },
+   {
+    "word": "catastrophe",
+    "taught_date": "2026-12-04",
+    "days_ago": 7
+   },
+   {
+    "word": "reassure",
+    "taught_date": "2026-12-04",
+    "days_ago": 7
+   },
+   {
+    "word": "gruesome",
+    "taught_date": "2026-12-04",
+    "days_ago": 7
+   },
+   {
+    "word": "dispute",
+    "taught_date": "2026-12-04",
+    "days_ago": 7
+   },
+   {
+    "word": "unfamiliar",
+    "taught_date": "2026-12-04",
+    "days_ago": 7
+   },
+   {
+    "word": "break the ice",
+    "taught_date": "2026-12-04",
+    "days_ago": 7
+   },
+   {
+    "word": "etiquette",
+    "taught_date": "2026-12-04",
+    "days_ago": 7
+   },
+   {
+    "word": "deliberate",
+    "taught_date": "2026-11-20",
+    "days_ago": 21
+   },
+   {
+    "word": "stain",
+    "taught_date": "2026-11-20",
+    "days_ago": 21
+   },
+   {
+    "word": "ingested",
+    "taught_date": "2026-11-20",
+    "days_ago": 21
+   },
+   {
+    "word": "interventions",
+    "taught_date": "2026-11-20",
+    "days_ago": 21
+   },
+   {
+    "word": "relieve",
+    "taught_date": "2026-11-20",
+    "days_ago": 21
+   },
+   {
+    "word": "assessment",
+    "taught_date": "2026-11-20",
+    "days_ago": 21
+   },
+   {
+    "word": "gracefully",
+    "taught_date": "2026-11-20",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'",
+   "Equipment is Uncountable",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Prepositions: 'Depend On' vs. 'Depend With'",
+   "Articles (a / an / the): Omitting Necessary Articles Before Specific Documents",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Questions",
+   "Direct Translation: 'Eat Water' for Drinking"
+  ],
+  "recent_opinions": [
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation",
+   "Should households switch to smart home automation for residential energy management?",
+   "Summarizing Key Points Before Ending a Team Call",
+   "Should software development teams ban automated code generators for junior developers?",
+   "Clarifying a Task Deadline via Workplace Email",
+   "Handling a Customer's Urgent Order Change",
+   "Should teams require members to turn cameras on during routine virtual meetings?",
+   "Joining a Group Meal at a Casual Social Event"
+  ],
+  "recent_features": [
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence",
+   "Transforming Your Living Space to Support Mental Well-Being",
+   "How Modern Film Scoring Shapes Storytelling Behind the Scenes",
+   "Building Digital Resilience in an Interconnected World",
+   "Nurturing Mental Recovery During Demanding Career Seasons",
+   "Mastering Effective Service Delivery and Customer Communication",
+   "Connecting Beyond Screens: Building Real Cultural Empathy in the Digital Age",
+   "Navigating Local Food Markets Abroad with Confidence and Ease"
+  ],
+  "recent_language_notes": [
+   "nubes",
+   "avalanche",
+   "grisaille",
+   "travail",
+   "bureau",
+   "métro-boulot-dodo",
+   "hospes (Latin)",
+   "concierge",
+   "pied-à-terre",
+   "tourner (Latin: tornare)",
+   "cul-de-sac",
+   "boussole",
+   "voie",
+   "route",
+   "dépaysement",
+   "vente (Latin: vendere)",
+   "boutique",
+   "lèche-vitrine",
+   "goût (Latin: gustus)",
+   "menu",
+   "terroir",
+   "café",
+   "croissant",
+   "flâner",
+   "parler",
+   "tête-à-tête",
+   "retrouvailles"
+  ],
+  "recent_news_titles": [
+   "A far-right party will lead a German state for the first time since the Nazi era",
+   "Far right takes power in German state for first time since World War Two",
+   "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+   "Syria lights night sky with joy two years after Assad overthrow",
+   "Two years after Assad, optimism gives way to realism in Syria",
+   "Phuket officials find 78 jet skis operating without licences in three-day crackdown",
+   "Bangkok, 24 provinces warned of storms and heavy wind",
+   "Trump threatens Ukraine aid cuts if US government shuts down",
+   "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "Two teens charged with murder over killing of chef in New York subway",
+   "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
+   "Vietnamese influencer Dan Thy dies of cancer at 23",
+   "PM Anutin, deputies accused of shady duty-free deal"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "DW",
+   "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+   "url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "The Guardian",
+   "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+   "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "BBC News",
+   "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+   "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "NPR",
+   "title": "What to know about Israel's new government",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Khaosod English",
+   "title": "Japanese firm to exit Cambodia cashew business after profitability struggle",
+   "url": "https://www.khaosodenglish.com/tech/2026/12/11/japanese-firm-to-exit-cambodia-cashew-business-after-profitability-struggle/",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post Business",
+   "title": "AWR sets new benchmark with Thailand’s largest-ever freehold REIT IPO",
+   "url": "https://www.bangkokpost.com/business/general/3370554/awr-sets-new-benchmark-with-thailands-largestever-freehold-reit-ipo",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "ousting",
+   "indictment",
+   "custodian",
+   "relinquish",
+   "benchmark",
+   "coalition",
+   "break the ice",
+   "navigate"
+  ],
+  "recycled_words": [
+   "impending",
+   "condolences",
+   "relief",
+   "etiquette"
+  ],
+  "cover": {
+   "headline": "Gadi Eisenkot Sworn In as Israel's New Prime Minister",
+   "paragraphs": [
+    "The Israeli parliament, known as the Knesset, approved a new government on Thursday, **ousting** long-serving leader Benjamin Netanyahu. Gadi Eisenkot, a former head of the Israel Defense Forces who leads the center-right Yashar party, took office as Israel's 15th prime minister. His appointment follows a dramatic special session where 58 lawmakers voted in favor of the new **coalition**, 50 voted against, and 11 abstained. Although Eisenkot fell short of an overall majority of 61 votes, he secured power because affirmative votes outnumbered negative ones.",
+    "Netanyahu and his political supporters left the chamber when the final count was announced, choosing not to attend the swearing-in ceremony. Netanyahu, who served as prime minister for 19 of the past 30 years, vowed to lead a fierce opposition against the new administration. Ahead of the vote, he claimed that the incoming cabinet would be controlled by left-wing factions and terror supporters. This statement referred to Eisenkot's reliance on political parties representing Arab citizens of Israel. Eisenkot firmly rejected these claims, accusing Netanyahu of deepening societal division.",
+    "In his address to the Knesset, Eisenkot delivered a severe **indictment** of the country's recent political direction while avoiding naming Netanyahu directly. He warned that Israel faces a deep national crisis and stands at a fateful crossroads. The incoming prime minister promised to heal national division, restore international standing, and launch an official inquiry into the security failures surrounding the October 7, 2023 terror attack—an investigation long resisted by his predecessor.",
+    "Eisenkot takes leadership of a country currently involved in multi-front military conflicts. He pledged to disarm the militant group Hamas, prevent Iran from acquiring nuclear capabilities, and continue fighting terrorism on all fronts. At the same time, he promised to crack down on violent actions by Israeli settlers in the West Bank. To build his governing alliance, Eisenkot assembled a group of six parties across the political spectrum, including an ultra-Orthodox group that broke its long alliance with Netanyahu.",
+    "International reaction to the leadership change followed quickly. United States President Donald Trump said he expects Eisenkot to perform well, while European leaders expressed hopes for regional stability. The president of the European Council and the leaders of France, Germany, and Ukraine congratulated Eisenkot, noting his military background and the responsibility he now carries. Meanwhile, the Palestinian Authority stated that it hopes to work with the new government toward a peaceful two-state solution."
+   ],
+   "source_ids": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Diana's Famous Dress Sold to Fashion Museum in Chile",
+    "paragraphs": [
+     "A private fashion museum in Chile has been revealed as the buyer of the iconic dress worn three decades ago by Diana, Princess of Wales. Museo de la Moda, located in Santiago, submitted the winning bid of $5.8 million at a recent Sotheby's auction in New York. With added fees, the total cost reached $7.2 million.",
+     "Sotheby's confirmed that the transaction set multiple records, making the garment the most valuable item of clothing worn by the late princess ever sold at auction. The Chilean institution stated it is a great privilege to serve as the **custodian** of such an extraordinary piece of cultural history.",
+     "The museum plans to display the dress in Paris next summer during a dedicated exhibition. Organizers noted that the public display will offer visitors an opportunity to honor Princess Diana's historic fashion legacy."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "New Israeli Cabinet Features Diverse Political Roles",
+    "paragraphs": [
+     "Israel's newly approved cabinet brings together leaders from right-wing, centrist, and left-wing political groups under Prime Minister Gadi Eisenkot. Under the new arrangement, Avigdor Lieberman of the Yisrael Beiteinu party takes over the defense ministry, while centrist leader Yair Lapid serves as foreign minister. Left-wing politician Yair Golan replaces Itamar Ben-Gvir as national security minister.",
+     "The cabinet also sets a landmark record for female representation, with ten women serving as ministers, making up 40 percent of the government. However, to secure essential votes, Eisenkot made political concessions to an ultra-Orthodox party. These terms allow young ultra-Orthodox men to retain their exemptions from mandatory military draft.",
+     "Although two Palestinian-led Arab parties chose not to join the governing alliance, their voting support in parliament helped prevent Netanyahu from returning to office. Eisenkot plans to continue discussions in coming weeks to broaden his government's stability."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Japanese Firm to End Cashew Operations in Cambodia",
+    "paragraphs": [
+     "A Japanese commercial firm, MIRARTH Holdings, has decided to **relinquish** its cashew processing business in Kampong Thom, a province in central Cambodia. The decision comes about two years after the company established a processing facility designed to handle raw cashews and process their shells into bio-based fuel. Company officials adopted the withdrawal policy after assessing operational performance.",
+     "Management cited rapidly rising raw material costs, intense local market competition, and the necessity of additional capital investment to achieve profitability. The firm announced that it will redirect its resources toward its core real estate operations and other high-growth sectors. The financial impact on the company's current fiscal earnings is expected to remain minimal.",
+     "Cambodia harvests large quantities of raw cashews annually, but local processors have struggled to process the entire yield domestically. MIRARTH confirmed that local staff and physical assets will be managed according to Cambodian legal regulations as operations wrap up."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Major Real Estate Investment Trust Launches on Thai Market",
+    "paragraphs": [
+     "A new real estate investment trust, or REIT—a vehicle that pools funds from multiple investors to buy property—has set a major financial **benchmark** in Thailand. Managed by Asset World Corporation, the trust offers public investors direct access to premium freehold commercial buildings and luxury hospitality venues without requiring individual property ownership.",
+     "The initial asset portfolio includes five famous destinations, such as the Empire office tower in Bangkok and luxury beachfront resorts in Krabi, Koh Samui, and Pattaya. These properties operate under well-known international hotel brands, giving the portfolio access to global customer networks and booking systems.",
+     "Financial experts note that while REIT units can provide regular distribution income and long-term asset growth, they are not capital-protected products. Returns can fluctuate based on occupancy rates, market conditions, and overall property performance."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "paragraphs": [
+    "Attending professional dinners or social gatherings with international colleagues often creates subtle anxieties for working adults. Beyond choosing the right attire, learning to **navigate** casual conversations while maintaining professional boundaries requires clear effort. Understanding simple social conventions can turn a potentially stressful evening into an enjoyable networking opportunity.",
+    "Arriving on time remains an essential first step. If an __impending__ delay is unavoidable, sending a brief text message to your host shows respect for their schedule. Upon arrival, take a moment to scan the room and greet your host before searching for a seat. If seating arrangements are unassigned, choose a spot that allows easy conversation with people you do not yet know well.",
+    "Starting conversations with unfamiliar colleagues can feel daunting, but simple casual questions usually **break the ice**. Inquiring about travel experiences, local food recommendations, or light weekend plans helps initiate a friendly dialog. Avoid sensitive subjects like politics or internal corporate disputes, which can quickly create tension or awkward silences during a shared meal.",
+    "Table __etiquette__ also plays a practical role in keeping guests comfortable. Pass shared dishes to your right, keep your phone off the main table, and wait until everyone is served before beginning your meal. If an accidental spill or small mistake occurs, offer brief __condolences__ or a polite apology without drawing unnecessary attention to the incident.",
+    "When the evening concludes, thank the host directly for providing a welcome __relief__ from work routine. Following up with a short text or email the next morning reinforces a positive impression. Practicing these basic habits consistently ensures that professional gatherings remain enjoyable and effective platforms for expanding your personal network."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Joining Acquaintances at a Casual Dinner",
+   "situation": "You arrive at a vibrant social gathering where you recognize only one acquaintance, and you want to politely join a table where several colleagues are already engaged in conversation.",
+   "formal": "Excuse me, would you mind if I joined your table? Please let me know if any of these seats have already been reserved for other guests.",
+   "neutral": "Hi everyone, is it alright if I sit here with you? It looks like there is plenty of extra space available for one more person.",
+   "casual": "Hey guys, mind if I pull up a chair? I would love to join your group and catch up with everyone while we have dinner together.",
+   "useful_phrases": [
+    "Would you mind if I joined your table?",
+    "Is it alright if I sit here with you?",
+    "Mind if I pull up a chair?"
+   ]
+  },
+  "trap": {
+   "title": "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "wrong": "He is playing his phone right now.",
+   "right": "He is using his phone right now.",
+   "explanation": "In Thai, people frequently say เล่นโทรศัพท์ (len thorasap) when referring to browsing social media or checking messages. In English, using 'play' with a mobile device sounds incorrect unless you are playing a video game on it. Use 'use my phone' or 'be on my phone' instead."
+  },
+  "word_bank": [
+   {
+    "word": "ousting",
+    "pos": "noun",
+    "definition": "the act of removing someone from a position of power or authority",
+    "thai": "การขับออกจากตำแหน่ง",
+    "collocations": [
+     "forceful ousting",
+     "ousting of a leader",
+     "seek someone's ousting"
+    ],
+    "example": "The Israeli parliament, known as the Knesset, approved a new government on Thursday, **ousting** long-serving leader Benjamin Netanyahu."
+   },
+   {
+    "word": "indictment",
+    "pos": "noun",
+    "definition": "a strong statement or sign that something is very bad or wrong",
+    "thai": "การประณามหรือข้อกล่าวหาอย่างรุนแรง",
+    "collocations": [
+     "damning indictment",
+     "severe indictment",
+     "indictment of the system"
+    ],
+    "example": "In his address to the Knesset, Eisenkot delivered a severe **indictment** of the country's recent political direction while avoiding naming Netanyahu directly."
+   },
+   {
+    "word": "custodian",
+    "pos": "noun",
+    "definition": "a person or institution responsible for protecting or caring for something valuable",
+    "thai": "ผู้ดูแลรักษา",
+    "collocations": [
+     "legal custodian",
+     "custodian of history",
+     "act as custodian"
+    ],
+    "example": "The Chilean institution stated it is a great privilege to serve as the **custodian** of such an extraordinary piece of cultural history."
+   },
+   {
+    "word": "relinquish",
+    "pos": "verb",
+    "definition": "to give up control, possession, or a right willingly",
+    "thai": "สละสิทธิ์หรือสละการครอบครอง",
+    "collocations": [
+     "relinquish control",
+     "relinquish power",
+     "relinquish a claim"
+    ],
+    "example": "A Japanese commercial firm, MIRARTH Holdings, has decided to **relinquish** its cashew processing business in Kampong Thom, a province in central Cambodia."
+   },
+   {
+    "word": "benchmark",
+    "pos": "noun",
+    "definition": "a standard or point of reference against which things can be measured",
+    "thai": "เกณฑ์มาตรฐาน",
+    "collocations": [
+     "set a benchmark",
+     "industry benchmark",
+     "benchmark for success"
+    ],
+    "example": "A new real estate investment trust, or REIT—a vehicle that pools funds from multiple investors to buy property—has set a major financial **benchmark** in Thailand."
+   },
+   {
+    "word": "coalition",
+    "pos": "noun",
+    "definition": "a temporary alliance of political parties or groups forming a government or pursuing a goal",
+    "thai": "พรรคร่วมหรือการรวมกลุ่ม",
+    "collocations": [
+     "coalition government",
+     "form a coalition",
+     "coalition partner"
+    ],
+    "example": "His appointment follows a dramatic special session where 58 lawmakers voted in favor of the new **coalition**, 50 voted against, and 11 abstained."
+   },
+   {
+    "word": "break the ice",
+    "pos": "idiom",
+    "definition": "to do or say something to make people feel more relaxed in a social situation",
+    "thai": "ผ่อนคลายความอึดอัดในการเริ่มต้นสนทนา",
+    "collocations": [
+     "game to break the ice",
+     "break the ice quickly",
+     "help break the ice"
+    ],
+    "example": "Starting conversations with unfamiliar colleagues can feel daunting, but simple casual questions usually **break the ice**."
+   },
+   {
+    "word": "navigate",
+    "pos": "verb",
+    "definition": "to deal successfully with a difficult or complex situation",
+    "thai": "จัดการหรือรับมือกับสถานการณ์ซับซ้อน",
+    "collocations": [
+     "navigate a challenge",
+     "navigate complex relationships",
+     "navigate carefully"
+    ],
+    "example": "Beyond choosing the right attire, learning to **navigate** casual conversations while maintaining professional boundaries requires clear effort."
+   },
+   {
+    "word": "impending",
+    "pos": "adjective",
+    "definition": "about to happen soon, often referring to something unwanted",
+    "thai": "ที่กำลังจะเกิดขึ้นเร็วๆ นี้",
+    "collocations": [],
+    "example": "If an __impending__ delay is unavoidable, sending a brief text message to your host shows respect for their schedule."
+   },
+   {
+    "word": "condolences",
+    "pos": "noun",
+    "definition": "expressions of sympathy, especially on the occasion of a death or misfortune",
+    "thai": "คำแสดงความเสียใจ",
+    "collocations": [],
+    "example": "If an accidental spill or small mistake occurs, offer brief __condolences__ or a polite apology without drawing unnecessary attention to the incident."
+   },
+   {
+    "word": "relief",
+    "pos": "noun",
+    "definition": "a feeling of comfort when distress or worry ends",
+    "thai": "ความผ่อนคลายหรือการปลดเปลื้อง",
+    "collocations": [],
+    "example": "When the evening concludes, thank the host directly for providing a welcome __relief__ from work routine."
+   },
+   {
+    "word": "etiquette",
+    "pos": "noun",
+    "definition": "the customary code of polite behavior in society or among members of a profession",
+    "thai": "มารยาททางสังคมหรือวิชาชีพ",
+    "collocations": [],
+    "example": "Table __etiquette__ also plays a practical role in keeping guests comfortable."
+   }
+  ],
+  "activity": {
+   "instructions": "Solve the mini crossword clues using today's target words. Letter counts are provided in brackets.",
+   "items": [
+    "The removal of a political leader from office. (7)",
+    "A formal accusation or strong criticism of a bad situation. (10)",
+    "A person or museum entrusted with protecting rare cultural items. (9)",
+    "To give up a business or right voluntarily. (10)",
+    "A high standard used to measure future achievements. (9)",
+    "To start a friendly conversation and reduce tension among strangers. (5, 3, 3)"
+   ],
+   "answers": [
+    "ousting",
+    "indictment",
+    "custodian",
+    "relinquish",
+    "benchmark",
+    "break the ice"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "Gadi Eisenkot was sworn as Israel's new prime minister during a special parliamentary session.",
+    "corrected": "Gadi Eisenkot was sworn in as Israel's new prime minister during a special parliamentary session.",
+    "reason": "Missing particle 'in' after the verb 'sworn'."
+   },
+   {
+    "sentence": "A foreign firm decided to relinquish from its agricultural operations in Cambodia.",
+    "corrected": "A foreign firm decided to relinquish its agricultural operations in Cambodia.",
+    "reason": "Incorrect preposition; 'relinquish' takes a direct object without 'from'."
+   },
+   {
+    "sentence": "The museum is proud to act as custodian for this historical dress.",
+    "corrected": "The museum is proud to act as custodian of this historical dress.",
+    "reason": "Incorrect preposition; 'custodian' takes the preposition 'of'."
+   },
+   {
+    "sentence": "The new financial vehicle set a major benchmark in the Thai market yesterday.",
+    "corrected": "The new financial vehicle set a major benchmark on the Thai market yesterday.",
+    "reason": "Incorrect preposition; use 'on the market'."
+   },
+   {
+    "sentence": "Learning how to navigate casual conversations require practice and clear effort.",
+    "corrected": "Learning how to navigate casual conversations requires practice and clear effort.",
+    "reason": "Subject-verb agreement error; the gerund 'learning' takes a singular verb."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Expressing your emotions clearly helps you connect with others in both personal and professional settings.",
+   "phrases": [
+    {
+     "phrase": "Je suis ravi",
+     "pronunciation": "zhuh swee rah-vee",
+     "meaning": "I am delighted"
+    },
+    {
+     "phrase": "Ça me fait plaisir",
+     "pronunciation": "sah muh fay pleh-zeer",
+     "meaning": "That makes me happy"
+    },
+    {
+     "phrase": "J'en ai marre",
+     "pronunciation": "zhahn ay mahr",
+     "meaning": "I am fed up"
+    }
+   ],
+   "root": {
+    "root": "sentire (Latin)",
+    "meaning": "to feel or perceive",
+    "english_words": "sentiment, sensation, resent, sensitive",
+    "note": "This root reached English through Old French words describing emotional awareness."
+   },
+   "borrowed": {
+    "word": "chagrin",
+    "note": "In French, it means sadness or distress, but English borrowed it to describe distress caused by humiliation."
+   },
+   "curious": {
+    "word": "cafard",
+    "pronunciation": "kah-fahr",
+    "meaning": "a feeling of low spirits or melancholy",
+    "note": "Literally meaning 'cockroach', having 'le cafard' means feeling down or having the blues."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 395,
+  "world_1": 137,
+  "world_2": 142,
+  "thailand_1": 150,
+  "thailand_2": 130,
+  "feature": 272,
+  "real_english": 204,
+  "language_lab": 139,
+  "other_language": 107,
+  "word_bank": 480,
+  "total": 2329
+ },
+ "notes": [
+  "★ words repeated within 30 days: indictment, relinquish, coalition, break the ice, navigate",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 395 words (target 470–510)",
+  "feature: 272 words (target 310–370)",
+  "real_english: 204 words (target 260–320)",
+  "other_language: 107 words (target 140–190)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok"
+ ],
+ "fallback_used": false
+}
