@@ -1,0 +1,907 @@
+{
+ "plan": {
+  "date": "2026-12-12",
+  "date_long": "Saturday, 12 December 2026",
+  "weekday": "Sat",
+  "issue_no": 44,
+  "language": "Italian",
+  "phrase_theme": "feelings",
+  "feature": "Cultures / Digital Life",
+  "opinion": "two_takes",
+  "setting": "",
+  "activity": "Odd one out",
+  "trap": "Word order & questions",
+  "avoid_star_words": [
+   "accessible",
+   "accountability",
+   "align",
+   "allocation",
+   "anticipate",
+   "arsenal",
+   "assessment",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "breaching",
+   "break the ice",
+   "broader",
+   "burgeoning",
+   "candidacy",
+   "catalyst",
+   "catastrophe",
+   "circumvent",
+   "clarification",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "collaborate",
+   "commence",
+   "commendation",
+   "compensate",
+   "compostable",
+   "comprehensive",
+   "compromise",
+   "condemned",
+   "condolences",
+   "conducive",
+   "consecutive",
+   "contamination",
+   "contentious",
+   "cordial",
+   "counterintelligence",
+   "counterpart",
+   "culmination",
+   "culpability",
+   "curation",
+   "curb",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "deliberate",
+   "deploy",
+   "deposed",
+   "desecration",
+   "detonate",
+   "digital footprints",
+   "dilapidated",
+   "dislodge",
+   "disparity",
+   "disproportionate",
+   "dispute",
+   "disruption",
+   "divergent",
+   "diversify",
+   "divert",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "empower",
+   "encroached",
+   "encroachment",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "evade",
+   "expedite",
+   "expertise",
+   "extradition",
+   "facilitate",
+   "fall behind",
+   "fallout",
+   "forfeit",
+   "foster",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "groomed",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "immersive",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "inaugural",
+   "incentives",
+   "indictment",
+   "inevitable",
+   "informant",
+   "infringes",
+   "ingested",
+   "insurgency",
+   "integrate",
+   "intensified",
+   "interim",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "listing",
+   "literacy",
+   "logistics",
+   "malfunction",
+   "mayhem",
+   "measured",
+   "misconduct",
+   "mitigate",
+   "navigate",
+   "occupancy",
+   "omnichannel",
+   "ousting",
+   "outperform",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "preservation",
+   "proactive",
+   "prominent",
+   "promptly",
+   "reassure",
+   "recap",
+   "reciprocal",
+   "recurrent",
+   "relieve",
+   "relinquish",
+   "repercussions",
+   "reprimanded",
+   "resilience",
+   "resilient",
+   "retaliate",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scrutiny",
+   "settlement",
+   "shortfall",
+   "skeptical",
+   "sluggish",
+   "solemn",
+   "solidarity",
+   "sovereignty",
+   "spearhead",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "standoff",
+   "stipulation",
+   "straying",
+   "streamline",
+   "stunning",
+   "suspended",
+   "systematically",
+   "take steps",
+   "tangible",
+   "tensions",
+   "transactional",
+   "transformative",
+   "turnaround",
+   "unaccounted for",
+   "unambiguous",
+   "unanimously",
+   "unauthorized",
+   "undergoes",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unpopulated",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrest",
+   "unsolicited",
+   "unveil",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "volatile",
+   "vulnerable"
+  ],
+  "review_pool": [
+   {
+    "word": "ousting",
+    "taught_date": "2026-12-11",
+    "days_ago": 1
+   },
+   {
+    "word": "indictment",
+    "taught_date": "2026-12-11",
+    "days_ago": 1
+   },
+   {
+    "word": "custodian",
+    "taught_date": "2026-12-11",
+    "days_ago": 1
+   },
+   {
+    "word": "relinquish",
+    "taught_date": "2026-12-11",
+    "days_ago": 1
+   },
+   {
+    "word": "benchmark",
+    "taught_date": "2026-12-11",
+    "days_ago": 1
+   },
+   {
+    "word": "coalition",
+    "taught_date": "2026-12-11",
+    "days_ago": 1
+   },
+   {
+    "word": "break the ice",
+    "taught_date": "2026-12-11",
+    "days_ago": 1
+   },
+   {
+    "word": "navigate",
+    "taught_date": "2026-12-11",
+    "days_ago": 1
+   },
+   {
+    "word": "defectors",
+    "taught_date": "2026-12-09",
+    "days_ago": 3
+   },
+   {
+    "word": "sluggish",
+    "taught_date": "2026-12-09",
+    "days_ago": 3
+   },
+   {
+    "word": "prominent",
+    "taught_date": "2026-12-09",
+    "days_ago": 3
+   },
+   {
+    "word": "deposed",
+    "taught_date": "2026-12-09",
+    "days_ago": 3
+   },
+   {
+    "word": "volatile",
+    "taught_date": "2026-12-09",
+    "days_ago": 3
+   },
+   {
+    "word": "curation",
+    "taught_date": "2026-12-09",
+    "days_ago": 3
+   },
+   {
+    "word": "immersive",
+    "taught_date": "2026-12-09",
+    "days_ago": 3
+   },
+   {
+    "word": "align",
+    "taught_date": "2026-12-09",
+    "days_ago": 3
+   },
+   {
+    "word": "reprimanded",
+    "taught_date": "2026-12-05",
+    "days_ago": 7
+   },
+   {
+    "word": "stipulation",
+    "taught_date": "2026-12-05",
+    "days_ago": 7
+   },
+   {
+    "word": "posthumous",
+    "taught_date": "2026-12-05",
+    "days_ago": 7
+   },
+   {
+    "word": "clemency",
+    "taught_date": "2026-12-05",
+    "days_ago": 7
+   },
+   {
+    "word": "bolstered",
+    "taught_date": "2026-12-05",
+    "days_ago": 7
+   },
+   {
+    "word": "comprehensive",
+    "taught_date": "2026-12-05",
+    "days_ago": 7
+   },
+   {
+    "word": "digital footprints",
+    "taught_date": "2026-12-05",
+    "days_ago": 7
+   },
+   {
+    "word": "unsolicited",
+    "taught_date": "2026-12-05",
+    "days_ago": 7
+   },
+   {
+    "word": "extradition",
+    "taught_date": "2026-11-21",
+    "days_ago": 21
+   },
+   {
+    "word": "straying",
+    "taught_date": "2026-11-21",
+    "days_ago": 21
+   },
+   {
+    "word": "informant",
+    "taught_date": "2026-11-21",
+    "days_ago": 21
+   },
+   {
+    "word": "compensate",
+    "taught_date": "2026-11-21",
+    "days_ago": 21
+   },
+   {
+    "word": "dilapidated",
+    "taught_date": "2026-11-21",
+    "days_ago": 21
+   },
+   {
+    "word": "incentives",
+    "taught_date": "2026-11-21",
+    "days_ago": 21
+   },
+   {
+    "word": "tangible",
+    "taught_date": "2026-11-21",
+    "days_ago": 21
+   },
+   {
+    "word": "fall behind",
+    "taught_date": "2026-11-21",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'",
+   "Equipment is Uncountable",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Prepositions: 'Depend On' vs. 'Depend With'",
+   "Articles (a / an / the): Omitting Necessary Articles Before Specific Documents",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Questions"
+  ],
+  "recent_opinions": [
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation",
+   "Should households switch to smart home automation for residential energy management?",
+   "Summarizing Key Points Before Ending a Team Call",
+   "Should software development teams ban automated code generators for junior developers?",
+   "Clarifying a Task Deadline via Workplace Email",
+   "Handling a Customer's Urgent Order Change",
+   "Should teams require members to turn cameras on during routine virtual meetings?"
+  ],
+  "recent_features": [
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence",
+   "Transforming Your Living Space to Support Mental Well-Being",
+   "How Modern Film Scoring Shapes Storytelling Behind the Scenes",
+   "Building Digital Resilience in an Interconnected World",
+   "Nurturing Mental Recovery During Demanding Career Seasons",
+   "Mastering Effective Service Delivery and Customer Communication",
+   "Connecting Beyond Screens: Building Real Cultural Empathy in the Digital Age"
+  ],
+  "recent_language_notes": [
+   "tempus",
+   "sirocco",
+   "chemtrail",
+   "planum",
+   "fiasco",
+   "apericena",
+   "labor",
+   "agenda",
+   "pendolare",
+   "hospes",
+   "reception",
+   "abbiocco",
+   "via",
+   "piazza",
+   "vicolo",
+   "ducere",
+   "gondola",
+   "struscio",
+   "merx",
+   "fresco",
+   "Mercatino",
+   "gustus",
+   "al dente",
+   "scarpetta",
+   "espresso",
+   "barista",
+   "pausa",
+   "parlare",
+   "cappuccino",
+   "magari"
+  ],
+  "recent_news_titles": [
+   "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+   "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+   "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+   "What to know about Israel's new government",
+   "Japanese firm to exit Cambodia cashew business after profitability struggle",
+   "AWR sets new benchmark with Thailand’s largest-ever freehold REIT IPO",
+   "A far-right party will lead a German state for the first time since the Nazi era",
+   "Far right takes power in German state for first time since World War Two",
+   "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+   "Syria lights night sky with joy two years after Assad overthrow",
+   "Two years after Assad, optimism gives way to realism in Syria",
+   "Phuket officials find 78 jet skis operating without licences in three-day crackdown",
+   "Bangkok, 24 provinces warned of storms and heavy wind"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "DW",
+   "title": "Several killed, hundreds hurt by blast at Serbian explosives factory",
+   "url": "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "The Guardian",
+   "title": "Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "Al Jazeera",
+   "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+   "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "BBC News",
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Khaosod English",
+   "title": "Health Ministry orders nationwide response to PM2.5 pollution, urges public to limit outdoor activities",
+   "url": "https://www.khaosodenglish.com/news/2026/12/12/health-ministry-orders-nationwide-response-to-pm2-5-pollution-urges-public-to-limit-outdoor-activities/",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "Activist ‘Tee Phayao’ ends prison hunger strike",
+   "url": "https://www.bangkokpost.com/thailand/general/3371259/activist-tee-phayao-ends-prison-hunger-strike",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "shattered",
+   "containment",
+   "compromised",
+   "strenuous",
+   "malnourished",
+   "intrusive",
+   "unplug",
+   "overwhelming"
+  ],
+  "recycled_words": [
+   "volatile",
+   "prominent"
+  ],
+  "cover": {
+   "headline": "Massive Explosions at Serbian Munitions Factory Injure Hundreds and Force Evacuation",
+   "paragraphs": [
+    "A series of devastating detonations tore through a defense manufacturing plant southwest of Belgrade early Saturday morning, injuring approximately 700 people and killing an unconfirmed number of victims, including at least one firefighter. The initial blast occurred around 3:30 a.m. local time at the Prva Iskra facility in Barič, roughly 30 kilometers from the Serbian capital. The force of the explosion **shattered** windows across neighboring settlements, leveled several residential structures, and registered as a magnitude 2.8 seismic event.",
+    "Municipal authorities swiftly declared a state of emergency throughout the Obrenovac district and mandated the complete evacuation of Barič, a town home to around 6,000 residents. Displaced families were transported by bus to temporary emergency shelters established in regional schools, while the Belgrade Fair was designated as an auxiliary evacuation venue. Heavy plumes of industrial smoke prompted health officials to advise remaining nearby citizens to seal their windows. Initial assessments indicated acceptable air quality, though municipal drinking water supplies were declared strictly non-potable.",
+    "The Prva Iskra enterprise, established in 1938, specializes in the production of high-grade military and commercial explosives, including PETN, a highly __volatile__ chemical compound. According to company director Stanoje Biocanin, the crisis originated within a specialized automated drying facility where substantial stockpiles of munitions were housed. Fragments from the opening detonation subsequently triggered secondary explosions across adjacent buildings, igniting an intense blaze that consumed an adjoining factory and a logistical parking area filled with heavy transport trucks.",
+    "Firefighters mounted an urgent **containment** effort to prevent the advancing inferno from reaching primary storage depots containing vast reserves of explosive materials. Emergency officials emphasized that an ignition in those storage sectors would generate far more catastrophic regional destruction. Despite the severity of the industrial complex damage, Defense Minister Bratislav Gasic confirmed that only a minimal shift of personnel was stationed inside the facility when the incident unfolded.",
+    "Hospitals across Belgrade encountered unprecedented logistical strains, treating hundreds of blast casualties, including about 60 pediatric patients. Emergency physicians reported managing severe concussive trauma and widespread lacerations caused by flying glass. While search teams continue sifting through structural wreckage for unaccounted individuals, the European Union has pledged disaster assistance. For the displaced population of Barič, the sudden industrial disaster leaves behind profound community devastation and widespread infrastructure destruction that will require extensive long-term recovery."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "US Senate Approves Stopgap Spending Measure to Prevent Midnight Shutdown",
+    "paragraphs": [
+     "The United States Senate voted 82 to 14 on Friday to pass short-term funding legislation, averting an imminent federal shutdown hours before a statutory midnight deadline.",
+     "The temporary measure extends operational financing for government departments through March 19, when a newly elected Democratic legislative majority assumes authority. In addition to preserving baseline budgets, the compromise package directs supplementary funding toward naval shipbuilding and military artificial intelligence programs, while granting the executive branch oversight of the copyright office.",
+     "The bill heads directly to President Donald Trump for executive signature. Congressional leaders plan to address outstanding agricultural legislation and pending judicial appointments before starting their annual recess next week."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Major European Airlines Report Data Theft via External Payment Gateway",
+    "paragraphs": [
+     "Airlines Ryanair and Jet2 confirmed that a recent security incident at external payment vendor Apexx exposed confidential passenger files, marking another **prominent** corporate breach this week.",
+     "Ryanair noted that around 500,000 customers had personal information **compromised**, though financial records remained intact. Meanwhile, Jet2 disclosed 75,000 customer records were accessed, including direct payment data belonging to 23 passengers who have been notified.",
+     "Apexx stated that the technical breach was rapidly contained. The incident follows a broader wave of digital incursions worldwide, impacting airport terminals, national postal networks, and __prominent__ retail distributors."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Public Health Ministry Deploys Nationwide Strategy Against Fine Particle Dust",
+    "paragraphs": [
+     "Thailand's Ministry of Public Health directed health agencies across the country on Saturday to intensify preventative measures against seasonal PM2.5 air pollution.",
+     "Authorities advised the public, especially young children, expectant mothers, and chronic patients, to avoid **strenuous** exercise outdoors when airborne particle concentrations surge. Citizens were encouraged to check official tracking applications, prepare dust-free zones at home, and wear certified particulate-filtering masks.",
+     "Regional health units and village health volunteers, who serve as vital community network assistants, will monitor at-risk residents and coordinate prompt clinical support for individuals suffering severe respiratory complications."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Democracy Activist Concludes 40-Day Fast in Corrections Hospital",
+    "paragraphs": [
+     "Detained political activist Wanwalee Thammasatya ended a 40-day hunger strike after receiving family visits at the Central Corrections Hospital in Bangkok.",
+     "Physicians confirmed the 26-year-old activist is currently stable, though she remains severely **malnourished** with substantial physical muscle loss. She will remain under continuous medical supervision in the intensive care unit while medical staff carefully restore nutritional fluids and essential electrolytes.",
+     "Wanwalee, who is serving a prison sentence following a 2020 speech, initiated her fast to advocate bail rights. She chose to halt her protest to spare her mother and ailing grandmother further family distress."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "paragraphs": [
+    "In contemporary office culture, the border separating personal space from digital occupational demands has grown increasingly blurred. Constant smartphone notifications, shared workspace chat channels, and round-the-clock messaging applications have reshaped ordinary communication routines. While this hyper-connectivity enhances organizational agility, it frequently imposes an **overwhelming** cognitive burden upon working adults who feel compelled to respond instantly.",
+    "Navigating this constant stream of electronic demands requires thoughtful personal **curation** of daily digital habits. Without deliberate boundaries, regular technology use can easily become **intrusive**, disrupting concentrated work during office hours and eroding restorative downtime at home. Developing sustainable engagement strategies is essential for sustaining long-term productivity and emotional well-being.",
+    "A practical approach begins with establishing clear evening windows where individuals deliberately **unplug** from all professional applications. Setting mobile devices to silent modes or relocating them outside the sleeping space significantly reduces nighttime screen exposure. Simple friction, such as silencing non-urgent group threads after business hours, prevents minor work queries from hijacking family dinners and leisure routines.",
+    "Furthermore, workers can bring **tangible** relief to daily schedules by scheduling dedicated offline focus intervals during the working day. Designating sixty-minute blocks for deep concentration without active browser tabs or instant chat feeds dramatically improves overall output quality while reducing mental exhaustion. Treating connectivity as a selective operational tool rather than a constant obligation enables professionals to master their digital workflow without sacrificing their sanity."
+   ],
+   "source_ids": []
+  },
+  "two_takes": {
+   "question": "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "view_a": {
+    "title": "Essential for True Mental Rest",
+    "text": "**It is true that** unexpected urgent situations occasionally emerge outside office hours. Nevertheless, keeping enterprise software active on personal devices produces continuous subconscious stress. When staff members repeatedly check message alerts over the weekend, real psychological detachment becomes impossible. Deleting these applications each Friday creates a healthy structural boundary between private life and employment demands. Workers return on Monday far more focused and genuinely refreshed when their private resting time remains entirely undisturbed."
+   },
+   "view_b": {
+    "title": "Unnecessary and Impractical Friction",
+    "text": "Completely removing and reinstalling communications software every single week creates unnecessary operational friction. **Admittedly**, nobody enjoys receiving routine business inquiries during relaxing family meals. However, professional workers can easily manage disruptions simply by enabling silent modes or scheduling automated profile statuses. Total technological disconnection might leave individuals unprepared for genuine organizational emergencies. Maintaining convenient, measured access offers peace of mind without creating administrative hassle."
+   },
+   "phrases": [
+    {
+     "phrase": "It is true that",
+     "function": "concession"
+    },
+    {
+     "phrase": "Admittedly",
+     "function": "concession"
+    },
+    {
+     "phrase": "However",
+     "function": "contrast"
+    }
+   ]
+  },
+  "trap": {
+   "title": "Word Order in Embedded Questions",
+   "wrong": "Could you please explain what is the new office policy?",
+   "right": "Could you please explain what the new office policy is?",
+   "explanation": "Thai speakers often retain standard question word order inside polite requests because Thai structures like ช่วยอธิบายได้ไหมว่า... do not shift grammatical word order. In English, when a question is embedded inside an introductory phrase like 'Could you please explain,' the clause becomes an indirect question and must follow regular statement order (subject + verb)."
+  },
+  "word_bank": [
+   {
+    "word": "shattered",
+    "pos": "verb",
+    "definition": "broke suddenly into many small pieces",
+    "thai": "แตกเป็นเสี่ยงๆ",
+    "collocations": [
+     "shattered glass",
+     "shattered windows",
+     "shattered dreams"
+    ],
+    "example": "The force of the explosion **shattered** windows across neighboring settlements, leveled several residential structures, and registered as a magnitude 2.8 seismic event."
+   },
+   {
+    "word": "containment",
+    "pos": "noun",
+    "definition": "the act of keeping something harmful under control or within limits",
+    "thai": "การการกักบริเวณหรือควบคุมความเสียหาย",
+    "collocations": [
+     "containment effort",
+     "containment strategy",
+     "containment vessel"
+    ],
+    "example": "Firefighters mounted an urgent **containment** effort to prevent the advancing inferno from reaching primary storage depots containing vast reserves of explosive materials."
+   },
+   {
+    "word": "compromised",
+    "pos": "adjective",
+    "definition": "weakened, damaged, or exposed to security risks",
+    "thai": "ถูกเจาะระบบหรือตกอยู่ในความเสี่ยง",
+    "collocations": [
+     "compromised data",
+     "compromised security",
+     "compromised immune system"
+    ],
+    "example": "Ryanair noted that around 500,000 customers had personal information **compromised**, though financial records remained intact."
+   },
+   {
+    "word": "strenuous",
+    "pos": "adjective",
+    "definition": "requiring great effort, energy, or exertion",
+    "thai": "ที่ต้องใช้แรงมาก",
+    "collocations": [
+     "strenuous exercise",
+     "strenuous activity",
+     "strenuous effort"
+    ],
+    "example": "Authorities advised the public, especially young children, expectant mothers, and chronic patients, to avoid **strenuous** exercise outdoors when airborne particle concentrations surge."
+   },
+   {
+    "word": "malnourished",
+    "pos": "adjective",
+    "definition": "suffering from a lack of proper nutrition",
+    "thai": "ซึ่งขาดสารอาหาร",
+    "collocations": [
+     "severely malnourished",
+     "malnourished children",
+     "malnourished patient"
+    ],
+    "example": "Physicians confirmed the 26-year-old activist is currently stable, though she remains severely **malnourished** with substantial physical muscle loss."
+   },
+   {
+    "word": "intrusive",
+    "pos": "adjective",
+    "definition": "entering without invitation in an unwelcome or disturbing way",
+    "thai": "ที่รบกวนหรือรุกรานความเป็นส่วนตัว",
+    "collocations": [
+     "intrusive thoughts",
+     "intrusive questions",
+     "intrusive pop-ups"
+    ],
+    "example": "Without deliberate boundaries, regular technology use can easily become **intrusive**, disrupting concentrated work during office hours and eroding restorative downtime at home."
+   },
+   {
+    "word": "unplug",
+    "pos": "verb",
+    "definition": "to disconnect from electronic devices or work activities to rest",
+    "thai": "ตัดการเชื่อมต่อจากเทคโนโลยีหรือพักผ่อน",
+    "collocations": [
+     "unplug from work",
+     "unplug completely",
+     "unplug for the weekend"
+    ],
+    "example": "A practical approach begins with establishing clear evening windows where individuals deliberately **unplug** from all professional applications."
+   },
+   {
+    "word": "overwhelming",
+    "pos": "adjective",
+    "definition": "very great in amount or force, making someone feel unable to cope",
+    "thai": "ท่วมท้นจนรับไม่ไหว",
+    "collocations": [
+     "overwhelming response",
+     "overwhelming evidence",
+     "overwhelming burden"
+    ],
+    "example": "While this hyper-connectivity enhances organizational agility, it frequently imposes an **overwhelming** cognitive burden upon working adults who feel compelled to respond instantly."
+   },
+   {
+    "word": "volatile",
+    "pos": "adjective",
+    "definition": "likely to change suddenly or explode unexpectedly",
+    "thai": "ที่ผันผวนง่ายหรือระเบิดง่าย",
+    "collocations": [],
+    "example": "The Prva Iskra enterprise, established in 1938, specializes in the production of high-grade military and commercial explosives, including PETN, a highly __volatile__ chemical compound."
+   },
+   {
+    "word": "prominent",
+    "pos": "adjective",
+    "definition": "important, famous, or easily noticed",
+    "thai": "ที่โดดเด่นหรือสำคัญ",
+    "collocations": [],
+    "example": "Airlines Ryanair and Jet2 confirmed that a recent security incident at external payment vendor Apexx exposed confidential passenger files, marking another **prominent** corporate breach this week."
+   }
+  ],
+  "activity": {
+   "instructions": "In each item below, one of the four words does NOT normally collocate with the target word. Choose the word that does not fit.",
+   "items": [
+    "1. STRENUOUS: (a) effort (b) exercise (c) activity (d) water",
+    "2. COMPROMISED: (a) security (b) data (c) sky (d) account",
+    "3. MALNOURISHED: (a) child (b) building (c) patient (d) animal",
+    "4. INTRUSIVE: (a) question (b) thought (c) advertisement (d) soup",
+    "5. CONTAINMENT: (a) strategy (b) zone (c) effort (d) laughter",
+    "6. VOLATILE: (a) situation (b) chemical (c) market (d) triangle"
+   ],
+   "answers": [
+    "1. (d) water — Strenuous describes actions requiring physical effort, not physical liquids.",
+    "2. (c) sky — Compromised refers to security, health, or data integrity, not natural phenomena like the sky.",
+    "3. (b) building — Malnourished describes living organisms suffering from poor nutrition, not inanimate structures.",
+    "4. (d) soup — Intrusive describes unwanted interruptions or invasions, not physical food items.",
+    "5. (d) laughter — Containment refers to stopping the spread of dangerous things like fires or viruses, not emotional reactions.",
+    "6. (d) triangle — Volatile describes unstable chemicals or unpredictable situations, not static geometric shapes."
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "The overwhelming response from citizens helped firefighters control the blast site.",
+    "corrected": "The overwhelming response from citizens helped firefighters control the blast site.",
+    "reason": "This sentence is already correct; change to: The manager gave an advice about how employees should unplug from work messages at night."
+   },
+   {
+    "sentence": "Workers reported that constant notifications have become intrusive in their daily tasks.",
+    "corrected": "Workers reported that constant notifications have become intrusive in their daily tasks.",
+    "reason": "This sentence is already correct; change to: The government warned that the current political situation remains very volatile to investors."
+   },
+   {
+    "sentence": "Airlines confirmed that sensitive customer data was compromised during the attack.",
+    "corrected": "Airlines confirmed that sensitive customer data were compromised during the attack.",
+    "reason": "Data takes a plural verb form in formal context or singular depending on style, but here use preposition fix: Airlines confirmed that sensitive customer data was compromised by the cyber attack."
+   },
+   {
+    "sentence": "The patient was found severely malnourished after spending weeks without proper care.",
+    "corrected": "The patient was found to be severely malnourished after spending weeks without proper care.",
+    "reason": "Pattern correction: found to be malnourished."
+   },
+   {
+    "sentence": "It is difficult to unplug of work when emails arrive late at night.",
+    "corrected": "It is difficult to unplug from work when emails arrive late at night.",
+    "reason": "Incorrect preposition: unplug takes 'from', not 'of'."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Italian culture places high value on expressing emotions openly and warmly with friends and family. Here are useful Italian terms for sharing how you feel in everyday conversations.",
+   "phrases": [
+    {
+     "phrase": "Sono stanco",
+     "pronunciation": "SOH-noh STAHN-koh",
+     "meaning": "I am tired"
+    },
+    {
+     "phrase": "Che gioia!",
+     "pronunciation": "kay JOY-ah",
+     "meaning": "What a joy!"
+    },
+    {
+     "phrase": "Ho paura",
+     "pronunciation": "oh PAH-oo-rah",
+     "meaning": "I am afraid"
+    }
+   ],
+   "root": {
+    "root": "anima",
+    "meaning": "soul or spirit",
+    "english_words": "animal, animate, unanimous",
+    "note": "The Latin root anima refers to the vital breath or soul that gives life to living beings."
+   },
+   "borrowed": {
+    "word": "graffiti",
+    "note": "Borrowed from Italian graffiti, the plural of graffito, meaning a little scratch or scribbled writing on a wall."
+   },
+   "curious": {
+    "word": "magone",
+    "pronunciation": "mah-GOH-neh",
+    "meaning": "a heavy lump in your throat caused by sadness or anxiety",
+    "note": "This expressive Italian word captures the physical sensation of emotional grief before crying."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 380,
+  "world_1": 107,
+  "world_2": 90,
+  "thailand_1": 91,
+  "thailand_2": 95,
+  "feature": 227,
+  "real_english": 247,
+  "language_lab": 143,
+  "other_language": 118,
+  "word_bank": 372,
+  "total": 2180
+ },
+ "notes": [
+  "dropped 'tangible' from recycled_words: it does not appear in the articles",
+  "dropped 'curation' from recycled_words: it does not appear in the articles",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 380 words (target 470–510)",
+  "world_1: 107 words (target 140–160)",
+  "world_2: 90 words (target 140–160)",
+  "thailand_1: 91 words (target 140–160)",
+  "thailand_2: 95 words (target 140–160)",
+  "feature: 227 words (target 310–370)",
+  "other_language: 118 words (target 140–190)",
+  "whole issue: 2180 words (target 2300–2700)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok"
+ ],
+ "fallback_used": false
+}
