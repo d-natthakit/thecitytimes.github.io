@@ -1,0 +1,866 @@
+{
+ "plan": {
+  "date": "2026-12-13",
+  "date_long": "Sunday, 13 December 2026",
+  "weekday": "Sun",
+  "issue_no": 45,
+  "language": "German",
+  "phrase_theme": "at the doctor",
+  "feature": "Business / Money",
+  "opinion": "say_it_better",
+  "setting": "services & customers",
+  "activity": "Context clue challenge",
+  "trap": "Confusing word pairs (e.g. bored/boring)",
+  "avoid_star_words": [
+   "accessible",
+   "accountability",
+   "align",
+   "allocation",
+   "anticipate",
+   "arsenal",
+   "assessment",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "breaching",
+   "break the ice",
+   "broader",
+   "burgeoning",
+   "candidacy",
+   "catalyst",
+   "catastrophe",
+   "circumvent",
+   "clarification",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "collaborate",
+   "commence",
+   "commendation",
+   "compensate",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "conducive",
+   "consecutive",
+   "containment",
+   "contamination",
+   "contentious",
+   "cordial",
+   "counterintelligence",
+   "counterpart",
+   "culmination",
+   "culpability",
+   "curation",
+   "curb",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "deliberate",
+   "deploy",
+   "deposed",
+   "desecration",
+   "detonate",
+   "digital footprints",
+   "dilapidated",
+   "dislodge",
+   "disparity",
+   "disproportionate",
+   "dispute",
+   "disruption",
+   "divergent",
+   "diversify",
+   "divert",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "empower",
+   "encroached",
+   "encroachment",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "evade",
+   "expedite",
+   "extradition",
+   "facilitate",
+   "fall behind",
+   "fallout",
+   "foster",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "groomed",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "immersive",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "inaugural",
+   "incentives",
+   "indictment",
+   "inevitable",
+   "informant",
+   "infringes",
+   "ingested",
+   "insurgency",
+   "integrate",
+   "intensified",
+   "interim",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "intrusive",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "listing",
+   "literacy",
+   "malfunction",
+   "malnourished",
+   "measured",
+   "misconduct",
+   "mitigate",
+   "navigate",
+   "occupancy",
+   "omnichannel",
+   "ousting",
+   "outperform",
+   "overwhelming",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "preservation",
+   "proactive",
+   "prominent",
+   "promptly",
+   "reassure",
+   "recap",
+   "reciprocal",
+   "recurrent",
+   "relieve",
+   "relinquish",
+   "repercussions",
+   "reprimanded",
+   "resilience",
+   "resilient",
+   "retaliate",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scrutiny",
+   "settlement",
+   "shattered",
+   "shortfall",
+   "skeptical",
+   "sluggish",
+   "solemn",
+   "solidarity",
+   "sovereignty",
+   "spearhead",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "standoff",
+   "stipulation",
+   "straying",
+   "streamline",
+   "strenuous",
+   "suspended",
+   "systematically",
+   "take steps",
+   "tangible",
+   "tensions",
+   "transactional",
+   "transformative",
+   "turnaround",
+   "unaccounted for",
+   "unambiguous",
+   "unanimously",
+   "unauthorized",
+   "undergoes",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unplug",
+   "unpopulated",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrest",
+   "unsolicited",
+   "unveil",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "volatile",
+   "vulnerable"
+  ],
+  "review_pool": [
+   {
+    "word": "shattered",
+    "taught_date": "2026-12-12",
+    "days_ago": 1
+   },
+   {
+    "word": "containment",
+    "taught_date": "2026-12-12",
+    "days_ago": 1
+   },
+   {
+    "word": "compromised",
+    "taught_date": "2026-12-12",
+    "days_ago": 1
+   },
+   {
+    "word": "strenuous",
+    "taught_date": "2026-12-12",
+    "days_ago": 1
+   },
+   {
+    "word": "malnourished",
+    "taught_date": "2026-12-12",
+    "days_ago": 1
+   },
+   {
+    "word": "intrusive",
+    "taught_date": "2026-12-12",
+    "days_ago": 1
+   },
+   {
+    "word": "unplug",
+    "taught_date": "2026-12-12",
+    "days_ago": 1
+   },
+   {
+    "word": "overwhelming",
+    "taught_date": "2026-12-12",
+    "days_ago": 1
+   },
+   {
+    "word": "catalyst",
+    "taught_date": "2026-12-06",
+    "days_ago": 7
+   },
+   {
+    "word": "condemned",
+    "taught_date": "2026-12-06",
+    "days_ago": 7
+   },
+   {
+    "word": "embroiled",
+    "taught_date": "2026-12-06",
+    "days_ago": 7
+   },
+   {
+    "word": "fallout",
+    "taught_date": "2026-12-06",
+    "days_ago": 7
+   },
+   {
+    "word": "headway",
+    "taught_date": "2026-12-06",
+    "days_ago": 7
+   },
+   {
+    "word": "insurgency",
+    "taught_date": "2026-12-06",
+    "days_ago": 7
+   },
+   {
+    "word": "unison",
+    "taught_date": "2026-12-06",
+    "days_ago": 7
+   },
+   {
+    "word": "fugitive",
+    "taught_date": "2026-11-22",
+    "days_ago": 21
+   },
+   {
+    "word": "indictment",
+    "taught_date": "2026-11-22",
+    "days_ago": 21
+   },
+   {
+    "word": "evade",
+    "taught_date": "2026-11-22",
+    "days_ago": 21
+   },
+   {
+    "word": "commence",
+    "taught_date": "2026-11-22",
+    "days_ago": 21
+   },
+   {
+    "word": "unrest",
+    "taught_date": "2026-11-22",
+    "days_ago": 21
+   },
+   {
+    "word": "accessible",
+    "taught_date": "2026-11-22",
+    "days_ago": 21
+   },
+   {
+    "word": "intermediary",
+    "taught_date": "2026-11-22",
+    "days_ago": 21
+   },
+   {
+    "word": "allocation",
+    "taught_date": "2026-11-22",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'",
+   "Equipment is Uncountable",
+   "Using 'Since' Instead of 'For' with Duration",
+   "Prepositions: 'Depend On' vs. 'Depend With'",
+   "Articles (a / an / the): Omitting Necessary Articles Before Specific Documents",
+   "Confusing 'Bored' and 'Boring'"
+  ],
+  "recent_opinions": [
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation",
+   "Should households switch to smart home automation for residential energy management?",
+   "Summarizing Key Points Before Ending a Team Call",
+   "Should software development teams ban automated code generators for junior developers?",
+   "Clarifying a Task Deadline via Workplace Email",
+   "Handling a Customer's Urgent Order Change"
+  ],
+  "recent_features": [
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence",
+   "Transforming Your Living Space to Support Mental Well-Being",
+   "How Modern Film Scoring Shapes Storytelling Behind the Scenes",
+   "Building Digital Resilience in an Interconnected World",
+   "Nurturing Mental Recovery During Demanding Career Seasons",
+   "Mastering Effective Service Delivery and Customer Communication"
+  ],
+  "recent_language_notes": [
+   "fühlen",
+   "Schadenfreude",
+   "Weltschmerz",
+   "Wetter",
+   "foehn",
+   "Kaiserwetter",
+   "machen",
+   "Zeitgeist",
+   "Vorspeise",
+   "werk / wirken",
+   "Doppelgänger",
+   "Feierabendbier",
+   "Haus",
+   "Poltergeist",
+   "Fernweh",
+   "weg",
+   "autobahn",
+   "Zugzwang",
+   "fahren",
+   "Autobahn",
+   "Schwarzfahren",
+   "kaufen",
+   "Glockenspiel",
+   "Hamsterkauf",
+   "essen",
+   "delicatessen",
+   "Kummerspeck",
+   "trinken",
+   "Pretzel",
+   "Kaffeeklatsch",
+   "sprechen",
+   "Kindergarten",
+   "Feierabend"
+  ],
+  "recent_news_titles": [
+   "Several killed, hundreds hurt by blast at Serbian explosives factory",
+   "Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
+   "US Senate passes bill to avert government shutdown, sending it to Trump",
+   "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "Health Ministry orders nationwide response to PM2.5 pollution, urges public to limit outdoor activities",
+   "Activist ‘Tee Phayao’ ends prison hunger strike",
+   "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+   "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+   "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+   "What to know about Israel's new government",
+   "Japanese firm to exit Cambodia cashew business after profitability struggle",
+   "AWR sets new benchmark with Thailand’s largest-ever freehold REIT IPO"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "DW",
+   "title": "India: Escaped tiger recaptured after days on the loose",
+   "url": "https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "BBC News",
+   "title": "Escaped tiger recaptured alive in India after a week on loose",
+   "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "BBC News",
+   "title": "Belgium's prime minister resigns after failed budget negotiations",
+   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "The Guardian",
+   "title": "Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Khaosod English",
+   "title": "Thailand, Laos and China push second Nong Khai-Vientiane rail bridge",
+   "url": "https://www.khaosodenglish.com/news/asean/2026/12/13/thailand-laos-and-china-push-second-nong-khai-vientiane-rail-bridge/",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "Anwar says Israeli presence in Thailand potential threat to Malaysia",
+   "url": "https://www.bangkokpost.com/thailand/general/3371704/anwar-says-israeli-presence-in-thailand-potential-threat-to-malaysia",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "rehabilitation",
+   "impasse",
+   "austere",
+   "substance",
+   "bottleneck",
+   "contingency",
+   "opt for",
+   "discrepancy"
+  ],
+  "recycled_words": [
+   "containment",
+   "shattered",
+   "compromised",
+   "strenuous"
+  ],
+  "cover": {
+   "headline": "Escaped Bengal Tiger Recaptured Alive Near Chennai After Weeklong Search",
+   "paragraphs": [
+    "A twelve-year-old Bengal tiger that broke out of an animal rescue and **rehabilitation** centre on the outskirts of Chennai has been recaptured alive, Indian authorities confirmed on Sunday. The dramatic conclusion brings relief to nearby communities after an extensive, weeklong hunt involving hundreds of rescuers, tracking dogs, armed commandos, drones, and specially trained elephants.",
+    "The predator escaped from the facility in Vandalur on December 5, prompting severe security precautions across nearby settlements. Local administrations directed residents to remain indoors, while schools and colleges were ordered closed. The animal had previously gained notoriety in September when wildlife teams captured it in Tamil Nadu's Nilgiri Hills following fatal attacks on humans, an operation that took twenty-nine days.",
+    "Given the tiger's history and the safety risks to local towns, authorities initially debated whether to kill the animal. However, a court stepped in and directed teams to capture it alive. Rescuers set up bait cages, broadcast recorded female tiger calls, and scattered scents through the brush to lure the predator into __containment__. Although an attempt to tranquilise the tiger failed on Friday, one of fifty-five monitoring cameras deployed in the surrounding forest spotted it again on Saturday morning.",
+    "A massive search force moved in to complete the operation. Forest personnel tracked the animal and successfully managed to tranquilise it with a dart gun before placing it into a secure transport crate. Tamil Nadu Forest Minister RV Ranjithkumar shared an image of the captured animal resting inside a steel enclosure with its face gently shielded, confirming it remained active and in good condition under veterinary observation.",
+    "The incident has raised sharp questions about perimeter security at wildlife installations. Minister Ranjithkumar announced that officials will carry out a thorough investigation into the precise circumstances that allowed the tiger to escape. He assured the public that perimeter defences and housing conditions at the rescue facility will be fully upgraded to prevent future breaches.",
+    "India is home to the world's largest wild tiger population, with estimates reaching 3,682 in 2022 following steady conservation work over the past decade. Even so, human-wildlife encounters remain a persistent challenge as both predator populations and human developments expand across peripheral habitats."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Belgian Prime Minister Resigns Over Stalled Budget Talks",
+    "paragraphs": [
+     "Belgian Prime Minister Bart De Wever stepped down after his five-party coalition reached an __**impasse__** over national fiscal plans. King Philippe accepted his resignation, asking him to remain as caretaker leader while political leaders determine whether to build a new alliance or call parliamentary elections.",
+     "The crisis deepened because one coalition partner, the socialist Vooruit party, rejected an **austere** budget aimed at securing ten billion euros in savings. Vooruit demanded higher taxes on wealthy citizens and resisted spending reductions for healthcare and state pensions. Protests and public transit strikes recently erupted against the cuts.",
+     "De Wever defended his proposals, maintaining that mounting public debt had become completely unsustainable. For now, the caretaker administration will operate on emergency monthly spending measures until lawmakers resolve the political deadlock."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Two Dead After Sydney Dance Festival Despite Pill-Testing Service",
+    "paragraphs": [
+     "Two young men have died and three other attendees remain hospitalised following the Epik dance music festival in Sydney. Police reported that a 22-year-old man died after transport from the venue to Westmead Hospital, while a 27-year-old man collapsed on an adjacent street and could not be revived.",
+     "The tragedies occurred even though New South Wales health authorities offered free on-site drug testing at the event. Staff analysed more than 120 samples, finding MDMA to be the most common **substance**, though officials cautioned that testing cannot guarantee safety or prevent harmful overdoses.",
+     "Medical experts warned that high-dose drugs combined with intense summer heat create life-threatening conditions for festival-goers. Police charged eleven people with drug possession and three others with drug supply offences outside the venue."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Thailand, Laos, and China Advance Second Nong Khai Railway Bridge",
+    "paragraphs": [
+     "Transport authorities from Thailand, Laos, and China have held their second trilateral meeting in Vientiane to advance a dedicated cross-border railway bridge over the Mekong River. The proposed structure will link Nong Khai province directly with Vientiane, improving regional freight transport and high-speed rail connections.",
+     "The State Railway of Thailand has finalized the bridge design, which will carry both standard-gauge and one-metre-gauge tracks to connect Vientiane South and Thanaleng stations. Lao authorities are presently reviewing technical documents and evaluating construction feasibility.",
+     "Currently, train cargo must cross the existing 1,050-metre First Thai-Lao Friendship Bridge, which also accommodates motor vehicles. Officials noted that sharing road space creates a severe transport **bottleneck**, and the standalone rail crossing will significantly ease regional trade bottlenecks."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Malaysian Premier Raises Concern Over Israeli Numbers in Southern Thailand",
+    "paragraphs": [
+     "Malaysian Prime Minister Anwar Ibrahim stated that the growing presence of Israeli citizens in southern Thailand poses a potential security concern for his country. Speaking on Thursday, Anwar emphasized that northern Malaysian states bordering Thailand are predominantly Muslim areas where regional peace could be __compromised__.",
+     "Anwar voiced unease before his official visit to Bangkok, suggesting that foreign arrivals could theoretically be connected to external intelligence activities. In response, Malaysian security forces tightened monitoring measures along the land border with Thailand, though Anwar did not specify if he discussed details privately with Prime Minister Anutin Charnvirakul.",
+     "Popular destinations like Phuket and the islands of Koh Samui and Koh Phangan host numerous Israeli travelers. Tourism Ministry statistics indicate that nearly 390,000 Israeli nationals visited Thailand between January and November this year."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "paragraphs": [
+    "Running a sustainable enterprise requires financial buffers that protect ongoing operations against sudden downturns. Many corporate managers discover too late that robust monthly sales do not guarantee safety if supplier invoices surge or customer payments stall. Establishing a clear **contingency** reserve allows companies to withstand economic turbulence without disrupting daily commerce.",
+    "Most financial advisors recommend maintaining liquid operating funds equivalent to three to six months of baseline expenses. This pool should cover fixed obligations such as staff compensation, property leases, software subscriptions, and baseline utilities. Without this cushion, unexpected shocks can quickly leave a company's financial stability __shattered__, forcing owners into hasty borrowing under unfavourable borrowing conditions.",
+    "Separating operating accounts from emergency reserves is an essential structural habit. Leaders should **opt for** high-yield, low-risk deposit facilities that allow quick transfers when critical obligations arrive. Keeping these funds outside everyday current accounts discourages non-essential spending during flush periods, reinforcing institutional discipline among decision-makers.",
+    "Regular cash flow audits preserve this stability. Managers must periodically evaluate outstanding invoices and address any emerging **discrepancy** between revenue projections and actual receipts. Undertaking this review prevents __strenuous__ year-end budget adjustments, ensuring that normal trading continues smoothly even when broader commercial conditions turn difficult."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Notifying a Customer About a Service Billing Error",
+   "situation": "You work in client accounts and notice that a corporate client was inadvertently overbilled on their monthly subscription invoice.",
+   "formal": "We wish to inform you that our accounts audit identified an inadvertent overcharge on your latest statement, and we have promptly credited the difference to your corporate balance.",
+   "neutral": "We noticed an overcharge on your monthly invoice during our review, so we have adjusted your account balance to refund the excess amount.",
+   "casual": "Quick heads-up: we spotted a small billing mix-up on your last statement and already credited the extra cash right back to your account.",
+   "useful_phrases": [
+    "identified an inadvertent overcharge",
+    "adjusted your account balance",
+    "spotted a small billing mix-up"
+   ]
+  },
+  "trap": {
+   "title": "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "wrong": "Switching to cloud software was a very economic decision for our office.",
+   "right": "Switching to cloud software was a very economical decision for our office.",
+   "explanation": "Thai speakers often mix up these two related adjectives because both relate to the Thai concept of 'เกี่ยวกับเศรษฐกิจ' or 'ประหยัด'. Use 'economic' when talking about the economy or business finances in general, but use 'economical' to describe something that saves money, time, or resources."
+  },
+  "word_bank": [
+   {
+    "word": "rehabilitation",
+    "pos": "noun",
+    "definition": "the process of helping a person or animal return to health or normal life",
+    "thai": "การฟื้นฟูสมรรถภาพหรือสภาพร่างกาย",
+    "collocations": [
+     "rehabilitation centre",
+     "undergo rehabilitation",
+     "physical rehabilitation"
+    ],
+    "example": "A twelve-year-old Bengal tiger that broke out of an animal rescue and **rehabilitation** centre on the outskirts of Chennai has been recaptured alive, Indian authorities confirmed on Sunday."
+   },
+   {
+    "word": "impasse",
+    "pos": "noun",
+    "definition": "a situation where progress is impossible because of disagreement",
+    "thai": "ทางตันหรือภาวะชะงักงัน",
+    "collocations": [
+     "reach an impasse",
+     "break the impasse",
+     "political impasse"
+    ],
+    "example": "Belgian Prime Minister Bart De Wever stepped down after his five-party coalition reached an __**impasse__** over national fiscal plans."
+   },
+   {
+    "word": "austere",
+    "pos": "adjective",
+    "definition": "very simple, strict, or severely limited in spending",
+    "thai": "เข้มงวด มัธยัสถ์ หรือรัดเข็มขัด",
+    "collocations": [
+     "austere budget",
+     "austere lifestyle",
+     "austere measures"
+    ],
+    "example": "The crisis deepened because one coalition partner, the socialist Vooruit party, rejected an **austere** budget aimed at securing ten billion euros in savings."
+   },
+   {
+    "word": "substance",
+    "pos": "noun",
+    "definition": "a particular kind of matter, chemical, or drug with uniform properties",
+    "thai": "สาร สารเคมี หรือสิ่งเสพติด",
+    "collocations": [
+     "banned substance",
+     "chemical substance",
+     "toxic substance"
+    ],
+    "example": "Staff analysed more than 120 samples, finding MDMA to be the most common **substance**, though officials cautioned that testing cannot guarantee safety or prevent harmful overdoses."
+   },
+   {
+    "word": "bottleneck",
+    "pos": "noun",
+    "definition": "a narrow section or delay that slows down a whole process",
+    "thai": "คอขวดหรือจุดที่เกิดการติดขัด",
+    "collocations": [
+     "traffic bottleneck",
+     "production bottleneck",
+     "create a bottleneck"
+    ],
+    "example": "Officials noted that sharing road space creates a severe transport **bottleneck**, and the standalone rail crossing will significantly ease regional trade bottlenecks."
+   },
+   {
+    "word": "contingency",
+    "pos": "noun",
+    "definition": "a future event or circumstance that might happen and must be planned for",
+    "thai": "เหตุการณ์ฉุกเฉินที่อาจเกิดขึ้น",
+    "collocations": [
+     "contingency plan",
+     "contingency fund",
+     "prepare for contingencies"
+    ],
+    "example": "Establishing a clear **contingency** reserve allows companies to withstand economic turbulence without disrupting daily commerce."
+   },
+   {
+    "word": "opt for",
+    "pos": "phrasal verb",
+    "definition": "to choose a particular option from among multiple possibilities",
+    "thai": "ตัดสินใจเลือก",
+    "collocations": [
+     "opt for a solution",
+     "opt for early retirement",
+     "opt for cash"
+    ],
+    "example": "Leaders should **opt for** high-yield, low-risk deposit facilities that allow quick transfers when critical obligations arrive."
+   },
+   {
+    "word": "discrepancy",
+    "pos": "noun",
+    "definition": "a lack of agreement or difference between facts that should match",
+    "thai": "ความคลาดเคลื่อนหรือไม่ตรงกัน",
+    "collocations": [
+     "minor discrepancy",
+     "discrepancy between",
+     "unexplained discrepancy"
+    ],
+    "example": "Managers must periodically evaluate outstanding invoices and address any emerging **discrepancy** between revenue projections and actual receipts."
+   },
+   {
+    "word": "containment",
+    "pos": "noun",
+    "definition": "the action of keeping something harmful under control or within limits",
+    "thai": "การควบคุมหรือจำกัดขอบเขต",
+    "collocations": [],
+    "example": "Rescuers set up bait cages, broadcast recorded female tiger calls, and scattered scents through the brush to lure the predator into __containment__."
+   },
+   {
+    "word": "shattered",
+    "pos": "adjective",
+    "definition": "broken completely into small pieces, or severely ruined and damaged",
+    "thai": "แตกสลายหรือพังทลายอย่างสิ้นเชิง",
+    "collocations": [],
+    "example": "Without this cushion, unexpected shocks can quickly leave a company's financial stability __shattered__, forcing owners into hasty borrowing under unfavourable borrowing conditions."
+   },
+   {
+    "word": "compromised",
+    "pos": "adjective",
+    "definition": "weakened, damaged, or placed in danger of harm or failure",
+    "thai": "ตกอยู่ในภาวะเสี่ยงหรือถูกทำให้อ่อนแอลง",
+    "collocations": [],
+    "example": "Speaking on Thursday, Anwar emphasized that northern Malaysian states bordering Thailand are predominantly Muslim areas where regional peace could be __compromised__."
+   },
+   {
+    "word": "strenuous",
+    "pos": "adjective",
+    "definition": "requiring great effort, energy, or exertion",
+    "thai": "ที่ต้องออกแรงมากหรือเหน็ดเหนื่อย",
+    "collocations": [],
+    "example": "Undertaking this review prevents __strenuous__ year-end budget adjustments, ensuring that normal trading continues smoothly even when broader commercial conditions turn difficult."
+   }
+  ],
+  "activity": {
+   "instructions": "Read each sentence and use the context clues to identify the best meaning of the bold word from options (a), (b), or (c).",
+   "items": [
+    "After the tiger suffered a fractured leg, forest vets transferred it to a dedicated **rehabilitation** clinic for physical recovery. (a) punishment facility (b) healing process (c) hunting school",
+    "After six rounds of bitter wage bargaining without agreement, union leaders acknowledged that talks had hit a total **impasse**. (a) dead end (b) breakthrough (c) victory",
+    "Because overall export revenue fell drastically this quarter, the board enforced an **austere** spending framework with no extra spending. (a) luxurious (b) severely limited (c) highly complicated",
+    "Forensic lab tests showed that the white powder was an illicit **substance** intended for illegal distribution. (a) physical material (b) theoretical idea (c) monetary payment",
+    "Because single-lane construction closed the tunnel entrance, morning traffic met an awful **bottleneck** that delayed thousands. (a) open road (b) point of congestion (c) short detour",
+    "Every prudent event manager creates a **contingency** scheme in case unexpected summer storms force outdoor ceremonies indoors. (a) backup provision (b) permanent cancellation (c) celebratory feast"
+   ],
+   "answers": [
+    "(b) healing process",
+    "(a) dead end",
+    "(b) severely limited",
+    "(a) physical material",
+    "(b) point of congestion",
+    "(a) backup provision"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "Rather than risk long delays, many freight forwarders opt by rail links over congested highway corridors.",
+    "corrected": "Rather than risk long delays, many freight forwarders opt for rail links over congested highway corridors.",
+    "reason": "Preposition error: 'opt' pairs with 'for', not 'by'."
+   },
+   {
+    "sentence": "Auditors noticed a noticeable discrepancy among the reported cash balance and actual vault holdings.",
+    "corrected": "Auditors noticed a noticeable discrepancy between the reported cash balance and actual vault holdings.",
+    "reason": "Preposition error: compare two distinct values with 'between', not 'among'."
+   },
+   {
+    "sentence": "Emergency crews maintained tight containment on the perimeter so that wild animal could not escape again.",
+    "corrected": "Emergency crews maintained tight containment on the perimeter so that the wild animal could not escape again.",
+    "reason": "Missing article: singular countable noun 'wild animal' requires a determiner."
+   },
+   {
+    "sentence": "Investor confidence was sudden shattered when unexpected budget deficits emerged across several key ministries.",
+    "corrected": "Investor confidence was suddenly shattered when unexpected budget deficits emerged across several key ministries.",
+    "reason": "Word form error: the adverb 'suddenly' is needed to modify the participle 'shattered'."
+   },
+   {
+    "sentence": "Officials were concerned that border safety might be compromised if security protocols were ignoring.",
+    "corrected": "Officials were concerned that border safety might be compromised if security protocols were ignored.",
+    "reason": "Passive voice error: past participle 'ignored' is required after 'were'."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Visiting a clinic while travelling can feel daunting. Knowing a few clear medical terms in German will help you describe symptoms and understand advice quickly.",
+   "phrases": [
+    {
+     "phrase": "Ich brauche einen Arzt.",
+     "pronunciation": "Ikh BROW-khe EYE-nen ARTST",
+     "meaning": "I need a doctor."
+    },
+    {
+     "phrase": "Wo tut es weh?",
+     "pronunciation": "Voh toot es VAY?",
+     "meaning": "Where does it hurt?"
+    },
+    {
+     "phrase": "Gute Besserung!",
+     "pronunciation": "GOO-te BES-e-roong!",
+     "meaning": "Get well soon!"
+    }
+   ],
+   "root": {
+    "root": "gesund",
+    "meaning": "healthy or sound",
+    "english_words": "sound, gesundheit",
+    "note": "This Germanic root relates to wholeness and vitality, surviving in English wishes for good health after a sneeze."
+   },
+   "borrowed": {
+    "word": "festschrift",
+    "note": "English borrowed this compound from 'Fest' (celebration) and 'Schrift' (writing) to denote a volume of writings published in honor of a respected scholar."
+   },
+   "curious": {
+    "word": "Kreislaufzusammenbruch",
+    "pronunciation": "KRYCE-lowf-tsoo-ZAM-en-brookh",
+    "meaning": "circulatory collapse or feeling faint from low blood pressure",
+    "note": "Germans commonly use this dramatic medical term to describe feeling dizzy, woozy, or faint on warm afternoons."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 359,
+  "world_1": 126,
+  "world_2": 125,
+  "thailand_1": 120,
+  "thailand_2": 129,
+  "feature": 197,
+  "real_english": 188,
+  "language_lab": 255,
+  "other_language": 132,
+  "word_bank": 474,
+  "total": 2318
+ },
+ "notes": [
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 359 words (target 470–510)",
+  "world_2: 125 words (target 140–160)",
+  "thailand_1: 120 words (target 140–160)",
+  "feature: 197 words (target 310–370)",
+  "real_english: 188 words (target 260–320)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: ok"
+ ],
+ "fallback_used": false
+}
