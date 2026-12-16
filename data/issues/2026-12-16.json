@@ -1,0 +1,851 @@
+{
+ "plan": {
+  "date": "2026-12-16",
+  "date_long": "Wednesday, 16 December 2026",
+  "weekday": "Wed",
+  "issue_no": 48,
+  "language": "Italian",
+  "phrase_theme": "at the doctor",
+  "feature": "Arts & Entertainment",
+  "opinion": "say_it_better",
+  "setting": "meetings & calls",
+  "activity": "Word forms",
+  "trap": "Tenses & time expressions",
+  "avoid_star_words": [
+   "accessible",
+   "accountability",
+   "align",
+   "allocation",
+   "anticipate",
+   "arduous",
+   "arsenal",
+   "assessment",
+   "austere",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "breaching",
+   "break the ice",
+   "broader",
+   "candidacy",
+   "catalyst",
+   "catastrophe",
+   "circumvent",
+   "clarification",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "commence",
+   "compensate",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "conducive",
+   "consecutive",
+   "containment",
+   "contamination",
+   "contentious",
+   "contingency",
+   "counterintelligence",
+   "counterpart",
+   "culmination",
+   "culpability",
+   "curation",
+   "curb",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "deliberate",
+   "deploy",
+   "deposed",
+   "desecration",
+   "detonate",
+   "digital footprints",
+   "dilapidated",
+   "discrepancy",
+   "dislodge",
+   "disparity",
+   "dispatched",
+   "disproportionate",
+   "dispute",
+   "divergent",
+   "diversify",
+   "divert",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "encroached",
+   "encroachment",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "evade",
+   "expedite",
+   "extradition",
+   "fall behind",
+   "fallout",
+   "foster",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "immersive",
+   "impasse",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "incentives",
+   "indictment",
+   "informant",
+   "infringes",
+   "ingested",
+   "insurgency",
+   "integrate",
+   "intensified",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "intrusive",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "literacy",
+   "malfunction",
+   "malnourished",
+   "mandate",
+   "measured",
+   "mitigate",
+   "navigate",
+   "occupancy",
+   "opt for",
+   "ousting",
+   "overwhelming",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "preservation",
+   "proactive",
+   "prominent",
+   "promptly",
+   "reassure",
+   "recap",
+   "reciprocal",
+   "recurrent",
+   "rehabilitation",
+   "relieve",
+   "relinquish",
+   "repercussions",
+   "replenish",
+   "reprimanded",
+   "resilience",
+   "retaliate",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scrutiny",
+   "sedentary",
+   "settlement",
+   "shattered",
+   "shortfall",
+   "skeptical",
+   "sluggish",
+   "solidarity",
+   "sovereignty",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "standoff",
+   "stellar",
+   "stipulation",
+   "straying",
+   "streamline",
+   "strenuous",
+   "substance",
+   "surpass",
+   "suspended",
+   "systematically",
+   "take steps",
+   "tangible",
+   "tensions",
+   "toll",
+   "transactional",
+   "transformative",
+   "turnaround",
+   "unambiguous",
+   "unanimously",
+   "unauthorized",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unplug",
+   "unpopulated",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrest",
+   "unsolicited",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "volatile",
+   "vulnerable"
+  ],
+  "review_pool": [
+   {
+    "word": "rehabilitation",
+    "taught_date": "2026-12-13",
+    "days_ago": 3
+   },
+   {
+    "word": "impasse",
+    "taught_date": "2026-12-13",
+    "days_ago": 3
+   },
+   {
+    "word": "austere",
+    "taught_date": "2026-12-13",
+    "days_ago": 3
+   },
+   {
+    "word": "substance",
+    "taught_date": "2026-12-13",
+    "days_ago": 3
+   },
+   {
+    "word": "bottleneck",
+    "taught_date": "2026-12-13",
+    "days_ago": 3
+   },
+   {
+    "word": "contingency",
+    "taught_date": "2026-12-13",
+    "days_ago": 3
+   },
+   {
+    "word": "opt for",
+    "taught_date": "2026-12-13",
+    "days_ago": 3
+   },
+   {
+    "word": "discrepancy",
+    "taught_date": "2026-12-13",
+    "days_ago": 3
+   },
+   {
+    "word": "defectors",
+    "taught_date": "2026-12-09",
+    "days_ago": 7
+   },
+   {
+    "word": "sluggish",
+    "taught_date": "2026-12-09",
+    "days_ago": 7
+   },
+   {
+    "word": "prominent",
+    "taught_date": "2026-12-09",
+    "days_ago": 7
+   },
+   {
+    "word": "deposed",
+    "taught_date": "2026-12-09",
+    "days_ago": 7
+   },
+   {
+    "word": "volatile",
+    "taught_date": "2026-12-09",
+    "days_ago": 7
+   },
+   {
+    "word": "curation",
+    "taught_date": "2026-12-09",
+    "days_ago": 7
+   },
+   {
+    "word": "immersive",
+    "taught_date": "2026-12-09",
+    "days_ago": 7
+   },
+   {
+    "word": "align",
+    "taught_date": "2026-12-09",
+    "days_ago": 7
+   },
+   {
+    "word": "verdict",
+    "taught_date": "2026-11-25",
+    "days_ago": 21
+   },
+   {
+    "word": "detonate",
+    "taught_date": "2026-11-25",
+    "days_ago": 21
+   },
+   {
+    "word": "suspended",
+    "taught_date": "2026-11-25",
+    "days_ago": 21
+   },
+   {
+    "word": "salvage",
+    "taught_date": "2026-11-25",
+    "days_ago": 21
+   },
+   {
+    "word": "grounded",
+    "taught_date": "2026-11-25",
+    "days_ago": 21
+   },
+   {
+    "word": "deploy",
+    "taught_date": "2026-11-25",
+    "days_ago": 21
+   },
+   {
+    "word": "hyperscale",
+    "taught_date": "2026-11-25",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'",
+   "Equipment is Uncountable",
+   "Using 'Since' Instead of 'For' with Duration"
+  ],
+  "recent_opinions": [
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation",
+   "Should households switch to smart home automation for residential energy management?",
+   "Summarizing Key Points Before Ending a Team Call"
+  ],
+  "recent_features": [
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence",
+   "Transforming Your Living Space to Support Mental Well-Being",
+   "How Modern Film Scoring Shapes Storytelling Behind the Scenes"
+  ],
+  "recent_language_notes": [
+   "anima",
+   "graffiti",
+   "magone",
+   "tempus",
+   "sirocco",
+   "chemtrail",
+   "planum",
+   "fiasco",
+   "apericena",
+   "labor",
+   "agenda",
+   "pendolare",
+   "hospes",
+   "reception",
+   "abbiocco",
+   "via",
+   "piazza",
+   "vicolo",
+   "ducere",
+   "gondola",
+   "struscio",
+   "merx",
+   "fresco",
+   "Mercatino",
+   "gustus",
+   "al dente",
+   "scarpetta",
+   "espresso",
+   "barista",
+   "pausa",
+   "parlare",
+   "cappuccino",
+   "magari"
+  ],
+  "recent_news_titles": [
+   "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+   "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "Former Canadian Prime Minister Paul Martin dies at 88",
+   "Nithya Raman sworn in as Los Angeles mayor",
+   "Google’s top 10 searches in Thailand 2026: World Cup, Gemini and fuel prices",
+   "Thousands brave chill for meteor shower in Chiang Dao",
+   "India: Escaped tiger recaptured after days on the loose",
+   "Escaped tiger recaptured alive in India after a week on loose",
+   "Belgium's prime minister resigns after failed budget negotiations",
+   "Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available",
+   "Thailand, Laos and China push second Nong Khai-Vientiane rail bridge",
+   "Anwar says Israeli presence in Thailand potential threat to Malaysia"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "Al Jazeera",
+   "title": "India coal mine blast death toll rises to 18",
+   "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "DW",
+   "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+   "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "NPR",
+   "title": "Trump-hosted G20 summit wraps up",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_1 (second source)",
+   "source": "BBC News",
+   "title": "Diplomacy and Trump branding collide at G20 summit",
+   "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "world_2",
+   "source": "DW",
+   "title": "US: ICE agent who killed Alex Pretti charged with murder",
+   "url": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_1",
+   "source": "Bangkok Post Business",
+   "title": "Australia’s Woolworths suspends online shopping after hack",
+   "url": "https://www.bangkokpost.com/business/general/3373499/australias-woolworths-suspends-online-shopping-after-hack",
+   "thin": false
+  },
+  {
+   "id": "S7",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "Thai mercenary killed, lured abroad to die for Russia",
+   "url": "https://www.bangkokpost.com/thailand/general/3373449/thai-mercenary-killed-lured-abroad-to-die-for-russia",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "toll",
+   "stifling",
+   "scrutiny",
+   "unrelenting",
+   "cascades",
+   "lucrative",
+   "enriching"
+  ],
+  "recycled_words": [
+   "suspended",
+   "opt for",
+   "impasse"
+  ],
+  "cover": {
+   "headline": "Deadly Blast in Indian Coal Mine Leaves 18 Dead as Dozens Remain Trapped Underground",
+   "paragraphs": [
+    "A devastating underground explosion at the Chinakuri thermal coal mine in eastern India has left at least 18 workers dead, while dozens more remain trapped beneath hundreds of meters of collapsed rock and debris. The blast, which occurred late on Sunday at Chinakuri No. 3 Colliery in West Bengal's Raniganj coalfield, initially reported a single casualty. However, the confirmed death **toll** rapidly rose as rescue teams reached deeper sections of the facility, marking the incident as the nation's worst mining disaster in two decades.",
+    "Emergency operations to locate approximately 50 workers trapped after the detonation have encountered severe obstacles. Rescuers face blocked tunnels, intense underground heat, and dangerously **stifling** conditions caused by damaged infrastructure. State-run Eastern Coalfields Ltd (ECL), which operates the mine alongside private partner Innovative Mining Projects under a revenue-sharing agreement, conducted an initial inquiry into the disaster. Investigators determined that a major accumulation of methane gas during extraction triggered the blast, crippling the mine's central ventilation framework.",
+    "Specialized crews have managed to re-establish airflow down to the 27th level of the 32-level mine, yet hazardous atmospheric conditions persist. Safety specialists reported that carbon monoxide concentrations inside the deeper tunnels exceed permissible thresholds by forty times. The extreme underground heat has caused several rescue workers to collapse during their shifts. Keshab Banerjee, captain of the rescue team, described the environment as unbearable, noting that emergency personnel can only remain underground for two hours per deployment. Eight bodies have been brought to the surface, while teams work to recover ten others. Senior district officer Ponnambalam S confirmed that several recovered remains were severely decomposed and required formal identification at a local medical college.",
+    "The tragedy has intensified public and labor **scrutiny** regarding safety compliance at extraction facilities. With domestic mining fatalities having doubled since 2022, a major trade union has demanded a ban on privately managed operations. In an effort to break the operational __impasse__ and locate any survivors, the Indian Army and Australian mining specialists were scheduled to join subterranean operations on Wednesday, even as emergency personnel acknowledged that chances of finding workers alive remain slim.",
+    "Outside the gates, distraught families maintain an anxious vigil, awaiting updates while ambulances transport recovered bodies. As rescue units continue to __deploy__ ventilation equipment and search teams into the lower levels, the disaster highlights enduring safety concerns within the domestic energy industry, which remains under pressure to maintain high production levels despite widespread technical hazards."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "G20 Summit Concludes at President Trump's Miami Resort",
+    "paragraphs": [
+     "The annual G20 leaders summit concluded in Florida following a series of diplomatic meetings hosted by President Donald Trump at his Trump National Doral Miami golf resort. The gathering concluded with a formal press conference alongside a dinner between President Trump and Chinese President Xi Jinping.",
+     "The summit combined high-level international diplomacy with commercial visibility, featuring Trump's name and image throughout venues like the grand ballroom. The White House defended the arrangement, stating the event was conducted at cost without financial benefit to the Trump Organization.",
+     "Speaking to reporters after the meetings, President Trump discussed upcoming trade matters, claiming India agreed to eliminate tariffs on American industrial products and purchase substantial volumes of US goods, including coal, aircraft parts, and technology."
+    ],
+    "source_ids": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "headline": "Minnesota Charges Federal Agent with Murder Over Protester Death",
+    "paragraphs": [
+     "State prosecutors in Minnesota announced second-degree murder charges against Jesus Ochoa, an Immigration and Customs Enforcement agent who shot intensive care nurse Alex Pretti in January. Hennepin County Attorney Mary Moriarty declared an **unrelenting** search for justice while issuing an arrest warrant.",
+     "The incident occurred during an immigration enforcement initiative named Operation Metro Surge, which faced public criticism for aggressive tactics. Pretti was protesting the earlier fatal shooting of Renee Good when agents confronted him after being barred from entering a shop.",
+     "Witness statements and video recordings showed Pretti helping fallen demonstrators after his own legally carried handgun had already been confiscated. While federal authorities claimed agents acted in self-defense, prosecutors noted that the federal government continues to withhold official statements from a second involved officer."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Australian Supermarket Hack Disrupts Food Supply Chains",
+    "paragraphs": [
+     "Australian grocery giant Woolworths has announced that its digital storefront will remain __suspended__ through the new year following an extensive cyberattack. Unauthorized actors breached a company database containing 14 million customer profiles, exposing names, birth dates, and physical addresses.",
+     "To safeguard customer security, management disconnected several internal distribution systems. The disruption **cascades** directly to regional producers, leaving fresh produce like mangoes, cherries, and strawberries unharvested or stranded in storage hubs ahead of the holiday season.",
+     "Woolworths reported an initial revenue impact of approximately 140 million Australian dollars. Australian Prime Minister Anthony Albanese noted at the G20 summit that attacks using artificial intelligence present systemic challenges requiring international regulatory guardrails."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   },
+   {
+    "headline": "Thai Family Demands Inquiry Following Death of Recruited Citizen in Russia",
+    "paragraphs": [
+     "Relatives of Isara Jangjanta, a 54-year-old farmer from Buri Ram in northeastern Thailand, have filed a police complaint against a local employment broker. The broker allegedly enticed Jangjanta with false promises of **lucrative** farm work in Australia before sending him into Russian military service.",
+     "Instead of agricultural employment paying 80,000 baht monthly, Jangjanta was transported to Russia, where embassy officials confirmed he died while serving as a mercenary. His family is now seeking the return of his remains for traditional funeral ceremonies.",
+     "The incident prompted a formal warning from the Ukrainian Embassy in Bangkok against deceptive recruitment campaigns. Ukrainian diplomats urged Thai nationals to verify international job postings and avoid contracts that could place them in foreign armed conflicts."
+    ],
+    "source_ids": [
+     "S7"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Mastering the Art of Constructive Gallery Visits",
+   "paragraphs": [
+    "Engaging with visual culture offers working professionals a powerful method for cognitive recovery and creative renewal. Rather than treating an exhibition as a rushed checklist of famous paintings, adopting a slower, more intentional viewing practice can transform an ordinary afternoon into an **enriching** intellectual retreat. Setting deliberate boundaries around how you absorb creative exhibits allows you to cultivate focus in an otherwise distracting world.",
+    "When planning an afternoon at a museum, many visitors inadvertently exhaust themselves by attempting to see every hall in a single trip. A far more rewarding technique is to __opt for__ depth over volume. Selecting one or two specific galleries allows you to engage deeply with the historical contexts, artistic techniques, and creative narratives underlying the exhibits, transforming passive viewing into an exercise of thoughtful observation.",
+    "To maximize the intellectual **substance** of your visit, take brief moments to study the composition of individual works before reading the explanatory wall plaques. Consider how the artist utilizes light, negative space, and tonal balance to guide your visual attention. This brief exercise sharpens your analytical sensibilities, helping you identify subtle creative solutions that you can later apply to workplace problem-solving.",
+    "Finally, preserve your mental clarity by leaving heavy work discussions outside the gallery doors. Treat the museum environment as a tranquil sanctuary where personal curiosity takes precedence over administrative obligations. By approaching artistic spaces with patience and curiosity, professionals can return to their daily routines refreshed, inspired, and mentally resilient."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Intervening to Keep a Virtual Meeting on Schedule",
+   "situation": "You are leading a conference call that is running behind schedule because participants have spent too much time debating minor points. You need to politely redirect the conversation back to the remaining agenda topics.",
+   "formal": "Pardon the interruption, but in the interest of adhering to our scheduled agenda, I suggest we table this specific detail and proceed to our remaining action items.",
+   "neutral": "Sorry to cut in, but we are running a bit short on time today, so let's park this discussion for now and move on to the next topic on the agenda.",
+   "casual": "Hey team, let's pause this debate for now so we can hit our remaining points before our time runs out.",
+   "useful_phrases": [
+    "in the interest of adhering to our scheduled agenda",
+    "park this discussion for now",
+    "keep our remaining points **succinct**"
+   ]
+  },
+  "trap": {
+   "title": "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "wrong": "We discuss the new budget in the conference room right now.",
+   "right": "We are discussing the new budget in the conference room right now.",
+   "explanation": "Thai speakers often use the base verb when describing actions happening at the current moment because Thai uses aspect markers like กำลัง (kam-lang) rather than verb conjugations. In English, an action occurring right now requires the present continuous tense (be + verb-ing) rather than the present simple."
+  },
+  "word_bank": [
+   {
+    "word": "toll",
+    "pos": "noun",
+    "definition": "the number of deaths, casualties, or injuries resulting from an accident or disaster",
+    "thai": "ยอดผู้เสียชีวิตหรือผู้บาดเจ็บ",
+    "collocations": [
+     "death toll",
+     "heavy toll",
+     "exact a toll"
+    ],
+    "example": "However, the confirmed death **toll** rapidly rose as rescue teams reached deeper sections of the facility, marking the incident as the nation's worst mining disaster in two decades."
+   },
+   {
+    "word": "stifling",
+    "pos": "adjective",
+    "definition": "making someone feel unable to breathe easily; oppressively hot and airless",
+    "thai": "อบอ้าวและหายใจไม่ออก",
+    "collocations": [
+     "stifling heat",
+     "stifling conditions",
+     "stifling atmosphere"
+    ],
+    "example": "Rescuers face blocked tunnels, intense underground heat, and dangerously **stifling** conditions caused by damaged infrastructure."
+   },
+   {
+    "word": "scrutiny",
+    "pos": "noun",
+    "definition": "critical, detailed, and close observation or examination",
+    "thai": "การตรวจสอบอย่างละเอียดถี่ถ้วน",
+    "collocations": [
+     "come under scrutiny",
+     "public scrutiny",
+     "close scrutiny"
+    ],
+    "example": "The tragedy has intensified public and labor **scrutiny** regarding safety compliance at extraction facilities."
+   },
+   {
+    "word": "unrelenting",
+    "pos": "adjective",
+    "definition": "continuing without stopping, fading, or becoming less intense",
+    "thai": "ไม่ลดละอย่างต่อเนื่อง",
+    "collocations": [
+     "unrelenting pressure",
+     "unrelenting pursuit",
+     "unrelenting heat"
+    ],
+    "example": "Hennepin County Attorney Mary Moriarty declared an **unrelenting** search for justice while issuing an arrest warrant."
+   },
+   {
+    "word": "cascades",
+    "pos": "verb",
+    "definition": "passes rapidly down through a system or chain in stages",
+    "thai": "ส่งผลกระทบต่อเนื่องเป็นทอดๆ",
+    "collocations": [
+     "cascades through",
+     "cascades down",
+     "cascades into"
+    ],
+    "example": "The disruption **cascades** directly to regional producers, leaving fresh produce like mangoes, cherries, and strawberries unharvested or stranded in storage hubs ahead of the holiday season."
+   },
+   {
+    "word": "lucrative",
+    "pos": "adjective",
+    "definition": "producing a large amount of profit or money",
+    "thai": "ที่ทำกำไรได้งาม",
+    "collocations": [
+     "lucrative contract",
+     "lucrative deal",
+     "lucrative market"
+    ],
+    "example": "The broker allegedly enticed Jangjanta with false promises of **lucrative** farm work in Australia before sending him into Russian military service."
+   },
+   {
+    "word": "enriching",
+    "pos": "adjective",
+    "definition": "improving or enhancing the quality, depth, or value of something",
+    "thai": "ที่ช่วยเสริมสร้างหรือเพิ่มพูนคุณค่า",
+    "collocations": [
+     "enriching experience",
+     "intellectually enriching",
+     "enriching environment"
+    ],
+    "example": "Rather than treating an exhibition as a rushed checklist of famous paintings, adopting a slower, more intentional viewing practice can transform an ordinary afternoon into an **enriching** intellectual retreat."
+   },
+   {
+    "word": "suspended",
+    "pos": "adjective",
+    "definition": "temporarily stopped, paused, or prevented from continuing",
+    "thai": "ถูกระงับชั่วคราว",
+    "collocations": [],
+    "example": "Australian grocery giant Woolworths has announced that its digital storefront will remain __suspended__ through the new year following an extensive cyberattack."
+   },
+   {
+    "word": "opt for",
+    "pos": "phrasal verb",
+    "definition": "to make a conscious choice or decision in favor of one possibility",
+    "thai": "เลือกเอา",
+    "collocations": [],
+    "example": "A far more rewarding technique is to __opt for__ depth over volume."
+   },
+   {
+    "word": "impasse",
+    "pos": "noun",
+    "definition": "a situation in which no progress is possible, especially because of disagreement",
+    "thai": "ทางตัน",
+    "collocations": [],
+    "example": "In an effort to break the operational __impasse__ and locate any survivors, the Indian Army and Australian mining specialists were scheduled to join subterranean operations on Wednesday, even as emergency personnel acknowledged that chances of finding workers alive remain slim."
+   }
+  ],
+  "activity": {
+   "instructions": "Complete each sentence with the correct form of the word in brackets.",
+   "items": [
+    "The sudden factory shutdown ______ caused delays across the entire shipping network. (cascades)",
+    "Without working air conditioning, the tiny meeting room felt completely ______. (stifling)",
+    "The investigative panel pledged to ______ financial records dating back five years. (scrutiny)",
+    "Many former corporate executives leave their roles to pursue more ______ consulting ventures. (lucrative)",
+    "Volunteering at the community clinic proved to be a deeply ______ journey for the staff. (enriching)",
+    "The team worked ______ through the night until the software error was resolved. (unrelenting)"
+   ],
+   "answers": [
+    "cascaded",
+    "stifling",
+    "scrutinize",
+    "lucrative",
+    "enriching",
+    "unrelentingly"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "Rescuers confronted severe danger underground, but the heavy toll of lives could not be prevented.",
+    "corrected": "Rescuers confronted severe danger underground, but the heavy toll in lives could not be prevented.",
+    "reason": "preposition: use 'toll in lives' rather than 'toll of lives'"
+   },
+   {
+    "sentence": "Authorities warned that public services might remain suspended until the IT staff fixes the system.",
+    "corrected": "Authorities warned that public services might remain suspended until the IT staff fixed the system.",
+    "reason": "tense: past narrative context requires past tense 'fixed'"
+   },
+   {
+    "sentence": "Facing intense pressure, the board decided to opt by an outside auditor.",
+    "corrected": "Facing intense pressure, the board decided to opt for an outside auditor.",
+    "reason": "preposition: the phrasal verb is 'opt for', not 'opt by'"
+   },
+   {
+    "sentence": "The prosecutor promised an inquiry into the tragic death with unrelenting.",
+    "corrected": "The prosecutor promised an inquiry into the tragic death with unrelenting determination.",
+    "reason": "word form: 'unrelenting' is an adjective and cannot stand alone as a noun object"
+   },
+   {
+    "sentence": "Negotiators held a late session last night to break an impasse between both sides.",
+    "corrected": "Negotiators held a late session last night to break the impasse between both sides.",
+    "reason": "article: specific known deadlock calls for definite article 'the impasse'"
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Visiting a clinic or pharmacy while traveling in Italy requires clear, practical vocabulary. Knowing a few core phrases helps you explain your symptoms calmly and get the right care.",
+   "phrases": [
+    {
+     "phrase": "Ho mal di testa.",
+     "pronunciation": "oh mahl dee TEH-stah",
+     "meaning": "I have a headache."
+    },
+    {
+     "phrase": "Dove fa male?",
+     "pronunciation": "DOH-veh fah MAH-leh",
+     "meaning": "Where does it hurt?"
+    },
+    {
+     "phrase": "Ho bisogno di una ricetta medica.",
+     "pronunciation": "oh bee-ZOHN-yoh dee OO-nah ree-CHET-tah MEH-dee-kah",
+     "meaning": "I need a medical prescription."
+    }
+   ],
+   "root": {
+    "root": "curare",
+    "meaning": "to treat, heal, or take care of",
+    "english_words": "cure, curate, secure",
+    "note": "This Latin-derived Italian verb emphasizes attentive care and remedying an illness."
+   },
+   "borrowed": {
+    "word": "influenza",
+    "note": "English borrowed this word directly from Italian, where it originally meant an astral influence believed to cause disease outbreaks."
+   },
+   "curious": {
+    "word": "colpo d'aria",
+    "pronunciation": "KOHL-poh DAH-ryah",
+    "meaning": "a sudden hit of cold air believed to trigger illness",
+    "note": "Italians often attribute sudden chills, neck stiffness, or stomach upsets to a draft of cold air rather than a viral infection."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 403,
+  "world_1": 121,
+  "world_2": 126,
+  "thailand_1": 109,
+  "thailand_2": 119,
+  "feature": 241,
+  "real_english": 219,
+  "language_lab": 161,
+  "other_language": 145,
+  "word_bank": 396,
+  "total": 2233
+ },
+ "notes": [
+  "dropped 'succinct' from star_words: it does not appear in the articles",
+  "dropped 'substance' from recycled_words: it does not appear in the articles",
+  "★ words repeated within 30 days: toll, scrutiny",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 403 words (target 470–510)",
+  "world_1: 121 words (target 140–160)",
+  "thailand_1: 109 words (target 140–160)",
+  "thailand_2: 119 words (target 140–160)",
+  "feature: 241 words (target 310–370)",
+  "real_english: 219 words (target 260–320)",
+  "whole issue: 2233 words (target 2300–2700)",
+  "sentences over 35 words: cover.paragraphs[3] (40 words); cover.paragraphs[4] (39 words); word_bank[9].example (40 words)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: ok"
+ ],
+ "fallback_used": false
+}
