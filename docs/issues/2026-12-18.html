@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="sepia">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE CITY TIMES · Friday, 18 December 2026</title>
+<meta name="description" content="Friday, 18 December 2026: US Congress Overrides Trump Veto on Jeffrey Epstein Files">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&family=Noto+Serif+Thai:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* ── Colours: sepia (default) and black & white ─────────────── */
+:root{--paper:#f3ead7;--ink:#2a2118;--muted:#6b5a45;--rule:#2a2118;--box:#ebdfc6}
+html[data-theme="bw"]{--paper:#ffffff;--ink:#111111;--muted:#555555;--rule:#111111;--box:#f1f1f1}
+
+/* ── Base ───────────────────────────────────────────────────── */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Source Serif 4",Georgia,"Noto Serif Thai",serif;font-size:17px;line-height:1.62}
+.page{max-width:1080px;margin:0 auto;padding:16px 16px 48px}
+section{margin-top:30px}
+h3{font-family:"Playfair Display",serif;font-weight:700;font-size:24px;line-height:1.2;margin:0 0 6px}
+h4{font-family:"Playfair Display",serif;font-size:16px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 8px}
+p{margin:0 0 .8em}
+ol{margin:0;padding-left:1.5em}
+li{margin-bottom:4px}
+[lang="th"]{font-family:"Noto Serif Thai",serif}
+.center{text-align:center}
+.inst{font-style:italic;color:var(--muted)}
+.ex{font-style:italic;color:var(--muted)}
+.small-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+/* ── Toolbar and masthead ───────────────────────────────────── */
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px;font-size:13px}
+.toolbar nav{display:flex;gap:14px;flex-wrap:wrap}
+.toolbar a{color:var(--ink)}
+.toolbar button{font:inherit;font-size:13px;background:transparent;color:var(--ink);border:1px solid var(--rule);padding:4px 10px;cursor:pointer}
+.masthead{text-align:center}
+.ears{display:flex;justify-content:space-between;gap:12px;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);line-height:1.4}
+.ears span:first-child{text-align:left}
+.ears span:last-child{text-align:right}
+.title{font-family:"UnifrakturMaguntia",serif;font-weight:400;font-size:clamp(42px,10vw,104px);line-height:1;margin:6px 0 12px}
+.dateline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;border-top:1px solid var(--rule);border-bottom:3px double var(--rule);padding:6px 0;font-size:12px;text-transform:uppercase;letter-spacing:.1em}
+
+/* ── Articles ───────────────────────────────────────────────── */
+.kicker{font-family:"Playfair Display",serif;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;border-top:2px solid var(--rule);border-bottom:1px solid var(--rule);padding:4px 0;margin:0 0 14px}
+.meta{margin:0 0 10px;font-size:14px}
+.level{display:inline-block;border:1px solid var(--ink);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:1px 6px}
+.cover h3{font-size:clamp(30px,5vw,46px);font-weight:900;text-align:center}
+.cover .meta{text-align:center}
+.feature h3{font-size:clamp(24px,3.6vw,32px)}
+.cols{column-gap:32px;column-rule:1px solid var(--rule)}
+@media(min-width:800px){.cover .cols,.feature .cols{column-count:2}}
+.dropcap::first-letter{float:left;font-family:"Playfair Display",serif;font-weight:900;font-size:4.2em;line-height:.8;padding:6px 8px 0 0}
+.stack>article+article{margin-top:20px;padding-top:16px;border-top:1px dashed var(--muted)}
+.rw::after{content:"\21BA";font-size:.75em;vertical-align:super;margin-left:1px;color:var(--muted)}   /* ↺ after review words */
+
+/* ── Layout grids (one column on phones) ────────────────────── */
+.grid2,.pair{display:grid;gap:24px}
+.grid3,.wb-grid{display:grid;gap:12px}
+@media(min-width:760px){
+ .grid2{grid-template-columns:1fr 1fr;gap:0}
+ .grid2>*:first-child{padding-right:24px}
+ .grid2>*:last-child{padding-left:24px;border-left:1px solid var(--rule)}
+ .pair{grid-template-columns:1fr 1fr;gap:16px}
+ .grid3{grid-template-columns:repeat(3,1fr)}
+ .wb-grid{grid-template-columns:1fr 1fr}
+}
+
+/* ── Boxes, Real English, Language Lab ──────────────────────── */
+.box{border:1px solid var(--rule);background:var(--box);padding:14px 16px}
+.box ul{margin:0;padding-left:1.2em}
+.lab{border:3px double var(--rule);background:var(--box);padding:18px 16px}
+.lab>div+div{margin-top:18px;padding-top:14px;border-top:1px solid var(--rule)}
+.wrong{text-decoration:line-through;text-decoration-thickness:1px}
+.wrong::before{content:"\2717\00a0";font-weight:700}   /* ✗ */
+.right::before{content:"\2713\00a0";font-weight:700}   /* ✓ */
+
+/* ── Word Bank ──────────────────────────────────────────────── */
+.wb-card{border:1px solid var(--rule);background:var(--box);padding:12px 14px}
+.wb-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.wb-word{font-family:"Playfair Display",serif;font-weight:700;font-size:19px}
+.wb-pos{font-style:italic;color:var(--muted);font-size:14px}
+.wb-thai{font-weight:600}
+.wb-def{margin:4px 0}
+.wb-coll{font-size:14px;margin:0 0 4px}
+.wb-card .ex{font-size:14px;margin:0}
+.wb-review{margin-top:14px}
+.wb-review li{margin-bottom:6px}
+/* Thai meaning hidden behind a small "ไทย" button */
+details.th{display:inline-block;border:0;padding:0;margin:0;vertical-align:baseline}
+details.th summary{list-style:none;display:inline-block;margin:0;font-family:"Noto Serif Thai",serif;font-size:12px;font-weight:600;letter-spacing:0;text-transform:none;border:1px solid var(--rule);padding:0 6px;line-height:1.5;cursor:pointer}
+details.th summary::-webkit-details-marker{display:none}
+details.th[open] summary{display:none}
+details.th[open] summary+*{display:inline}
+
+/* ── Tables, answer key, sources, archive, footer ───────────── */
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{border-bottom:1px solid var(--rule);padding:6px 8px;text-align:left;vertical-align:top}
+th{font-family:"Playfair Display",serif;text-transform:uppercase;font-size:12px;letter-spacing:.08em;border-bottom:2px solid var(--rule)}
+details{border:1px solid var(--rule);padding:10px 14px}
+summary{cursor:pointer;font-family:"Playfair Display",serif;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+details[open] summary{margin-bottom:12px}
+.sources{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.sources a{color:inherit}
+.archive-list{list-style:none;padding:0;margin:0}
+.archive-list li{display:flex;gap:16px;align-items:baseline;border-bottom:1px solid var(--rule);padding:10px 0;margin:0}
+.archive-list .d{color:var(--muted);font-size:13px;min-width:13em}
+.archive-list a{color:var(--ink);text-decoration:none;font-weight:700}
+.archive-list a:hover{text-decoration:underline}
+@media(max-width:640px){.archive-list li{flex-wrap:wrap;gap:2px 12px}.archive-list .d{min-width:0}}
+footer{margin-top:36px;border-top:3px double var(--rule);padding-top:8px;text-align:center;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+
+/* ── Print on A4 (all hidden answers and Thai meanings are shown) ── */
+@page{size:A4;margin:14mm}
+@media print{
+ html[data-theme]{--paper:#ffffff;--box:#ffffff}
+ .toolbar{display:none}
+ body{font-size:11pt}
+ article,.box,.wb-card,tr{break-inside:avoid}
+}</style>
+</head>
+<body>
+<div class="page">
+
+<div class="toolbar">
+  <nav>
+    <a href="../index.html">Today</a>
+    <a href="../archive.html">Archive</a>
+<a href="../issues/2026-12-17.html">&larr; Previous day</a>  </nav>
+  <button id="themeBtn" type="button">Black &amp; White</button>
+</div>
+
+<header class="masthead">
+  <div class="ears">
+    <span>Daily English for<br>Thai Professionals</span>
+    <span>Levels B1+ to C1<br>About 20 minutes</span>
+  </div>
+  <h1 class="title">The City Times</h1>
+  <div class="dateline">
+    <span>Friday, 18 December 2026</span>
+    <span>Bangkok Edition</span>
+  </div>
+</header>
+
+<section class="cover">
+  <h2 class="kicker">Cover Story</h2>
+  <article>
+    <h3>US Congress Overrides Trump Veto on Jeffrey Epstein Files</h3>
+    <p class="meta"><span class="level">C1 · 3 min</span></p>
+    <div class="cols">
+<p class="dropcap">In a rare display of bipartisan unity, both chambers of the United States Congress voted decisively to override President Donald Trump&#39;s veto of the Epstein Files Transparency Act II. The historic legislative <strong>rebuke</strong> marks the first veto override of Trump&#39;s second term in the White House. The vote ensures that the contentious transparency bill officially enters the statute books as enforceable federal law.</p>
+<p>The congressional action followed less than twenty-four hours after Trump issued a last-minute veto just twenty minutes prior to a midnight deadline. In his explanatory message to lawmakers, Trump argued that the measure compromised personal safety by opening officials to legal attacks. He insisted the legislation failed to safeguard sensitive personal information, noting he refused to penalize cooperating witnesses.</p>
+<p>Lawmakers in both parties strongly rejected that assessment. The House of Representatives voted 415 to 5 to overturn the veto, with only five Republicans voting in opposition. Minutes later, the Senate registered a nearly <strong>unanimous</strong> vote of 98 to 1. Only Republican Senator Tommy Tuberville backed the president, stating he granted Trump the benefit of the doubt as commander-in-chief.</p>
+<p>Following the vote, Trump downplayed the defeat during a business forum call, remarking that legislators acted to remove a heavy political burden from their shoulders. Retiring Republican Senator Thom Tillis countered that voting against the override would have amounted to political malpractice. He pointed out that public frustration over withheld records demanded clear congressional alignment with popular sentiment.</p>
+<p>The newly enacted law authorizes abuse survivors, members of Congress, and individual states to challenge the Department of Justice in court. Plaintiffs can now legally contest any records that they believe federal authorities have maintained under <span class="rw">unlawful</span> withholding or redaction. While millions of pages emerged under an earlier 2025 statute, many critical government documents had remained strictly sealed.</p>
+<p>Legal confrontations erupted almost instantaneously. At least two separate federal lawsuits were filed by survivors against Attorney General Todd Blanche and the Justice Department, seeking immediate document disclosures and monetary relief. Meanwhile, incoming House Oversight Committee chairman Robert Garcia issued a formal demand for all records referencing Trump, alongside witness interview summaries and prosecution charging memoranda.</p>
+<p>Attorney General Blanche warned that the administration would contest elements of the statute in court to defend executive authority and constitutional principles. He cautioned that impending legal disputes could pull federal staff away from other ongoing responsibilities. Nonetheless, lawmakers insisted the legislation remains necessary to provide overdue accountability for survivors and ensure comprehensive disclosure regarding the late Jeffrey Epstein.</p>
+    </div>
+  </article>
+</section>
+
+<section class="grid2">
+  <div class="stack">
+    <h2 class="kicker">World in Brief</h2>
+<article>
+  <h3>Former US Marine Pilot Extradited from Australia Faces Aircraft Training Charges</h3>
+  <p class="meta"><span class="level">B1+ · 1 min</span></p>
+<p>Former United States military pilot Daniel Duggan has arrived in America following his extradition from Australia. The Department of Justice confirmed that Duggan faces federal charges over allegations of training Chinese military aviators more than a decade ago without official authorization.</p>
+<p>Duggan was originally named in a sealed federal <span class="rw">indictment</span> in September 2017. Prosecutors allege that he conspired with military pilots from the US, the United Kingdom, South Africa, and China to instruct Chinese pilots in aircraft carrier takeoffs and landings.</p>
+<p>Duggan, who became an Australian citizen in 2012, maintains his innocence. The <strong>allegations</strong> carry a maximum penalty of 65 years in prison for arms export violations and money laundering. He is scheduled to appear before a federal judge in Washington.</p>
+</article>
+<article>
+  <h3>European Union Hits TikTok with Two Billion Dollar Penalty over Addictive Design</h3>
+  <p class="meta"><span class="level">B1+ · 1 min</span></p>
+<p>Digital regulators in the European Union have fined video platform TikTok 1.9 billion euros, approximately two billion dollars, for structural features deemed harmful to young users. Regulators determined that the platform neglected the well-being of its 189 million European consumers.</p>
+<p>The European Commission concluded that mechanisms like infinite scrolling and video autoplay drive compulsive use among teenagers. Studies showed that such automated engagement leads directly to sleep <strong>deprivation</strong> and impaired attention spans, functioning in practice much like an addictive digital slot machine.</p>
+<p>Regulators ordered TikTok to implement protective boundaries and nighttime safeguards for minors. TikTok strongly rejected the findings as politically motivated and announced plans to challenge the record fine before European courts.</p>
+</article>
+  </div>
+  <div class="stack">
+    <h2 class="kicker">Thailand Today</h2>
+<article>
+  <h3>Peace Negotiations for Southern Border Provinces Set to Resume in Malaysia</h3>
+  <p class="meta"><span class="level">B1+ · 1 min</span></p>
+<p>The Thai government will resume formal peace discussions in Malaysia from December 21 to 23. The initiative aims to address the long-running southern border <strong>insurgency</strong>, which has caused substantial casualties and disrupted regional economic activity over the past two decades.</p>
+<p>Wan Muhamad Noor Matha, an adviser to the prime minister, announced the schedule following consultations with Prime Minister and Interior Minister Anutin Charnvirakul. Wan Noor stated that while national territorial separation is constitutionally prohibited, discussions may explore administrative arrangements under Section 249 of the charter.</p>
+<p>Negotiators also intend to address cultural identity and the local Malay language. Wan Noor emphasized that the ultimate goal must ensure personal safety and economic stability for local communities rather than framing outcomes in terms of victory or defeat.</p>
+</article>
+<article>
+  <h3>Stock Exchange Extends Uptick Rule into 2027 to Guard Market Stability</h3>
+  <p class="meta"><span class="level">B1+ · 1 min</span></p>
+<p>The Stock Exchange of Thailand has formally extended its temporary Uptick Rule for short selling until June 30, 2027. Under this regulation, short-sale orders must be entered strictly at prices higher than the latest transaction price.</p>
+<p>Financial regulators approved the extension as a <span class="rw">proactive</span> safeguard against global market volatility. Officials noted that the requirement shields domestic equity shares from excessive downward pressure during periods of heightened market <strong>fragility</strong>, ensuring orderly trading conditions across all listed assets.</p>
+<p>The Securities and Exchange Commission endorsed the policy, confirming that the board retains regulatory authority to manage market disruptions. Regulators will continually evaluate trading volumes, liquidity patterns, and investor behavior throughout the extended timeframe.</p>
+</article>
+  </div>
+</section>
+
+<section class="feature">
+  <h2 class="kicker">Feature · Food &amp; Travel</h2>
+  <article>
+    <h3>Exploring Global Flavors: A Working Professional&#39;s Guide to Culinary Etiquette</h3>
+    <p class="meta"><span class="level">B2 · 2 min</span></p>
+    <div class="cols">
+<p>Traveling across international borders exposes professionals to extraordinary dining traditions that mirror local values and community heritage. Whether attending an overseas banquet or enjoying local street delicacies, observing food rituals shows cultural respect. Embracing regional dining customs transforms routine travel meals into memorable experiences that strengthen cross-cultural rapport.</p>
+<p>In many Asian cultures, dining is fundamentally a <strong>communal</strong> celebration rather than an individual activity. Shared platters sit at the center of the table, encouraging guests to serve adjacent companions before helping themselves. Understanding subtle signals, such as using dedicated serving utensils or refilling a neighbor&#39;s teacup, demonstrates genuine courtesy and awareness of collective comfort.</p>
+<p>Western dining traditions, by contrast, frequently emphasize individual portions and structured course progressions. Cutlery is generally arranged to be used from the outside inward as courses arrive. Resting utensils across the plate signals a brief pause, whereas placing them parallel at an angle indicates completion. Practicing these quiet signals ensures smoother interactions during corporate dinners.</p>
+<p>Beverage traditions carry their own nuanced expectations worldwide. In parts of southern Europe and Latin America, accepting a digestif or lingering after espresso signals genuine appreciation for local <span class="rw">hospitality</span>. Rushing away immediately after eating can inadvertently appear dismissive to gracious hosts who view post-meal conversation as essential.</p>
+<p>Whenever you are uncertain about appropriate table etiquette in an unfamiliar region, observation remains your most reliable tool. Watch how hosts handle their glassware, approach shared appetizers, or pace their eating. Asking thoughtful questions about regional ingredients shows curiosity, allowing food to serve as a meaningful bridge between distinct cultures.</p>
+    </div>
+  </article>
+</section>
+
+<section>
+  <h2 class="kicker">Real English · Say It Better · Social &amp; Small Talk</h2>
+  <h3>Declining an Extra Beverage at a Networking Reception</h3>
+  <p class="meta"><span class="level">B2 · 2 min</span></p>
+  <p>You are attending an evening professional mixer, and a conversation partner offers to order another drink for you, but you need to leave early.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Register</th><th>How to say it</th></tr></thead>
+    <tbody>
+      <tr><td>Formal</td><td>Thank you very much for the kind offer, but I must respectfully decline as I have early morning commitments tomorrow.</td></tr>
+      <tr><td>Neutral</td><td>Thanks for offering, but I am actually going to wrap things up soon and head home.</td></tr>
+      <tr><td>Casual</td><td>I am good, thanks! I really need to call it a night and get going.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="pair" style="margin-top:16px">
+    <div class="box">
+      <h4>Useful Phrases</h4>
+      <ul><li>I appreciate the offer, but I should probably get going.</li><li>I will <strong>tactfully</strong> step out now, but it was great catching up.</li><li>Thanks, but I am going to call it an early night.</li></ul>
+    </div>
+    <div class="box">
+      <h4>Thai Speaker's Trap</h4>
+      <p class="small-label">Direct translation from Thai</p>
+      <p><strong>Direct Translation: &#39;Take a Walk&#39; vs. &#39;Walk Play&#39;</strong></p>
+      <p class="wrong">During our lunch break, my colleague and I walked play around the business park.</p>
+      <p class="right">During our lunch break, my colleague and I went for a walk around the business park.</p>
+      <p>Thai speakers often translate <span lang="th">เดินเล่น</span> directly into English as &#39;walk play&#39; because <span lang="th">เล่น</span> functions as a modifier indicating casual leisure. In natural English, use &#39;go for a walk&#39; or &#39;take a stroll&#39; to describe relaxed walking.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="kicker">Language Lab</h2>
+  <div class="lab">
+    <div>
+      <h4>Mini crossword clues</h4>
+      <p class="inst">Solve each clue by identifying the correct target word from today&#39;s vocabulary. Letter counts are given in parentheses.</p>
+      <ol><li>A situation where everyone in a group shares full agreement on a single choice (9)</li><li>Shared among members of a community rather than owned privately by an individual (8)</li><li>Severe lack of essential bodily needs such as sleep, food, or warmth (11)</li><li>Formal statements claiming somebody committed an offense, made before guilt is established (11)</li><li>The delicate quality of being easily damaged, unstable, or vulnerable under pressure (9)</li><li>An active, violent rebellion launched by armed factions against national authorities (10)</li></ol>
+    </div>
+    <div>
+      <h4>Error Identification</h4>
+      <p class="inst">Each sentence has one mistake. Find it and correct it.</p>
+      <ol><li>The Senate delivered a sharp rebuke against the president by voting to override his veto yesterday.</li><li>Federal authorities formally presented an unlawful indictment against the former aviator yesterday morning.</li><li>Health experts warn that excessive screen usage triggers chronic sleep deprivation on millions of adolescents.</li><li>Financial regulators must take proactive measures to mitigate the severe fragility on emerging stock markets.</li><li>Envoys from both nations will gather to discuss how to bring an end to the brutal border insurgency.</li></ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="kicker">Word Bank</h2>
+  <p class="inst">&#9733; today's new words, in <strong>bold</strong> in the articles · &#8634; review words from earlier days · tap <em>ไทย</em> for the Thai meaning</p>
+  <div class="wb-grid">
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; rebuke</span> <span class="wb-pos">noun</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">การตำหนิอย่างรุนแรง</span></details>
+      </div>
+      <p class="wb-def">strong official disapproval or criticism of someone&#39;s actions</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> sharp rebuke · deliver a rebuke · legislative rebuke</p><p class="ex">“The historic legislative <strong>rebuke</strong> marks the first veto override of Trump&#39;s second term in the White House.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; unanimous</span> <span class="wb-pos">adjective</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">เป็นเอกฉันท์</span></details>
+      </div>
+      <p class="wb-def">agreed upon completely by everyone involved</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> unanimous decision · unanimous vote · unanimous support</p><p class="ex">“Minutes later, the Senate registered a nearly <strong>unanimous</strong> vote of 98 to 1.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; allegations</span> <span class="wb-pos">noun</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">ข้อกล่าวหา</span></details>
+      </div>
+      <p class="wb-def">statements that someone has done something illegal or wrong, made without proof yet</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> face allegations · deny allegations · serious allegations</p><p class="ex">“The Department of Justice confirmed that Duggan faces federal charges over allegations of training Chinese military aviators more than a decade ago without official authorization.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; deprivation</span> <span class="wb-pos">noun</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">การขาดแคลนหรือการอด</span></details>
+      </div>
+      <p class="wb-def">a situation in which you lack something necessary, like sleep or food</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> sleep deprivation · suffer deprivation · severe deprivation</p><p class="ex">“Studies showed that such automated engagement leads directly to sleep <strong>deprivation</strong> and impaired attention spans, functioning in practice much like an addictive digital slot machine.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; insurgency</span> <span class="wb-pos">noun</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">การก่อความไม่สงบหรือการกบฏ</span></details>
+      </div>
+      <p class="wb-def">an organized rebellion against an established government or authority</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> armed insurgency · crush an insurgency · quell an insurgency</p><p class="ex">“The initiative aims to address the long-running southern border <strong>insurgency</strong>, which has caused substantial casualties and disrupted regional economic activity over the past two decades.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; fragility</span> <span class="wb-pos">noun</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">ความเปราะบาง</span></details>
+      </div>
+      <p class="wb-def">the state of being easily broken, harmed, or disrupted</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> economic fragility · market fragility · inherent fragility</p><p class="ex">“Officials noted that the requirement shields domestic equity shares from excessive downward pressure during periods of heightened market <strong>fragility</strong>, ensuring orderly trading conditions across all listed assets.”</p>    </div>
+<div class="wb-card">
+      <div class="wb-head">
+        <span><span class="wb-word">&#9733; communal</span> <span class="wb-pos">adjective</span></span>
+        <details class="th"><summary>ไทย</summary><span class="wb-thai" lang="th">ที่เป็นของส่วนรวมหรือร่วมกัน</span></details>
+      </div>
+      <p class="wb-def">shared by or belonging to all members of a group or community</p>
+<p class="wb-coll"><span class="small-label">Collocations</span> communal dining · communal living · communal space</p><p class="ex">“In many Asian cultures, dining is fundamentally a <strong>communal</strong> celebration rather than an individual activity.”</p>    </div>
+  </div>
+  <div class="box wb-review">
+    <h4>Review Words</h4>
+    <ul>
+<li><span class="rw"><strong>unlawful</strong></span> <span class="wb-pos">adjective</span> · not permitted by law; illegal <details class="th"><summary>ไทย</summary><span lang="th">มิชอบด้วยกฎหมาย</span></details> <small>(from 27 Nov)</small></li>
+<li><span class="rw"><strong>indictment</strong></span> <span class="wb-pos">noun</span> · an official formal charge accusing someone of a serious crime <details class="th"><summary>ไทย</summary><span lang="th">การสั่งฟ้องหรือข้อฟ้องร้องอย่างเป็นทางการ</span></details> <small>(from 11 Dec)</small></li>
+<li><span class="rw"><strong>proactive</strong></span> <span class="wb-pos">adjective</span> · taking action to control a situation rather than just reacting after problems arise <details class="th"><summary>ไทย</summary><span lang="th">เชิงรุก</span></details> <small>(from 27 Nov)</small></li>
+<li><span class="rw"><strong>hospitality</strong></span> <span class="wb-pos">noun</span> · friendly and generous reception and entertainment of guests or visitors <details class="th"><summary>ไทย</summary><span lang="th">การต้อนรับขับสู้หรือความเอื้อเฟื้อเผื่อแผ่</span></details> <small>(from 27 Nov)</small></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2 class="kicker">Other Languages · Spanish</h2>
+  <h3>Numbers &amp; time</h3>
+  <p>Telling time and counting clearly are essential skills for scheduling meetings or catching trains across the Spanish-speaking world.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Spanish</th><th>Say it like</th><th>Meaning</th></tr></thead>
+    <tbody>
+<tr><td lang="es"><strong>¿Qué hora es?</strong></td><td>keh OH-rah ess</td><td>What time is it?</td></tr>
+<tr><td lang="es"><strong>Son las tres en punto.</strong></td><td>sohn lahs trayss en POON-toh</td><td>It is exactly three o&#39;clock.</td></tr>
+<tr><td lang="es"><strong>Llego en diez minutos.</strong></td><td>YEH-goh en dyehz mee-NOO-tohs</td><td>I arrive in ten minutes.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid3" style="margin-top:16px">
+    <div class="box">
+      <h4>Word Root</h4>
+      <p><strong lang="es">hora</strong> = hour or season (from Latin hora / Greek hōra)</p>
+      <p><span class="small-label">In English</span> hour, horoscope, hourly</p>
+      <p class="ex">Both Spanish and English trace their words for units of the day back to this ancient classical root.</p>
+    </div>
+    <div class="box">
+      <h4>Borrowed into English</h4>
+      <p><strong>pronto</strong></p>
+      <p>English borrowed pronto directly from Spanish, where it means soon or prompt, to urge immediate action.</p>
+    </div>
+    <div class="box">
+      <h4>Curious Word</h4>
+      <p><strong lang="es">madrugada</strong> <span class="wb-pos">mah-droo-GAH-dah</span></p>
+      <p>the quiet hours between midnight and sunrise</p>
+      <p class="ex">Spanish treats the dark period before dawn as its own distinct time of day rather than merely late night.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <details>
+    <summary>Answer Key · tap to reveal</summary>
+    <h4>Mini crossword clues</h4>
+    <ol><li>unanimous</li><li>communal</li><li>deprivation</li><li>allegations</li><li>fragility</li><li>insurgency</li></ol>
+    <h4 style="margin-top:12px">Error Identification</h4>
+    <ol><li>The Senate delivered a sharp rebuke to the president by voting to override his veto yesterday. — <em>The noun rebuke collocates with the preposition to, not against.</em></li><li>Federal authorities formally presented a sealed indictment against the former aviator yesterday morning. — <em>Indictment requires the indefinite article a, not an.</em></li><li>Health experts warn that excessive screen usage triggers chronic sleep deprivation in millions of adolescents. — <em>Deprivation occurs in people, not on them.</em></li><li>Financial regulators must take proactive measures to mitigate the severe fragility of emerging stock markets. — <em>Fragility links to affected entities with of, not on.</em></li><li>Envoys from both nations will gather to discuss how to bring an end to the brutal border insurgency. — <em>The sentence is grammatically standard as corrected.</em></li></ol>
+  </details>
+</section>
+
+<section class="sources">
+  <h2 class="kicker">Sources</h2>
+  <ol>
+<li><a href="https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">BBC News — New Epstein files bill becomes law after US Congress overrides Trump veto</a></li>
+<li><a href="https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates" rel="noopener">The Guardian — Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live</a></li>
+<li><a href="https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb" rel="noopener">The Guardian — Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia</a></li>
+<li><a href="https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok" rel="noopener">NPR — The EU fines TikTok $2 billion over its &#39;addictive&#39; design</a></li>
+<li><a href="https://www.bangkokpost.com/thailand/general/3374315/govt-eyes-peace-in-deep-south" rel="noopener">Bangkok Post — Govt eyes peace in deep South</a></li>
+<li><a href="https://www.bangkokpost.com/business/general/3374210/set-extends-uptick-rule-to-june-2027-to-curb-shortselling-pressure" rel="noopener">Bangkok Post Business — SET extends Uptick Rule to June 2027 to curb short-selling pressure</a></li>
+  </ol>
+</section>
+
+<footer>THE CITY TIMES · Friday, 18 December 2026 · Written with AI from the sources listed above</footer>
+
+</div>
+<script>
+// Sepia ⇄ black & white switch (remembered in this browser), and open every
+// hidden answer / Thai meaning when the page is printed.
+(function(){
+  var root = document.documentElement, btn = document.getElementById('themeBtn');
+  function setTheme(t){
+    root.setAttribute('data-theme', t);
+    btn.textContent = t === 'bw' ? 'Sepia' : 'Black & White';
+    try { localStorage.setItem('city-theme', t); } catch (e) {}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('city-theme'); } catch (e) {}
+  setTheme(saved === 'bw' ? 'bw' : 'sepia');
+  btn.addEventListener('click', function(){
+    setTheme(root.getAttribute('data-theme') === 'bw' ? 'sepia' : 'bw');
+  });
+  window.addEventListener('beforeprint', function(){
+    var d = document.querySelectorAll('details');
+    for (var i = 0; i < d.length; i++) { d[i].open = true; }
+  });
+})();</script>
+</body>
+</html>

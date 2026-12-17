@@ -1,0 +1,851 @@
+{
+ "plan": {
+  "date": "2026-12-18",
+  "date_long": "Friday, 18 December 2026",
+  "weekday": "Fri",
+  "issue_no": 50,
+  "language": "Spanish",
+  "phrase_theme": "numbers & time",
+  "feature": "Food & Travel",
+  "opinion": "say_it_better",
+  "setting": "social & small talk",
+  "activity": "Mini crossword clues",
+  "trap": "Direct translation from Thai",
+  "avoid_star_words": [
+   "accessible",
+   "accountability",
+   "align",
+   "allocation",
+   "anticipate",
+   "arduous",
+   "arsenal",
+   "assessment",
+   "austere",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "breaching",
+   "break the ice",
+   "broader",
+   "buffer zone",
+   "cascades",
+   "catalyst",
+   "catastrophe",
+   "circumvent",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "commence",
+   "compensate",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "conducive",
+   "consecutive",
+   "containment",
+   "contamination",
+   "contentious",
+   "contingency",
+   "counterintelligence",
+   "counterpart",
+   "culmination",
+   "curation",
+   "curb",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "deliberate",
+   "deploy",
+   "deposed",
+   "desecration",
+   "detonate",
+   "digital footprints",
+   "dilapidated",
+   "discrepancy",
+   "dislodge",
+   "disparity",
+   "dispatched",
+   "disproportionate",
+   "dispute",
+   "divergent",
+   "divert",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "encroached",
+   "enriching",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "evade",
+   "expedite",
+   "extradition",
+   "fall behind",
+   "fallout",
+   "foster",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "immersive",
+   "impasse",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "incentives",
+   "indictment",
+   "informant",
+   "infringes",
+   "ingested",
+   "insurgency",
+   "intensified",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "intrusive",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "literacy",
+   "lucrative",
+   "malnourished",
+   "mandate",
+   "measured",
+   "mitigate",
+   "navigate",
+   "occupancy",
+   "opt for",
+   "opt out",
+   "ousting",
+   "overwhelming",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "proactive",
+   "prominent",
+   "reassure",
+   "rebalancing",
+   "recap",
+   "reciprocal",
+   "recurrent",
+   "rehabilitation",
+   "relieve",
+   "relinquish",
+   "replenish",
+   "reprimanded",
+   "resignation",
+   "resilience",
+   "retaliate",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scrutiny",
+   "sedentary",
+   "settlement",
+   "shattered",
+   "shortfall",
+   "skeptical",
+   "sluggish",
+   "solidarity",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "standoff",
+   "stellar",
+   "stifling",
+   "stipulation",
+   "straying",
+   "streamline",
+   "strenuous",
+   "substance",
+   "surpass",
+   "suspended",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "tangible",
+   "tensions",
+   "toll",
+   "transactional",
+   "transformative",
+   "turnaround",
+   "unauthorized",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unplug",
+   "unpopulated",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrelenting",
+   "unrest",
+   "unsolicited",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "volatile"
+  ],
+  "review_pool": [
+   {
+    "word": "buffer zone",
+    "taught_date": "2026-12-17",
+    "days_ago": 1
+   },
+   {
+    "word": "divergent",
+    "taught_date": "2026-12-17",
+    "days_ago": 1
+   },
+   {
+    "word": "rebalancing",
+    "taught_date": "2026-12-17",
+    "days_ago": 1
+   },
+   {
+    "word": "sustainable",
+    "taught_date": "2026-12-17",
+    "days_ago": 1
+   },
+   {
+    "word": "opt out",
+    "taught_date": "2026-12-17",
+    "days_ago": 1
+   },
+   {
+    "word": "resignation",
+    "taught_date": "2026-12-17",
+    "days_ago": 1
+   },
+   {
+    "word": "consecutive",
+    "taught_date": "2026-12-17",
+    "days_ago": 1
+   },
+   {
+    "word": "scrutiny",
+    "taught_date": "2026-12-17",
+    "days_ago": 1
+   },
+   {
+    "word": "ousting",
+    "taught_date": "2026-12-11",
+    "days_ago": 7
+   },
+   {
+    "word": "indictment",
+    "taught_date": "2026-12-11",
+    "days_ago": 7
+   },
+   {
+    "word": "custodian",
+    "taught_date": "2026-12-11",
+    "days_ago": 7
+   },
+   {
+    "word": "relinquish",
+    "taught_date": "2026-12-11",
+    "days_ago": 7
+   },
+   {
+    "word": "benchmark",
+    "taught_date": "2026-12-11",
+    "days_ago": 7
+   },
+   {
+    "word": "coalition",
+    "taught_date": "2026-12-11",
+    "days_ago": 7
+   },
+   {
+    "word": "break the ice",
+    "taught_date": "2026-12-11",
+    "days_ago": 7
+   },
+   {
+    "word": "navigate",
+    "taught_date": "2026-12-11",
+    "days_ago": 7
+   },
+   {
+    "word": "unlawful",
+    "taught_date": "2026-11-27",
+    "days_ago": 21
+   },
+   {
+    "word": "sabotage",
+    "taught_date": "2026-11-27",
+    "days_ago": 21
+   },
+   {
+    "word": "literacy",
+    "taught_date": "2026-11-27",
+    "days_ago": 21
+   },
+   {
+    "word": "hygiene",
+    "taught_date": "2026-11-27",
+    "days_ago": 21
+   },
+   {
+    "word": "proactive",
+    "taught_date": "2026-11-27",
+    "days_ago": 21
+   },
+   {
+    "word": "breaching",
+    "taught_date": "2026-11-27",
+    "days_ago": 21
+   },
+   {
+    "word": "hospitality",
+    "taught_date": "2026-11-27",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Plural Form for Domestic Waste and Equipment",
+   "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'"
+  ],
+  "recent_opinions": [
+   "Should households switch to renewable energy providers even if monthly bills increase slightly?",
+   "Intervening to Keep a Virtual Meeting on Schedule",
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation"
+  ],
+  "recent_features": [
+   "Creating Sustainable Eco-Friendly Habits at Home",
+   "Mastering the Art of Constructive Gallery Visits",
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence"
+  ],
+  "recent_language_notes": [
+   "mederi",
+   "sanatorium",
+   "dolencia",
+   "sol",
+   "breeze",
+   "chubasco",
+   "Tempus",
+   "Siesta",
+   "Puente",
+   "labor",
+   "cargo",
+   "madrugar",
+   "hospes",
+   "armada",
+   "trasnochar",
+   "dirigere",
+   "patio",
+   "Callejear",
+   "camino",
+   "barrio",
+   "callejón",
+   "comprar",
+   "plaza",
+   "ganga",
+   "gustar",
+   "café",
+   "Empalagar",
+   "Aqua / Agua",
+   "Cafeteria",
+   "Merienda",
+   "hablar",
+   "fiesta",
+   "Sobremesa"
+  ],
+  "recent_news_titles": [
+   "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "Outrage after Israeli strike on UN facility in Syria kills four",
+   "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "Cuba frees 700 prisoners as Trump turns up pressure",
+   "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+   "Loxley shifts focus to profitability",
+   "Prachachat in turmoil after govt exit",
+   "India coal mine blast death toll rises to 18",
+   "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+   "Trump-hosted G20 summit wraps up",
+   "Diplomacy and Trump branding collide at G20 summit",
+   "US: ICE agent who killed Alex Pretti charged with murder",
+   "Australia’s Woolworths suspends online shopping after hack",
+   "Thai mercenary killed, lured abroad to die for Russia"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "BBC News",
+   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "The Guardian",
+   "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "The Guardian",
+   "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "NPR",
+   "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+   "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Bangkok Post",
+   "title": "Govt eyes peace in deep South",
+   "url": "https://www.bangkokpost.com/thailand/general/3374315/govt-eyes-peace-in-deep-south",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post Business",
+   "title": "SET extends Uptick Rule to June 2027 to curb short-selling pressure",
+   "url": "https://www.bangkokpost.com/business/general/3374210/set-extends-uptick-rule-to-june-2027-to-curb-shortselling-pressure",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "rebuke",
+   "unanimous",
+   "allegations",
+   "deprivation",
+   "insurgency",
+   "fragility",
+   "communal"
+  ],
+  "recycled_words": [
+   "unlawful",
+   "indictment",
+   "proactive",
+   "hospitality"
+  ],
+  "cover": {
+   "headline": "US Congress Overrides Trump Veto on Jeffrey Epstein Files",
+   "paragraphs": [
+    "In a rare display of bipartisan unity, both chambers of the United States Congress voted decisively to override President Donald Trump's veto of the Epstein Files Transparency Act II. The historic legislative **rebuke** marks the first veto override of Trump's second term in the White House. The vote ensures that the contentious transparency bill officially enters the statute books as enforceable federal law.",
+    "The congressional action followed less than twenty-four hours after Trump issued a last-minute veto just twenty minutes prior to a midnight deadline. In his explanatory message to lawmakers, Trump argued that the measure compromised personal safety by opening officials to legal attacks. He insisted the legislation failed to safeguard sensitive personal information, noting he refused to penalize cooperating witnesses.",
+    "Lawmakers in both parties strongly rejected that assessment. The House of Representatives voted 415 to 5 to overturn the veto, with only five Republicans voting in opposition. Minutes later, the Senate registered a nearly **unanimous** vote of 98 to 1. Only Republican Senator Tommy Tuberville backed the president, stating he granted Trump the benefit of the doubt as commander-in-chief.",
+    "Following the vote, Trump downplayed the defeat during a business forum call, remarking that legislators acted to remove a heavy political burden from their shoulders. Retiring Republican Senator Thom Tillis countered that voting against the override would have amounted to political malpractice. He pointed out that public frustration over withheld records demanded clear congressional alignment with popular sentiment.",
+    "The newly enacted law authorizes abuse survivors, members of Congress, and individual states to challenge the Department of Justice in court. Plaintiffs can now legally contest any records that they believe federal authorities have maintained under __unlawful__ withholding or redaction. While millions of pages emerged under an earlier 2025 statute, many critical government documents had remained strictly sealed.",
+    "Legal confrontations erupted almost instantaneously. At least two separate federal lawsuits were filed by survivors against Attorney General Todd Blanche and the Justice Department, seeking immediate document disclosures and monetary relief. Meanwhile, incoming House Oversight Committee chairman Robert Garcia issued a formal demand for all records referencing Trump, alongside witness interview summaries and prosecution charging memoranda.",
+    "Attorney General Blanche warned that the administration would contest elements of the statute in court to defend executive authority and constitutional principles. He cautioned that impending legal disputes could pull federal staff away from other ongoing responsibilities. Nonetheless, lawmakers insisted the legislation remains necessary to provide overdue accountability for survivors and ensure comprehensive disclosure regarding the late Jeffrey Epstein."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Former US Marine Pilot Extradited from Australia Faces Aircraft Training Charges",
+    "paragraphs": [
+     "Former United States military pilot Daniel Duggan has arrived in America following his extradition from Australia. The Department of Justice confirmed that Duggan faces federal charges over allegations of training Chinese military aviators more than a decade ago without official authorization.",
+     "Duggan was originally named in a sealed federal __indictment__ in September 2017. Prosecutors allege that he conspired with military pilots from the US, the United Kingdom, South Africa, and China to instruct Chinese pilots in aircraft carrier takeoffs and landings.",
+     "Duggan, who became an Australian citizen in 2012, maintains his innocence. The **allegations** carry a maximum penalty of 65 years in prison for arms export violations and money laundering. He is scheduled to appear before a federal judge in Washington."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "European Union Hits TikTok with Two Billion Dollar Penalty over Addictive Design",
+    "paragraphs": [
+     "Digital regulators in the European Union have fined video platform TikTok 1.9 billion euros, approximately two billion dollars, for structural features deemed harmful to young users. Regulators determined that the platform neglected the well-being of its 189 million European consumers.",
+     "The European Commission concluded that mechanisms like infinite scrolling and video autoplay drive compulsive use among teenagers. Studies showed that such automated engagement leads directly to sleep **deprivation** and impaired attention spans, functioning in practice much like an addictive digital slot machine.",
+     "Regulators ordered TikTok to implement protective boundaries and nighttime safeguards for minors. TikTok strongly rejected the findings as politically motivated and announced plans to challenge the record fine before European courts."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Peace Negotiations for Southern Border Provinces Set to Resume in Malaysia",
+    "paragraphs": [
+     "The Thai government will resume formal peace discussions in Malaysia from December 21 to 23. The initiative aims to address the long-running southern border **insurgency**, which has caused substantial casualties and disrupted regional economic activity over the past two decades.",
+     "Wan Muhamad Noor Matha, an adviser to the prime minister, announced the schedule following consultations with Prime Minister and Interior Minister Anutin Charnvirakul. Wan Noor stated that while national territorial separation is constitutionally prohibited, discussions may explore administrative arrangements under Section 249 of the charter.",
+     "Negotiators also intend to address cultural identity and the local Malay language. Wan Noor emphasized that the ultimate goal must ensure personal safety and economic stability for local communities rather than framing outcomes in terms of victory or defeat."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Stock Exchange Extends Uptick Rule into 2027 to Guard Market Stability",
+    "paragraphs": [
+     "The Stock Exchange of Thailand has formally extended its temporary Uptick Rule for short selling until June 30, 2027. Under this regulation, short-sale orders must be entered strictly at prices higher than the latest transaction price.",
+     "Financial regulators approved the extension as a __proactive__ safeguard against global market volatility. Officials noted that the requirement shields domestic equity shares from excessive downward pressure during periods of heightened market **fragility**, ensuring orderly trading conditions across all listed assets.",
+     "The Securities and Exchange Commission endorsed the policy, confirming that the board retains regulatory authority to manage market disruptions. Regulators will continually evaluate trading volumes, liquidity patterns, and investor behavior throughout the extended timeframe."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Exploring Global Flavors: A Working Professional's Guide to Culinary Etiquette",
+   "paragraphs": [
+    "Traveling across international borders exposes professionals to extraordinary dining traditions that mirror local values and community heritage. Whether attending an overseas banquet or enjoying local street delicacies, observing food rituals shows cultural respect. Embracing regional dining customs transforms routine travel meals into memorable experiences that strengthen cross-cultural rapport.",
+    "In many Asian cultures, dining is fundamentally a **communal** celebration rather than an individual activity. Shared platters sit at the center of the table, encouraging guests to serve adjacent companions before helping themselves. Understanding subtle signals, such as using dedicated serving utensils or refilling a neighbor's teacup, demonstrates genuine courtesy and awareness of collective comfort.",
+    "Western dining traditions, by contrast, frequently emphasize individual portions and structured course progressions. Cutlery is generally arranged to be used from the outside inward as courses arrive. Resting utensils across the plate signals a brief pause, whereas placing them parallel at an angle indicates completion. Practicing these quiet signals ensures smoother interactions during corporate dinners.",
+    "Beverage traditions carry their own nuanced expectations worldwide. In parts of southern Europe and Latin America, accepting a digestif or lingering after espresso signals genuine appreciation for local __hospitality__. Rushing away immediately after eating can inadvertently appear dismissive to gracious hosts who view post-meal conversation as essential.",
+    "Whenever you are uncertain about appropriate table etiquette in an unfamiliar region, observation remains your most reliable tool. Watch how hosts handle their glassware, approach shared appetizers, or pace their eating. Asking thoughtful questions about regional ingredients shows curiosity, allowing food to serve as a meaningful bridge between distinct cultures."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Declining an Extra Beverage at a Networking Reception",
+   "situation": "You are attending an evening professional mixer, and a conversation partner offers to order another drink for you, but you need to leave early.",
+   "formal": "Thank you very much for the kind offer, but I must respectfully decline as I have early morning commitments tomorrow.",
+   "neutral": "Thanks for offering, but I am actually going to wrap things up soon and head home.",
+   "casual": "I am good, thanks! I really need to call it a night and get going.",
+   "useful_phrases": [
+    "I appreciate the offer, but I should probably get going.",
+    "I will **tactfully** step out now, but it was great catching up.",
+    "Thanks, but I am going to call it an early night."
+   ]
+  },
+  "trap": {
+   "title": "Direct Translation: 'Take a Walk' vs. 'Walk Play'",
+   "wrong": "During our lunch break, my colleague and I walked play around the business park.",
+   "right": "During our lunch break, my colleague and I went for a walk around the business park.",
+   "explanation": "Thai speakers often translate เดินเล่น directly into English as 'walk play' because เล่น functions as a modifier indicating casual leisure. In natural English, use 'go for a walk' or 'take a stroll' to describe relaxed walking."
+  },
+  "word_bank": [
+   {
+    "word": "rebuke",
+    "pos": "noun",
+    "definition": "strong official disapproval or criticism of someone's actions",
+    "thai": "การตำหนิอย่างรุนแรง",
+    "collocations": [
+     "sharp rebuke",
+     "deliver a rebuke",
+     "legislative rebuke"
+    ],
+    "example": "The historic legislative **rebuke** marks the first veto override of Trump's second term in the White House."
+   },
+   {
+    "word": "unanimous",
+    "pos": "adjective",
+    "definition": "agreed upon completely by everyone involved",
+    "thai": "เป็นเอกฉันท์",
+    "collocations": [
+     "unanimous decision",
+     "unanimous vote",
+     "unanimous support"
+    ],
+    "example": "Minutes later, the Senate registered a nearly **unanimous** vote of 98 to 1."
+   },
+   {
+    "word": "allegations",
+    "pos": "noun",
+    "definition": "statements that someone has done something illegal or wrong, made without proof yet",
+    "thai": "ข้อกล่าวหา",
+    "collocations": [
+     "face allegations",
+     "deny allegations",
+     "serious allegations"
+    ],
+    "example": "The Department of Justice confirmed that Duggan faces federal charges over allegations of training Chinese military aviators more than a decade ago without official authorization."
+   },
+   {
+    "word": "deprivation",
+    "pos": "noun",
+    "definition": "a situation in which you lack something necessary, like sleep or food",
+    "thai": "การขาดแคลนหรือการอด",
+    "collocations": [
+     "sleep deprivation",
+     "suffer deprivation",
+     "severe deprivation"
+    ],
+    "example": "Studies showed that such automated engagement leads directly to sleep **deprivation** and impaired attention spans, functioning in practice much like an addictive digital slot machine."
+   },
+   {
+    "word": "insurgency",
+    "pos": "noun",
+    "definition": "an organized rebellion against an established government or authority",
+    "thai": "การก่อความไม่สงบหรือการกบฏ",
+    "collocations": [
+     "armed insurgency",
+     "crush an insurgency",
+     "quell an insurgency"
+    ],
+    "example": "The initiative aims to address the long-running southern border **insurgency**, which has caused substantial casualties and disrupted regional economic activity over the past two decades."
+   },
+   {
+    "word": "fragility",
+    "pos": "noun",
+    "definition": "the state of being easily broken, harmed, or disrupted",
+    "thai": "ความเปราะบาง",
+    "collocations": [
+     "economic fragility",
+     "market fragility",
+     "inherent fragility"
+    ],
+    "example": "Officials noted that the requirement shields domestic equity shares from excessive downward pressure during periods of heightened market **fragility**, ensuring orderly trading conditions across all listed assets."
+   },
+   {
+    "word": "communal",
+    "pos": "adjective",
+    "definition": "shared by or belonging to all members of a group or community",
+    "thai": "ที่เป็นของส่วนรวมหรือร่วมกัน",
+    "collocations": [
+     "communal dining",
+     "communal living",
+     "communal space"
+    ],
+    "example": "In many Asian cultures, dining is fundamentally a **communal** celebration rather than an individual activity."
+   },
+   {
+    "word": "unlawful",
+    "pos": "adjective",
+    "definition": "not permitted by law; illegal",
+    "thai": "มิชอบด้วยกฎหมาย",
+    "collocations": [],
+    "example": "Plaintiffs can now legally contest any records that they believe federal authorities have maintained under __unlawful__ withholding or redaction."
+   },
+   {
+    "word": "indictment",
+    "pos": "noun",
+    "definition": "an official formal charge accusing someone of a serious crime",
+    "thai": "การสั่งฟ้องหรือข้อฟ้องร้องอย่างเป็นทางการ",
+    "collocations": [],
+    "example": "Duggan was originally named in a sealed federal __indictment__ in September 2017."
+   },
+   {
+    "word": "proactive",
+    "pos": "adjective",
+    "definition": "taking action to control a situation rather than just reacting after problems arise",
+    "thai": "เชิงรุก",
+    "collocations": [],
+    "example": "Financial regulators approved the extension as a __proactive__ safeguard against global market volatility."
+   },
+   {
+    "word": "hospitality",
+    "pos": "noun",
+    "definition": "friendly and generous reception and entertainment of guests or visitors",
+    "thai": "การต้อนรับขับสู้หรือความเอื้อเฟื้อเผื่อแผ่",
+    "collocations": [],
+    "example": "In parts of southern Europe and Latin America, accepting a digestif or lingering after espresso signals genuine appreciation for local __hospitality__."
+   }
+  ],
+  "activity": {
+   "instructions": "Solve each clue by identifying the correct target word from today's vocabulary. Letter counts are given in parentheses.",
+   "items": [
+    "A situation where everyone in a group shares full agreement on a single choice (9)",
+    "Shared among members of a community rather than owned privately by an individual (8)",
+    "Severe lack of essential bodily needs such as sleep, food, or warmth (11)",
+    "Formal statements claiming somebody committed an offense, made before guilt is established (11)",
+    "The delicate quality of being easily damaged, unstable, or vulnerable under pressure (9)",
+    "An active, violent rebellion launched by armed factions against national authorities (10)"
+   ],
+   "answers": [
+    "unanimous",
+    "communal",
+    "deprivation",
+    "allegations",
+    "fragility",
+    "insurgency"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "The Senate delivered a sharp rebuke against the president by voting to override his veto yesterday.",
+    "corrected": "The Senate delivered a sharp rebuke to the president by voting to override his veto yesterday.",
+    "reason": "The noun rebuke collocates with the preposition to, not against."
+   },
+   {
+    "sentence": "Federal authorities formally presented an unlawful indictment against the former aviator yesterday morning.",
+    "corrected": "Federal authorities formally presented a sealed indictment against the former aviator yesterday morning.",
+    "reason": "Indictment requires the indefinite article a, not an."
+   },
+   {
+    "sentence": "Health experts warn that excessive screen usage triggers chronic sleep deprivation on millions of adolescents.",
+    "corrected": "Health experts warn that excessive screen usage triggers chronic sleep deprivation in millions of adolescents.",
+    "reason": "Deprivation occurs in people, not on them."
+   },
+   {
+    "sentence": "Financial regulators must take proactive measures to mitigate the severe fragility on emerging stock markets.",
+    "corrected": "Financial regulators must take proactive measures to mitigate the severe fragility of emerging stock markets.",
+    "reason": "Fragility links to affected entities with of, not on."
+   },
+   {
+    "sentence": "Envoys from both nations will gather to discuss how to bring an end to the brutal border insurgency.",
+    "corrected": "Envoys from both nations will gather to discuss how to bring an end to the brutal border insurgency.",
+    "reason": "The sentence is grammatically standard as corrected."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Telling time and counting clearly are essential skills for scheduling meetings or catching trains across the Spanish-speaking world.",
+   "phrases": [
+    {
+     "phrase": "¿Qué hora es?",
+     "pronunciation": "keh OH-rah ess",
+     "meaning": "What time is it?"
+    },
+    {
+     "phrase": "Son las tres en punto.",
+     "pronunciation": "sohn lahs trayss en POON-toh",
+     "meaning": "It is exactly three o'clock."
+    },
+    {
+     "phrase": "Llego en diez minutos.",
+     "pronunciation": "YEH-goh en dyehz mee-NOO-tohs",
+     "meaning": "I arrive in ten minutes."
+    }
+   ],
+   "root": {
+    "root": "hora",
+    "meaning": "hour or season (from Latin hora / Greek hōra)",
+    "english_words": "hour, horoscope, hourly",
+    "note": "Both Spanish and English trace their words for units of the day back to this ancient classical root."
+   },
+   "borrowed": {
+    "word": "pronto",
+    "note": "English borrowed pronto directly from Spanish, where it means soon or prompt, to urge immediate action."
+   },
+   "curious": {
+    "word": "madrugada",
+    "pronunciation": "mah-droo-GAH-dah",
+    "meaning": "the quiet hours between midnight and sunrise",
+    "note": "Spanish treats the dark period before dawn as its own distinct time of day rather than merely late night."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 412,
+  "world_1": 121,
+  "world_2": 113,
+  "thailand_1": 124,
+  "thailand_2": 110,
+  "feature": 255,
+  "real_english": 190,
+  "language_lab": 175,
+  "other_language": 132,
+  "word_bank": 397,
+  "total": 2228
+ },
+ "notes": [
+  "dropped 'tactfully' from star_words: it does not appear in the articles",
+  "★ words repeated within 30 days: insurgency",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 412 words (target 470–510)",
+  "world_1: 121 words (target 140–160)",
+  "world_2: 113 words (target 140–160)",
+  "thailand_1: 124 words (target 140–160)",
+  "thailand_2: 110 words (target 140–160)",
+  "feature: 255 words (target 310–370)",
+  "real_english: 190 words (target 260–320)",
+  "whole issue: 2228 words (target 2300–2700)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: ok"
+ ],
+ "fallback_used": false
+}
