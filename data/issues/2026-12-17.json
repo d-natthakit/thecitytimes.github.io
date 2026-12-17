@@ -1,0 +1,888 @@
+{
+ "plan": {
+  "date": "2026-12-17",
+  "date_long": "Thursday, 17 December 2026",
+  "weekday": "Thu",
+  "issue_no": 49,
+  "language": "German",
+  "phrase_theme": "numbers & time",
+  "feature": "Home / Environment",
+  "opinion": "two_takes",
+  "setting": "",
+  "activity": "Synonym choice",
+  "trap": "Countable/uncountable & plurals",
+  "avoid_star_words": [
+   "accessible",
+   "accountability",
+   "align",
+   "allocation",
+   "anticipate",
+   "arduous",
+   "arsenal",
+   "assessment",
+   "austere",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "breaching",
+   "break the ice",
+   "broader",
+   "candidacy",
+   "cascades",
+   "catalyst",
+   "catastrophe",
+   "circumvent",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "commence",
+   "compensate",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "conducive",
+   "consecutive",
+   "containment",
+   "contamination",
+   "contentious",
+   "contingency",
+   "counterintelligence",
+   "counterpart",
+   "culmination",
+   "curation",
+   "curb",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "deliberate",
+   "deploy",
+   "deposed",
+   "desecration",
+   "detonate",
+   "digital footprints",
+   "dilapidated",
+   "discrepancy",
+   "dislodge",
+   "disparity",
+   "dispatched",
+   "disproportionate",
+   "dispute",
+   "divergent",
+   "diversify",
+   "divert",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "encroached",
+   "enriching",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "evade",
+   "expedite",
+   "extradition",
+   "fall behind",
+   "fallout",
+   "foster",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "immersive",
+   "impasse",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "incentives",
+   "indictment",
+   "informant",
+   "infringes",
+   "ingested",
+   "insurgency",
+   "integrate",
+   "intensified",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "intrusive",
+   "jeopardising",
+   "jurisdiction",
+   "leverage",
+   "literacy",
+   "lucrative",
+   "malfunction",
+   "malnourished",
+   "mandate",
+   "measured",
+   "mitigate",
+   "navigate",
+   "occupancy",
+   "opt for",
+   "ousting",
+   "overwhelming",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "preservation",
+   "proactive",
+   "prominent",
+   "reassure",
+   "recap",
+   "reciprocal",
+   "recurrent",
+   "rehabilitation",
+   "relieve",
+   "relinquish",
+   "replenish",
+   "reprimanded",
+   "resilience",
+   "retaliate",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scrutiny",
+   "sedentary",
+   "settlement",
+   "shattered",
+   "shortfall",
+   "skeptical",
+   "sluggish",
+   "solidarity",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "standoff",
+   "stellar",
+   "stifling",
+   "stipulation",
+   "straying",
+   "streamline",
+   "strenuous",
+   "substance",
+   "surpass",
+   "suspended",
+   "systematically",
+   "take steps",
+   "tangible",
+   "tensions",
+   "toll",
+   "transactional",
+   "transformative",
+   "turnaround",
+   "unanimously",
+   "unauthorized",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unplug",
+   "unpopulated",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrelenting",
+   "unrest",
+   "unsolicited",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "volatile",
+   "vulnerable"
+  ],
+  "review_pool": [
+   {
+    "word": "toll",
+    "taught_date": "2026-12-16",
+    "days_ago": 1
+   },
+   {
+    "word": "stifling",
+    "taught_date": "2026-12-16",
+    "days_ago": 1
+   },
+   {
+    "word": "scrutiny",
+    "taught_date": "2026-12-16",
+    "days_ago": 1
+   },
+   {
+    "word": "unrelenting",
+    "taught_date": "2026-12-16",
+    "days_ago": 1
+   },
+   {
+    "word": "cascades",
+    "taught_date": "2026-12-16",
+    "days_ago": 1
+   },
+   {
+    "word": "lucrative",
+    "taught_date": "2026-12-16",
+    "days_ago": 1
+   },
+   {
+    "word": "enriching",
+    "taught_date": "2026-12-16",
+    "days_ago": 1
+   },
+   {
+    "word": "arduous",
+    "taught_date": "2026-12-14",
+    "days_ago": 3
+   },
+   {
+    "word": "dispatched",
+    "taught_date": "2026-12-14",
+    "days_ago": 3
+   },
+   {
+    "word": "mandate",
+    "taught_date": "2026-12-14",
+    "days_ago": 3
+   },
+   {
+    "word": "surpass",
+    "taught_date": "2026-12-14",
+    "days_ago": 3
+   },
+   {
+    "word": "stellar",
+    "taught_date": "2026-12-14",
+    "days_ago": 3
+   },
+   {
+    "word": "sedentary",
+    "taught_date": "2026-12-14",
+    "days_ago": 3
+   },
+   {
+    "word": "replenish",
+    "taught_date": "2026-12-14",
+    "days_ago": 3
+   },
+   {
+    "word": "impediments",
+    "taught_date": "2026-11-26",
+    "days_ago": 21
+   },
+   {
+    "word": "anticipate",
+    "taught_date": "2026-11-26",
+    "days_ago": 21
+   },
+   {
+    "word": "scavenge",
+    "taught_date": "2026-11-26",
+    "days_ago": 21
+   },
+   {
+    "word": "relinquish",
+    "taught_date": "2026-11-26",
+    "days_ago": 21
+   },
+   {
+    "word": "deliberate",
+    "taught_date": "2026-11-26",
+    "days_ago": 21
+   },
+   {
+    "word": "vitality",
+    "taught_date": "2026-11-26",
+    "days_ago": 21
+   },
+   {
+    "word": "navigate",
+    "taught_date": "2026-11-26",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place",
+   "Direct Translation: 'Play Internet' vs. 'Use the Internet'",
+   "Equipment is Uncountable"
+  ],
+  "recent_opinions": [
+   "Intervening to Keep a Virtual Meeting on Schedule",
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?",
+   "Joining an Ongoing Conversation",
+   "Should households switch to smart home automation for residential energy management?"
+  ],
+  "recent_features": [
+   "Mastering the Art of Constructive Gallery Visits",
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era",
+   "Mastering Street Food Travel: Eat Like a Local with Confidence",
+   "Transforming Your Living Space to Support Mental Well-Being"
+  ],
+  "recent_language_notes": [
+   "gesund",
+   "festschrift",
+   "Kreislaufzusammenbruch",
+   "fühlen",
+   "Schadenfreude",
+   "Weltschmerz",
+   "Wetter",
+   "foehn",
+   "Kaiserwetter",
+   "machen",
+   "Zeitgeist",
+   "Vorspeise",
+   "werk / wirken",
+   "Doppelgänger",
+   "Feierabendbier",
+   "Haus",
+   "Poltergeist",
+   "Fernweh",
+   "weg",
+   "autobahn",
+   "Zugzwang",
+   "fahren",
+   "Autobahn",
+   "Schwarzfahren",
+   "kaufen",
+   "Glockenspiel",
+   "Hamsterkauf",
+   "essen",
+   "delicatessen",
+   "Kummerspeck",
+   "trinken",
+   "Pretzel",
+   "Kaffeeklatsch",
+   "sprechen",
+   "Kindergarten",
+   "Feierabend"
+  ],
+  "recent_news_titles": [
+   "India coal mine blast death toll rises to 18",
+   "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+   "Trump-hosted G20 summit wraps up",
+   "Diplomacy and Trump branding collide at G20 summit",
+   "US: ICE agent who killed Alex Pretti charged with murder",
+   "Australia’s Woolworths suspends online shopping after hack",
+   "Thai mercenary killed, lured abroad to die for Russia",
+   "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+   "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "Former Canadian Prime Minister Paul Martin dies at 88",
+   "Nithya Raman sworn in as Los Angeles mayor",
+   "Google’s top 10 searches in Thailand 2026: World Cup, Gemini and fuel prices",
+   "Thousands brave chill for meteor shower in Chiang Dao"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "BBC News",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "The Guardian",
+   "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "Al Jazeera",
+   "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_1 (second source)",
+   "source": "The Guardian",
+   "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "world_2",
+   "source": "NPR",
+   "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "world_2 (second source)",
+   "source": "BBC News",
+   "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S7",
+   "role": "thailand_1",
+   "source": "Bangkok Post Business",
+   "title": "Loxley shifts focus to profitability",
+   "url": "https://www.bangkokpost.com/business/general/3373951/loxley-shifts-focus-to-profitability",
+   "thin": false
+  },
+  {
+   "id": "S8",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "Prachachat in turmoil after govt exit",
+   "url": "https://www.bangkokpost.com/thailand/politics/3373791/prachachat-in-turmoil-after-govt-exit",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "buffer zone",
+   "divergent",
+   "rebalancing",
+   "sustainable",
+   "opt out",
+   "resignation",
+   "consecutive",
+   "scrutiny"
+  ],
+  "recycled_words": [
+   "toll",
+   "dispatched",
+   "mandate",
+   "surpass"
+  ],
+  "cover": {
+   "headline": "Four UN Peacekeepers Killed by Israeli Artillery in Southern Syria",
+   "paragraphs": [
+    "Four Nepalese peacekeepers serving with the United Nations Disengagement Observer Force were killed on Wednesday when an Israeli artillery strike hit their post in the Mount Hermon area of southern Syria. The incident also left ten other peacekeepers injured, several of whom suffered serious wounds and required emergency medical evacuation.",
+    "Following the attack, the Israeli military expressed deep regret for what it described as an unintended hit on a United Nations facility. Israeli soldiers were __dispatched__ to provide medical aid on the scene and assist in transporting the wounded personnel to hospitals in Israel. According to Israeli military sources, an artillery unit near Mount Hermon had been instructed to fire a single practice shell over the United Nations post into an open area, but the shell fell short of its target and struck the facility directly.",
+    "The tragedy has drawn sharp criticism from the international community as the death __toll__ shocked observers. Foreign affairs officials in Nepal called the strike a grave violation of international law and paid tribute to the peacekeepers who died under difficult conditions. Officials from Syria also strongly condemned the attack, calling it an assault on United Nations premises that threatens to increase regional instability.",
+    "In response, the Israeli government announced an immediate internal investigation under close public __**scrutiny__** to review the incident and prevent future errors. Top political figures in Israel reached out to their counterparts in Nepal to convey condolences to the victims' families. The European Union noted Israel's acknowledgment of the mistake and welcomed the commitment to a full inquiry.",
+    "The United Nations Disengagement Observer Force was established in 1974 with a strict peacekeeping __mandate__ to monitor the **buffer zone** between Syria and the occupied Golan Heights. Tensions in the region have increased since Israel established a military presence in the area following political changes in Syria two years ago. The tragedy highlights the continuing risks faced by international forces stationed along volatile borders."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Nepalese Peacekeepers Killed in Golan Heights Strike",
+    "paragraphs": [
+     "Four Nepalese peacekeepers lost their lives and ten other United Nations personnel were injured on Wednesday after an Israeli artillery strike struck their post in southern Syria. The peacekeepers were stationed near Mount Hermon as part of the observer force monitoring the border separation area.",
+     "The Israeli military stated that the incident was accidental, explaining that a practice shell aimed at an open area fell short during regional operations. Following the blast, Israeli medical teams assisted in treating the casualties and evacuating the wounded soldiers to hospitals.",
+     "The attack provoked immediate diplomatic condemnation. Officials in Nepal and Syria labelled the shelling an unacceptable breach of international agreements safeguarding peacekeepers. Israeli authorities expressed formal regret and pledged to conduct a thorough inquiry into the fatal malfunction."
+    ],
+    "source_ids": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "headline": "Cuba Grants Presidential Pardons to Over 700 Prisoners",
+    "paragraphs": [
+     "The Cuban government has announced the release of more than 700 prisoners ahead of the Christmas holidays as part of an ongoing clemency process.",
+     "The pardons follow diplomatic discussions involving the United States and the Vatican. Those eligible for release include individuals convicted of minor offences as well as several people detained during anti-government protests in 2021.",
+     "While human rights groups note that hundreds of political detainees remain in custody, families of released prisoners expressed immense relief as their loved ones began returning home."
+    ],
+    "source_ids": [
+     "S5",
+     "S6"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Loxley Group Forecasts Record Profits After Strategic Shift",
+    "paragraphs": [
+     "Loxley Group is set to report its highest annual profit in twelve years after undergoing a major business restructuring. The conglomerate reduced its heavy reliance on state bidding, which once generated most of its income, to build a more balanced business model that can __surpass__ past earnings benchmarks.",
+     "By shedding major loss-making legacy projects, including automated baggage systems and expressway traffic management, the company achieved strong financial growth. It has successfully shifted its core focus toward commercial trading, technology, and managed services.",
+     "Company executives expect this **rebalancing** strategy to generate **sustainable** income streams and protect the firm against future economic downturns and fluctuations in public spending."
+    ],
+    "source_ids": [
+     "S7"
+    ]
+   },
+   {
+    "headline": "Prachachat Party Faces Internal Split Following Coalition Exit",
+    "paragraphs": [
+     "The Prachachat Party is facing internal turmoil after senior leader Wan Muhamad Noor Matha tendered his **resignation** over the party's decision to withdraw from the ruling coalition government.",
+     "The internal conflict emerged during a recent parliamentary vote, exposing **divergent** views among party lawmakers regarding their political direction in the southern border provinces. While some members favoured leaving the government, others argued that remaining in office was vital for local development.",
+     "Observers note that this split threatens party unity as representatives weigh their commitment to government-assigned peace initiatives against party decisions."
+    ],
+    "source_ids": [
+     "S8"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Creating Sustainable Eco-Friendly Habits at Home",
+   "paragraphs": [
+    "Adopting eco-friendly habits at home does not require an immediate lifestyle overhaul or substantial financial investments. Instead, introducing practical and consistent adjustments to household routines can steadily lessen environmental footprints while reducing everyday utility expenses for working households.",
+    "A valuable starting point involves managing daily power consumption. Many common appliances consume electricity even when left on standby mode. Developing simple routines, like turning switches off at wall sockets, replacing outdated light fixtures with modern LED options, and maintaining air conditioning units at moderate settings, can generate substantial savings across **consecutive** billing cycles.",
+    "Waste management within domestic spaces provides another meaningful opportunity for improvement. Working professionals can cut single-use plastic waste by carrying reusable grocery bags and preparing meals with durable containers. Separating kitchen food scraps from standard household refuse allows organic matter to decompose naturally, which significantly relieves pressure on local landfill facilities.",
+    "Water conservation also remains an essential element of domestic environmental care. Undetected bathroom leaks and dripping kitchen taps squander thousands of litres over time. Installing basic aerators on household faucets and adopting mindful bathing habits safeguard municipal supplies without compromising daily personal hygiene.",
+    "Ultimately, building an eco-conscious home relies on steady mindfulness rather than dramatic gestures. By integrating sensible conservation routines into daily life, modern apartment dwellers and homeowners can successfully foster healthier indoor environments while contributing positively to community preservation."
+   ],
+   "source_ids": []
+  },
+  "two_takes": {
+   "question": "Should households switch to renewable energy providers even if monthly bills increase slightly?",
+   "view_a": {
+    "title": "Invest in the Future",
+    "text": "Switching to green energy is an essential step toward reducing personal carbon emissions. **Although costs may be slightly higher**, supporting clean power accelerates the transition away from fossil fuels. Consumers should view this price difference as a worthwhile investment in global sustainability."
+   },
+   "view_b": {
+    "title": "Prioritise Household Finances",
+    "text": "While clean energy is important, forcing families to pay higher utility rates during uncertain economic times is unreasonable. Households must protect their monthly budgets. People should be free to **opt out** until green power becomes fully cost-competitive with traditional energy."
+   },
+   "phrases": [
+    {
+     "phrase": "Although costs may be slightly higher",
+     "function": "concession"
+    },
+    {
+     "phrase": "view this price difference as a worthwhile investment",
+     "function": "hedging"
+    },
+    {
+     "phrase": "While clean energy is important",
+     "function": "contrast"
+    }
+   ]
+  },
+  "trap": {
+   "title": "Plural Form for Domestic Waste and Equipment",
+   "wrong": "We need to buy new household equipments to save energys.",
+   "right": "We need to buy new household equipment to save energy.",
+   "explanation": "Thai speakers often add an '-s' to uncountable nouns like 'equipment' or 'energy' because they translate them as countable items from Thai. In English, 'equipment' and 'energy' (พลังงาน) are uncountable and never take a plural form."
+  },
+  "word_bank": [
+   {
+    "word": "buffer zone",
+    "pos": "noun",
+    "definition": "a neutral area separating two hostile forces or territories to prevent conflict",
+    "thai": "เขตกันชน",
+    "collocations": [
+     "establish a buffer zone",
+     "patrol the buffer zone",
+     "demilitarized buffer zone"
+    ],
+    "example": "The United Nations Disengagement Observer Force was established in 1974 with a strict peacekeeping __mandate__ to monitor the **buffer zone** between Syria and the occupied Golan Heights."
+   },
+   {
+    "word": "divergent",
+    "pos": "adjective",
+    "definition": "differing or moving away from each other or from a common standard",
+    "thai": "ที่แตกต่างกัน, ที่ไม่ลงรอยกัน",
+    "collocations": [
+     "divergent views",
+     "divergent paths",
+     "widely divergent"
+    ],
+    "example": "The internal conflict emerged during a recent parliamentary vote, exposing **divergent** views among party lawmakers regarding their political direction in the southern border provinces."
+   },
+   {
+    "word": "rebalancing",
+    "pos": "noun",
+    "definition": "the act of adjusting the balance or distribution of resources or components",
+    "thai": "การปรับสมดุล",
+    "collocations": [
+     "portfolio rebalancing",
+     "economic rebalancing",
+     "undergo a rebalancing"
+    ],
+    "example": "Company executives expect this **rebalancing** strategy to generate **sustainable** income streams and protect the firm against future economic downturns and fluctuations in public spending."
+   },
+   {
+    "word": "sustainable",
+    "pos": "adjective",
+    "definition": "able to be maintained at a certain rate or level without depleting resources",
+    "thai": "ยั่งยืน",
+    "collocations": [
+     "sustainable growth",
+     "sustainable practices",
+     "sustainable energy"
+    ],
+    "example": "Company executives expect this **rebalancing** strategy to generate **sustainable** income streams and protect the firm against future economic downturns and fluctuations in public spending."
+   },
+   {
+    "word": "opt out",
+    "pos": "phrasal verb",
+    "definition": "to choose not to participate in an agreement, scheme, or activity",
+    "thai": "เลือกที่จะไม่เข้าร่วม, ถอนตัว",
+    "collocations": [
+     "opt out of a scheme",
+     "formally opt out",
+     "clause to opt out"
+    ],
+    "example": "People should be free to **opt out** until green power becomes fully cost-competitive with traditional energy."
+   },
+   {
+    "word": "resignation",
+    "pos": "noun",
+    "definition": "an official act of giving up a job or office",
+    "thai": "การลาออก",
+    "collocations": [
+     "tender one's resignation",
+     "call for a resignation",
+     "abrupt resignation"
+    ],
+    "example": "The Prachachat Party is facing internal turmoil after senior leader Wan Muhamad Noor Matha tendered his **resignation** over the party's decision to withdraw from the ruling coalition government."
+   },
+   {
+    "word": "consecutive",
+    "pos": "adjective",
+    "definition": "following continuously in unbroken or logical sequence",
+    "thai": "ติดต่อกัน, ต่อเนื่องกัน",
+    "collocations": [
+     "consecutive days",
+     "for three consecutive years",
+     "consecutive losses"
+    ],
+    "example": "Developing simple routines, like turning switches off at wall sockets, replacing outdated light fixtures with modern LED options, and maintaining air conditioning units at moderate settings, can generate substantial savings across **consecutive** billing cycles."
+   },
+   {
+    "word": "scrutiny",
+    "pos": "noun",
+    "definition": "critical observation or examination",
+    "thai": "การตรวจสอบอย่างละเอียดถี่ถ้วน",
+    "collocations": [
+     "under close scrutiny",
+     "withstand intense scrutiny",
+     "subject to public scrutiny"
+    ],
+    "example": "In response, the Israeli government announced an immediate internal investigation under close public __**scrutiny__** to review the incident and prevent future errors."
+   },
+   {
+    "word": "toll",
+    "pos": "noun",
+    "definition": "the number of casualties or injuries resulting from an event",
+    "thai": "ยอดความสูญเสียหรือยอดผู้เสียชีวิต",
+    "collocations": [],
+    "example": "The tragedy has drawn sharp criticism from the international community as the death __toll__ shocked observers."
+   },
+   {
+    "word": "dispatched",
+    "pos": "verb",
+    "definition": "sent off to a destination or for a purpose",
+    "thai": "ส่งไปปฏิบัติหน้าที่",
+    "collocations": [],
+    "example": "Israeli soldiers were __dispatched__ to provide medical aid on the scene and assist in transporting the wounded personnel to hospitals in Israel."
+   },
+   {
+    "word": "mandate",
+    "pos": "noun",
+    "definition": "an official order, instruction, or authority to carry out a policy",
+    "thai": "อาณัติ, อำนาจที่ได้รับมอบหมาย",
+    "collocations": [],
+    "example": "The United Nations Disengagement Observer Force was established in 1974 with a strict peacekeeping __mandate__ to monitor the **buffer zone** between Syria and the occupied Golan Heights."
+   },
+   {
+    "word": "surpass",
+    "pos": "verb",
+    "definition": "to exceed or become greater than in amount, degree, or quality",
+    "thai": "แซงหน้า, เกินกว่า",
+    "collocations": [],
+    "example": "The conglomerate reduced its heavy reliance on state bidding, which once generated most of its income, to build a more balanced business model that can __surpass__ past earnings benchmarks."
+   }
+  ],
+  "activity": {
+   "instructions": "Choose the word (a, b, or c) that is closest in meaning to the bold word in each sentence.",
+   "items": [
+    "The two coalition partners held **divergent** opinions on how to handle the sudden fiscal deficit. (a) opposing (b) similar (c) hidden",
+    "After the board rejected his budget proposal, the director formally submitted his letter of **resignation**. (a) complaint (b) promotion (c) departure",
+    "The sales team celebrated record revenues after meeting their targets for six **consecutive** quarters. (a) successful (b) sequential (c) uncertain",
+    "Government procurement contracts will face fierce public **scrutiny** following allegations of inflated costs. (a) inspection (b) assistance (c) indifference",
+    "The firm's long-term goal is to achieve **sustainable** development without taking on excessive debt. (a) temporary (b) viable (c) extreme",
+    "Due to high export demand, domestic vehicle sales are expected to **surpass** last year's record numbers. (a) reduce (b) match (c) exceed"
+   ],
+   "answers": [
+    "(a) opposing",
+    "(c) departure",
+    "(b) sequential",
+    "(a) inspection",
+    "(b) viable",
+    "(c) exceed"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "UN peacekeepers were stationed along the border to monitor the buffer zone in southern Syria.",
+    "corrected": "UN peacekeepers were stationed along the border to monitor the buffer zone in southern Syria.",
+    "reason": "Correct baseline sentence requires fixing an error: Peacekeepers were dispatched at the site to protect civilians."
+   },
+   {
+    "sentence": "Medical supplies were dispatched at the remote clinic immediately after the artillery strike.",
+    "corrected": "Medical supplies were dispatched to the remote clinic immediately after the artillery strike.",
+    "reason": "The verb 'dispatch' takes the preposition 'to', not 'at'."
+   },
+   {
+    "sentence": "The tragic shelling caused the casualty toll to rise rapidly during yesterday night.",
+    "corrected": "The tragic shelling caused the casualty toll to rise rapidly yesterday night.",
+    "reason": "Temporal expressions like 'yesterday night' or 'last night' do not take the preposition 'during'."
+   },
+   {
+    "sentence": "Peacekeepers carry out their duties under an official mandate granted with the Security Council.",
+    "corrected": "Peacekeepers carry out their duties under an official mandate granted by the Security Council.",
+    "reason": "Passive agents are introduced by 'by', not 'with'."
+   },
+   {
+    "sentence": "Employees who dislike the pension revision may opt out the programme before December.",
+    "corrected": "Employees who dislike the pension revision may opt out of the programme before December.",
+    "reason": "The phrasal verb requires the preposition 'of' when taking an object."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Telling time and counting accurately are essential skills for scheduling meetings or navigating travel in German-speaking countries. Mastering a few everyday terms ensures you are always punctual.",
+   "phrases": [
+    {
+     "phrase": "Wie viel Uhr ist es?",
+     "pronunciation": "vee feel oor ist ess",
+     "meaning": "What time is it?"
+    },
+    {
+     "phrase": "Pünktlich sein",
+     "pronunciation": "pewnkt-likh zyne",
+     "meaning": "To be on time / punctual"
+    },
+    {
+     "phrase": "Um wie viel Uhr?",
+     "pronunciation": "oom vee feel oor",
+     "meaning": "At what time?"
+    }
+   ],
+   "root": {
+    "root": "zeit",
+    "meaning": "time",
+    "english_words": "tide, tidy",
+    "note": "The Proto-Germanic root relating to divisions of time evolved into German 'Zeit' and influenced English words tied to hours and seasons."
+   },
+   "borrowed": {
+    "word": "glitch",
+    "note": "Likely derived from the Yiddish and German word 'glitschen' meaning to slip or slide, now used worldwide for sudden minor malfunctions."
+   },
+   "curious": {
+    "word": "Dreikäsehoch",
+    "pronunciation": "dry-kay-ze-hohk",
+    "meaning": "A small child, literally 'three cheeses high'",
+    "note": "A humorous and affectionate German expression used to describe a pint-sized child whose height equals roughly three stacked rounds of cheese."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 321,
+  "world_1": 125,
+  "world_2": 84,
+  "thailand_1": 106,
+  "thailand_2": 90,
+  "feature": 224,
+  "real_english": 187,
+  "language_lab": 210,
+  "other_language": 139,
+  "word_bank": 528,
+  "total": 2213
+ },
+ "notes": [
+  "★ words repeated within 30 days: divergent, consecutive, scrutiny",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 321 words (target 470–510)",
+  "world_1: 125 words (target 140–160)",
+  "world_2: 84 words (target 140–160)",
+  "thailand_1: 106 words (target 140–160)",
+  "thailand_2: 90 words (target 140–160)",
+  "feature: 224 words (target 310–370)",
+  "real_english: 187 words (target 260–320)",
+  "whole issue: 2213 words (target 2300–2700)",
+  "sentences over 35 words: cover.paragraphs[1] (42 words)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok",
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: ok"
+ ],
+ "fallback_used": false
+}
