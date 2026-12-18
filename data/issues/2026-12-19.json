@@ -1,0 +1,906 @@
+{
+ "plan": {
+  "date": "2026-12-19",
+  "date_long": "Saturday, 19 December 2026",
+  "weekday": "Sat",
+  "issue_no": 51,
+  "language": "French",
+  "phrase_theme": "numbers & time",
+  "feature": "Cultures / Digital Life",
+  "opinion": "two_takes",
+  "setting": "",
+  "activity": "Odd one out",
+  "trap": "Word order & questions",
+  "avoid_star_words": [
+   "accessible",
+   "accountability",
+   "align",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "arduous",
+   "arsenal",
+   "assessment",
+   "austere",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "breaching",
+   "break the ice",
+   "broader",
+   "buffer zone",
+   "cascades",
+   "catalyst",
+   "catastrophe",
+   "circumvent",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "commence",
+   "communal",
+   "compensate",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "conducive",
+   "consecutive",
+   "containment",
+   "contamination",
+   "contentious",
+   "contingency",
+   "counterpart",
+   "culmination",
+   "curation",
+   "curb",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "deliberate",
+   "deploy",
+   "deposed",
+   "deprivation",
+   "desecration",
+   "detonate",
+   "digital footprints",
+   "dilapidated",
+   "discrepancy",
+   "dislodge",
+   "disparity",
+   "dispatched",
+   "disproportionate",
+   "dispute",
+   "divergent",
+   "divert",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "encroached",
+   "enriching",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "evade",
+   "expedite",
+   "extradition",
+   "fall behind",
+   "fallout",
+   "foster",
+   "fragility",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "immersive",
+   "impasse",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "incentives",
+   "indictment",
+   "informant",
+   "infringes",
+   "ingested",
+   "insurgency",
+   "intensified",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "intrusive",
+   "leverage",
+   "literacy",
+   "lucrative",
+   "malnourished",
+   "mandate",
+   "measured",
+   "mitigate",
+   "navigate",
+   "opt for",
+   "opt out",
+   "ousting",
+   "overwhelming",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "proactive",
+   "prominent",
+   "reassure",
+   "rebalancing",
+   "rebuke",
+   "recurrent",
+   "rehabilitation",
+   "relieve",
+   "relinquish",
+   "replenish",
+   "reprimanded",
+   "resignation",
+   "resilience",
+   "retaliate",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scrutiny",
+   "sedentary",
+   "settlement",
+   "shattered",
+   "shortfall",
+   "skeptical",
+   "sluggish",
+   "solidarity",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "standoff",
+   "stellar",
+   "stifling",
+   "stipulation",
+   "straying",
+   "streamline",
+   "strenuous",
+   "substance",
+   "surpass",
+   "suspended",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "tangible",
+   "tensions",
+   "toll",
+   "transformative",
+   "turnaround",
+   "unanimous",
+   "unauthorized",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unplug",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrelenting",
+   "unrest",
+   "unsolicited",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "volatile"
+  ],
+  "review_pool": [
+   {
+    "word": "rebuke",
+    "taught_date": "2026-12-18",
+    "days_ago": 1
+   },
+   {
+    "word": "unanimous",
+    "taught_date": "2026-12-18",
+    "days_ago": 1
+   },
+   {
+    "word": "allegations",
+    "taught_date": "2026-12-18",
+    "days_ago": 1
+   },
+   {
+    "word": "deprivation",
+    "taught_date": "2026-12-18",
+    "days_ago": 1
+   },
+   {
+    "word": "insurgency",
+    "taught_date": "2026-12-18",
+    "days_ago": 1
+   },
+   {
+    "word": "fragility",
+    "taught_date": "2026-12-18",
+    "days_ago": 1
+   },
+   {
+    "word": "communal",
+    "taught_date": "2026-12-18",
+    "days_ago": 1
+   },
+   {
+    "word": "toll",
+    "taught_date": "2026-12-16",
+    "days_ago": 3
+   },
+   {
+    "word": "stifling",
+    "taught_date": "2026-12-16",
+    "days_ago": 3
+   },
+   {
+    "word": "scrutiny",
+    "taught_date": "2026-12-16",
+    "days_ago": 3
+   },
+   {
+    "word": "unrelenting",
+    "taught_date": "2026-12-16",
+    "days_ago": 3
+   },
+   {
+    "word": "cascades",
+    "taught_date": "2026-12-16",
+    "days_ago": 3
+   },
+   {
+    "word": "lucrative",
+    "taught_date": "2026-12-16",
+    "days_ago": 3
+   },
+   {
+    "word": "enriching",
+    "taught_date": "2026-12-16",
+    "days_ago": 3
+   },
+   {
+    "word": "shattered",
+    "taught_date": "2026-12-12",
+    "days_ago": 7
+   },
+   {
+    "word": "containment",
+    "taught_date": "2026-12-12",
+    "days_ago": 7
+   },
+   {
+    "word": "compromised",
+    "taught_date": "2026-12-12",
+    "days_ago": 7
+   },
+   {
+    "word": "strenuous",
+    "taught_date": "2026-12-12",
+    "days_ago": 7
+   },
+   {
+    "word": "malnourished",
+    "taught_date": "2026-12-12",
+    "days_ago": 7
+   },
+   {
+    "word": "intrusive",
+    "taught_date": "2026-12-12",
+    "days_ago": 7
+   },
+   {
+    "word": "unplug",
+    "taught_date": "2026-12-12",
+    "days_ago": 7
+   },
+   {
+    "word": "overwhelming",
+    "taught_date": "2026-12-12",
+    "days_ago": 7
+   },
+   {
+    "word": "contentious",
+    "taught_date": "2026-11-28",
+    "days_ago": 21
+   },
+   {
+    "word": "infringes",
+    "taught_date": "2026-11-28",
+    "days_ago": 21
+   },
+   {
+    "word": "uphold",
+    "taught_date": "2026-11-28",
+    "days_ago": 21
+   },
+   {
+    "word": "preliminary",
+    "taught_date": "2026-11-28",
+    "days_ago": 21
+   },
+   {
+    "word": "turnaround",
+    "taught_date": "2026-11-28",
+    "days_ago": 21
+   },
+   {
+    "word": "intervention",
+    "taught_date": "2026-11-28",
+    "days_ago": 21
+   },
+   {
+    "word": "cognitive",
+    "taught_date": "2026-11-28",
+    "days_ago": 21
+   },
+   {
+    "word": "frown upon",
+    "taught_date": "2026-11-28",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Direct Translation: 'Take a Walk' vs. 'Walk Play'",
+   "Plural Form for Domestic Waste and Equipment",
+   "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'",
+   "Question Word Order: Putting Auxiliary Verbs in the Right Place"
+  ],
+  "recent_opinions": [
+   "Declining an Extra Beverage at a Networking Reception",
+   "Should households switch to renewable energy providers even if monthly bills increase slightly?",
+   "Intervening to Keep a Virtual Meeting on Schedule",
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable",
+   "Should urban professionals practice a strict digital detox by disconnecting from personal social media every weekend?"
+  ],
+  "recent_features": [
+   "Exploring Global Flavors: A Working Professional's Guide to Culinary Etiquette",
+   "Creating Sustainable Eco-Friendly Habits at Home",
+   "Mastering the Art of Constructive Gallery Visits",
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals",
+   "The Silent Shift: Rethinking Our Always-On Culture in a Hyper-Connected Era"
+  ],
+  "recent_language_notes": [
+   "sentire (Latin)",
+   "chagrin",
+   "cafard",
+   "nubes",
+   "avalanche",
+   "grisaille",
+   "travail",
+   "bureau",
+   "métro-boulot-dodo",
+   "hospes (Latin)",
+   "concierge",
+   "pied-à-terre",
+   "tourner (Latin: tornare)",
+   "cul-de-sac",
+   "boussole",
+   "voie",
+   "route",
+   "dépaysement",
+   "vente (Latin: vendere)",
+   "boutique",
+   "lèche-vitrine",
+   "goût (Latin: gustus)",
+   "menu",
+   "terroir",
+   "café",
+   "croissant",
+   "flâner",
+   "parler",
+   "tête-à-tête",
+   "retrouvailles"
+  ],
+  "recent_news_titles": [
+   "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+   "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+   "The EU fines TikTok $2 billion over its 'addictive' design",
+   "Govt eyes peace in deep South",
+   "SET extends Uptick Rule to June 2027 to curb short-selling pressure",
+   "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "Outrage after Israeli strike on UN facility in Syria kills four",
+   "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "Cuba frees 700 prisoners as Trump turns up pressure",
+   "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+   "Loxley shifts focus to profitability",
+   "Prachachat in turmoil after govt exit",
+   "India coal mine blast death toll rises to 18",
+   "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+   "Trump-hosted G20 summit wraps up",
+   "Diplomacy and Trump branding collide at G20 summit",
+   "US: ICE agent who killed Alex Pretti charged with murder",
+   "Australia’s Woolworths suspends online shopping after hack",
+   "Thai mercenary killed, lured abroad to die for Russia"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "BBC News",
+   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "Al Jazeera",
+   "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+   "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "The Guardian",
+   "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+   "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "DW",
+   "title": "Canada Supreme Court rules random traffic stops 'racial profiling'",
+   "url": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Bangkok Post",
+   "title": "RTA clarifies threat to sue party-list MP",
+   "url": "https://www.bangkokpost.com/thailand/general/3374965/rta-clarifies-threat-to-sue-partylist-mp",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post Business",
+   "title": "Huge backlog remains as telecom regulator’s meeting aborted",
+   "url": "https://www.bangkokpost.com/business/general/3374715/huge-backlog-remains-as-telecom-regulators-meeting-aborted",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "culpability",
+   "unprecedented",
+   "discretion",
+   "allegations",
+   "backlog",
+   "ubiquitous",
+   "frictionless",
+   "counterproductive"
+  ],
+  "recycled_words": [
+   "scrutiny",
+   "uphold",
+   "compromised",
+   "intrusive"
+  ],
+  "cover": {
+   "headline": "Luigi Mangione Given Over 35 Years for Killing US Healthcare Executive",
+   "paragraphs": [
+    "Luigi Mangione has been sentenced to more than 35 years in federal prison for the fatal shooting of Brian Thompson, the chief executive officer of UnitedHealthcare. The ruling, delivered in a New York courtroom by US District Judge Margaret Garnett, concludes a major federal chapter in a saga that ignited heated conversations across the United States regarding the nation's commercial medical insurance industry.",
+    "Mangione, aged 28, received a sentence of 35 years and four months, accompanied by five years of supervised release and compulsory mental health care. Federal prosecutors had strongly demanded life imprisonment, describing the Midtown Manhattan murder as an act of ideological violence designed to terrorize the public. In contrast, legal defenders requested a 25-year term, presenting medical records to explain his state of profound personal crisis.",
+    "During the sentencing proceeding, Mangione acknowledged full personal **culpability** for the crime. Addressing the court, he offered an apology to Thompson’s relatives and dismissed any public lionization of his actions, stating plainly that there was no one to blame but himself. He acknowledged that he possessed good health insurance coverage, yet he targeted the corporate leader due to the massive scale and reach of the enterprise.",
+    "The courtroom heard moving testimony regarding the deep personal loss suffered by the victim's household. Paulette Thompson, the victim's widow, presented family video footage and spoke of the persistent harassment and sorrow her children had to __uphold__ their dignity against in the wake of relentless public attention. Relatives voiced devastating grief, arguing that the defendant had completely disregarded Thompson's basic humanity.",
+    "Defense attorneys highlighted that Mangione had suffered excruciating, constant physical pain originating from a spinal disorder that worsened following an athletic injury, which led to numbness after surgical procedures. While Judge Garnett observed that Mangione was an intelligent person who experienced intense suffering, she concluded that he had carried out an act of severe moral wrongdoing that warranted an **unprecedented** measure of accountability under federal sentencing guidelines.",
+    "The legal repercussions for Mangione remain far from complete. He still confronts separate state-level counts in New York, which encompass murder, weapons offenses, and forgery. A state judge affirmed that those counts represent distinct legal issues, meaning Mangione must soon prepare for an additional criminal trial even as his federal imprisonment begins."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Ukrainian Drones Strike Rail Span on Crimean Kerch Bridge",
+    "paragraphs": [
+     "A Ukrainian drone strike hit the Kerch rail bridge connecting the annexed Crimean peninsula to Russia early Friday morning, according to Russian transport officials. Explosions were reported near the structure's primary support arch, causing train traffic across the 19-kilometer crossing to halt temporarily before operations were safely resumed.",
+     "The bridge remains a vital strategic artery and a prominent symbol of Moscow's authority over Crimea. Last month, a separate assault brought down part of the parallel roadway. Ukrainian military sources have long regarded the crossing as a crucial target, though Kyiv issued no formal claim of responsibility for this latest drone incident.",
+     "While railway services restarted within hours, analysts believe the strike indicates regional air defenses may be __compromised__ under continuous pressure. Both nations are scheduled to observe temporary holiday truces brokered by international mediators in the coming weeks, despite ongoing fighting along the broader front."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Canadian Supreme Court Forbids Random Traffic Stops",
+    "paragraphs": [
+     "Canada's Supreme Court has determined that random police stops without reasonable cause constitute unlawful racial profiling. The decision invalidates provincial statutory provisions in Quebec that gave law enforcement officers total **discretion** to stop motorists on public roadways without detecting an actual traffic infraction.",
+     "The landmark ruling originated from a legal challenge mounted by Joseph-Christopher Luamba, a Black resident of Montreal who was stopped nearly a dozen times over 18 months without receiving any citations. The court stated that arbitrary powers enable conscious and subconscious biases, creating severe harm that outweighs any minor public safety gains.",
+     "The judgment overturns a previous legal precedent dating back to 1990. Legal specialists anticipate that provincial authorities across Canada must promptly amend local traffic codes, while police oversight bodies will establish stricter operational guidelines to prevent discriminatory vehicle stops."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Army Defends Decision to Pursue Legal Action Against MP",
+    "paragraphs": [
+     "The Royal Thai Army has detailed its rationale for weighing legal proceedings against Wasawat Rungpongpon, a party-list Member of Parliament. The dispute stems from **allegations** delivered during a parliamentary censure debate on December 7, where the lawmaker claimed Thai soldiers received orders to fire upon their own installations.",
+     "Major General Winthai Suvaree, the army spokesman, affirmed that the military respects the oversight duties of parliamentarians. However, the army asserts that the lawmaker circulated inaccurate details regarding military maneuvers and welfare during an earlier border dispute. Officials maintained that misleading statements severely injure the reputation of operational forces.",
+     "The military legal office has identified seven specific grounds for prospective court action. Rather than attempting to suppress legitimate democratic __scrutiny__, the army stated that judicial channels provide an orderly forum where verifiable evidence can be examined systematically by all concerned parties."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Telecom Commission Postpones Meeting Amid Severe Agenda Backlog",
+    "paragraphs": [
+     "The National Broadcasting and Telecommunications Commission, known locally as the NBTC, postponed a special gathering on Friday after failing to reach a legal quorum. The cancellation leaves a **backlog** of 117 urgent policy items pending formal review before the regulatory agency.",
+     "Acting chairman Air Marshal Thanapant Raicharoen explained that only three commissioners were present, as others were delayed by urgent family matters or prior domestic obligations. Meanwhile, the formal chairman, Dr. Sarana Boonbaichaiyapruck, continues his legal contest over an official disqualification decision concerning alleged outside employment.",
+     "The postponed matters include crucial spectrum valuation plans for future public auctions and operational guidelines for a planned national media streaming service. The commission has rescheduled its formal assembly for late December to address the pending regulatory decisions."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "The Silent Friction: Reclaiming Focus in an Era of Digital Hyper-Connection",
+   "paragraphs": [
+    "Modern working culture assumes that perpetual connectivity is the gold standard of professional effectiveness. Our daily routines are filled with **ubiquitous** notifications, shared calendars, and group communication platforms. While these systems promise immediate coordination, they also introduce a quiet mental strain. Modern professionals frequently find their working hours splintered into tiny intervals, making sustained concentration nearly impossible.",
+    "Much of this pressure stems from the pursuit of **frictionless** collaboration. When asking a question requires only a brief tap on a screen, team members naturally dispatch queries instantly rather than consolidating thoughts. Over time, this constant flow of minor interactions creates an environment of perpetual reaction. Workers spend immense mental energy shifting attention between operational dashboards and conversational channels, sacrificing deep strategic thinking.",
+    "The cultural expectation of the immediate reply often feels __intrusive__, blurring the line between active collaboration and personal availability. When workers believe every ping warrants instant attention, they operate in an enduring state of mild alertness. Research into cognitive workflow shows that rebuilding full focus after a minor interruption takes considerable time, meaning that a dozens-of-messages morning can leave an employee mentally exhausted before noon.",
+    "Reclaiming daily clarity does not require returning to analog notebooks or abandoning modern software. Instead, forward-looking workplaces are introducing structured communication agreements. Teams define specific quiet windows dedicated exclusively to individual problem-solving, during which non-emergency alerts remain silenced. Furthermore, setting expectations that standard messages require replies within hours rather than minutes immediately eases collective pressure.",
+    "By deliberately cultivating these digital boundaries, organizations protect employee well-being while elevating output quality. Genuine productivity is never measured by the speed of a chat notification, but by the depth, thoughtfulness, and lasting value of the work delivered."
+   ],
+   "source_ids": []
+  },
+  "two_takes": {
+   "question": "Should professional teams ban internal work messaging outside standard office hours?",
+   "view_a": {
+    "title": "Protecting Personal Recovery",
+    "text": "Organizations must introduce strict cut-off times for internal communications. While modern tools offer tremendous flexibility, the pressure to read after-hours alerts damages mental recuperation. **Admittedly**, brief evening check-ins might appear harmless to managers, but they keep employees perpetually tethered to their desks. To argue that adults can simply mute their devices ignores established office power dynamics. Establishing firm temporal boundaries prevents burnout, preserves household tranquility, and guarantees that staff return each morning with genuine vitality. Respecting personal boundaries ultimately strengthens long-term enterprise sustainability."
+   },
+   "view_b": {
+    "title": "Preserving Autonomy and Adaptability",
+    "text": "Outright communication bans represent a blunt solution to a nuanced management issue. Complete prohibitions are often **counterproductive** in flexible workplaces. **Granted**, chronic evening interruptions create friction, but blanket curfews needlessly penalize colleagues who prefer adjusting their hours around family obligations. **On the other hand**, teams function far better when leaders establish mutual guidelines regarding response urgency rather than imposing rigid server blackouts. Trusting adults to govern their workflows produces better morale than top-down communication restrictions."
+   },
+   "phrases": [
+    {
+     "phrase": "Admittedly",
+     "function": "concession"
+    },
+    {
+     "phrase": "Granted",
+     "function": "concession"
+    },
+    {
+     "phrase": "On the other hand",
+     "function": "contrast"
+    }
+   ]
+  },
+  "trap": {
+   "title": "Indirect Questions: Word Order After Question Words",
+   "wrong": "Could you tell me what is the meeting time tomorrow?",
+   "right": "Could you tell me what the meeting time is tomorrow?",
+   "explanation": "Thai speakers often invert the subject and verb in embedded clauses because Thai grammar allows direct phrasing like 'บอกได้ไหมว่าเวลากี่โมง' without changing structural patterns. In English, when an inquiry begins with an introductory phrase such as 'Could you tell me', the following clause ceases to be a direct question and must use standard statement word order (subject before verb)."
+  },
+  "word_bank": [
+   {
+    "word": "culpability",
+    "pos": "noun",
+    "definition": "responsibility for a fault, crime, or wrong act",
+    "thai": "ความรับผิดชอบต่อความผิด",
+    "collocations": [
+     "admit culpability",
+     "establish culpability",
+     "diminished culpability"
+    ],
+    "example": "During the sentencing proceeding, Mangione acknowledged full personal **culpability** for the crime."
+   },
+   {
+    "word": "unprecedented",
+    "pos": "adjective",
+    "definition": "never having happened or existed before",
+    "thai": "ที่ไม่เคยเกิดขึ้นมาก่อน",
+    "collocations": [
+     "unprecedented scale",
+     "unprecedented challenge",
+     "unprecedented move"
+    ],
+    "example": "While Judge Garnett observed that Mangione was an intelligent person who experienced intense suffering, she concluded that he had carried out an act of severe moral wrongdoing that warranted an **unprecedented** measure of accountability under federal sentencing guidelines."
+   },
+   {
+    "word": "discretion",
+    "pos": "noun",
+    "definition": "the freedom or power to make decisions according to one's own judgment",
+    "thai": "ดุลยพินิจ",
+    "collocations": [
+     "exercise discretion",
+     "sole discretion",
+     "wide discretion"
+    ],
+    "example": "The decision invalidates provincial statutory provisions in Quebec that gave law enforcement officers total **discretion** to stop motorists on public roadways without detecting an actual traffic infraction."
+   },
+   {
+    "word": "allegations",
+    "pos": "noun",
+    "definition": "claims that someone has done something illegal or wrong, made without proof",
+    "thai": "ข้อกล่าวหา",
+    "collocations": [
+     "deny allegations",
+     "face allegations",
+     "unfounded allegations"
+    ],
+    "example": "The dispute stems from **allegations** delivered during a parliamentary censure debate on December 7, where the lawmaker claimed Thai soldiers received orders to fire upon their own installations."
+   },
+   {
+    "word": "backlog",
+    "pos": "noun",
+    "definition": "a large accumulation of unfinished tasks, orders, or work that must be done",
+    "thai": "งานคั่งค้าง",
+    "collocations": [
+     "clear a backlog",
+     "growing backlog",
+     "severe backlog"
+    ],
+    "example": "The cancellation leaves a **backlog** of 117 urgent policy items pending formal review before the regulatory agency."
+   },
+   {
+    "word": "ubiquitous",
+    "pos": "adjective",
+    "definition": "present, appearing, or found everywhere",
+    "thai": "แพร่หลายไปทั่ว",
+    "collocations": [
+     "ubiquitous presence",
+     "ubiquitous smartphones",
+     "ubiquitous influence"
+    ],
+    "example": "Our daily routines are filled with **ubiquitous** notifications, shared calendars, and group communication platforms."
+   },
+   {
+    "word": "frictionless",
+    "pos": "adjective",
+    "definition": "happening very smoothly without problems, delay, or effort",
+    "thai": "ราบรื่นไร้อุปสรรค",
+    "collocations": [
+     "frictionless experience",
+     "frictionless sharing",
+     "frictionless payment"
+    ],
+    "example": "Much of this pressure stems from the pursuit of **frictionless** collaboration."
+   },
+   {
+    "word": "counterproductive",
+    "pos": "adjective",
+    "definition": "having the opposite result to the one that was intended",
+    "thai": "ให้ผลตรงกันข้ามกับที่ต้องการ",
+    "collocations": [
+     "prove counterproductive",
+     "highly counterproductive",
+     "counterproductive effect"
+    ],
+    "example": "Complete prohibitions are often **counterproductive** in flexible workplaces."
+   },
+   {
+    "word": "scrutiny",
+    "pos": "noun",
+    "definition": "careful and thorough examination or inspection",
+    "thai": "การตรวจสอบอย่างละเอียดถี่ถ้วน",
+    "collocations": [],
+    "example": "Rather than attempting to suppress legitimate democratic __scrutiny__, the army stated that judicial channels provide an orderly forum where verifiable evidence can be examined systematically by all concerned parties."
+   },
+   {
+    "word": "uphold",
+    "pos": "verb",
+    "definition": "to support, maintain, or defend a principle, law, or standard",
+    "thai": "ผดุงไว้ ยึดมั่น",
+    "collocations": [],
+    "example": "Paulette Thompson, the victim's widow, presented family video footage and spoke of the persistent harassment and sorrow her children had to __uphold__ their dignity against in the wake of relentless public attention."
+   },
+   {
+    "word": "compromised",
+    "pos": "adjective",
+    "definition": "weakened, damaged, or made vulnerable to harm",
+    "thai": "ซึ่งถูกบั่นทอน ตกอยู่ในภาวะเสี่ยง",
+    "collocations": [],
+    "example": "While railway services restarted within hours, analysts believe the strike indicates regional air defenses may be __compromised__ under continuous pressure."
+   },
+   {
+    "word": "intrusive",
+    "pos": "adjective",
+    "definition": "causing disruption or annoyance by being unwelcome or invading privacy",
+    "thai": "ที่รบกวน ลุกล้ำ",
+    "collocations": [],
+    "example": "The cultural expectation of the immediate reply often feels __intrusive__, blurring the line between active collaboration and personal availability."
+   }
+  ],
+  "activity": {
+   "instructions": "For each item, identify the word that does NOT form a natural, common collocation with the target word. Check the answers for explanations.",
+   "items": [
+    "culpability — (a) admit  (b) share  (c) manufacture  (d) establish",
+    "discretion — (a) broad  (b) postal  (c) administrative  (d) parental",
+    "backlog — (a) clear  (b) tackle  (c) whisper  (d) reduce",
+    "ubiquitous — (a) screen  (b) gadget  (c) computing  (d) triangle",
+    "frictionless — (a) transaction  (b) integration  (c) surface  (d) jealousy",
+    "counterproductive — (a) measure  (b) outcome  (c) approach  (d) furniture"
+   ],
+   "answers": [
+    "(c) manufacture — We admit, share, or establish culpability, but we do not \"manufacture culpability.\"",
+    "(b) postal — We describe discretion as broad, administrative, or parental, but \"postal discretion\" is not a natural collocation.",
+    "(c) whisper — Teams clear, tackle, or reduce a backlog of pending work, but \"whisper\" does not collocate with backlog.",
+    "(d) triangle — Ubiquitous describes things found everywhere like screens, gadgets, or computing, not arbitrary geometric shapes like \"ubiquitous triangle.\"",
+    "(d) jealousy — Frictionless describes seamless processes like transactions, software integration, or smooth surfaces, not abstract emotions like jealousy.",
+    "(d) furniture — Counterproductive qualifies actions, measures, outcomes, or approaches that backfire, but not physical objects like furniture."
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "The defense lawyer argued that his client showed no culpability in the incident and demanded an immediate dismiss.",
+    "corrected": "The defense lawyer argued that his client showed no culpability in the incident and demanded an immediate dismissal.",
+    "reason": "Word form error: the noun \"dismissal\" is needed after the adjective \"immediate.\""
+   },
+   {
+    "sentence": "The ministry faced an unprecedented crisis after several confidential files were leaked on internet.",
+    "corrected": "The ministry faced an unprecedented crisis after several confidential files were leaked on the internet.",
+    "reason": "Definite article error: use \"the internet\" instead of \"internet.\""
+   },
+   {
+    "sentence": "Investigators are looking into serious allegations on bribery involving regional procurement directors.",
+    "corrected": "Investigators are looking into serious allegations of bribery involving regional procurement directors.",
+    "reason": "Preposition error: the noun \"allegations\" takes the preposition \"of,\" not \"on.\""
+   },
+   {
+    "sentence": "Working during sick leave is counterproductive because employees take longer to recover their health.",
+    "corrected": "Working during sick leave is counterproductive because employees take longer to recover.",
+    "reason": "Collocation error: \"recover\" does not take \"health\" as a direct object here; say \"recover\" or \"recover their strength.\""
+   },
+   {
+    "sentence": "Public officials must use their discretion careful whenever public funds are allocated.",
+    "corrected": "Public officials must use their discretion carefully whenever public funds are allocated.",
+    "reason": "Adverb error: the verb phrase \"use their discretion\" must be modified by the adverb \"carefully.\""
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Telling time and keeping track of numbers are core parts of everyday conversation and appointments in French.",
+   "phrases": [
+    {
+     "phrase": "Quelle heure est-il ?",
+     "pronunciation": "kel ur ay-teel",
+     "meaning": "What time is it?"
+    },
+    {
+     "phrase": "À tout à l'heure !",
+     "pronunciation": "ah too tah lur",
+     "meaning": "See you later today!"
+    },
+    {
+     "phrase": "Il est midi et demi.",
+     "pronunciation": "eel ay mee-dee ay duh-mee",
+     "meaning": "It is half past twelve (midday)."
+    }
+   ],
+   "root": {
+    "root": "heure (Latin: hora)",
+    "meaning": "hour or season",
+    "english_words": "hour, horoscope, hourly",
+    "note": "French retains \"heure\" to mean both a standard clock hour and the concept of time itself."
+   },
+   "borrowed": {
+    "word": "rendez-vous",
+    "note": "Originally a French military command meaning \"present yourselves,\" it now refers to any planned meeting or appointment."
+   },
+   "curious": {
+    "word": "quinzaine",
+    "pronunciation": "kan-zen",
+    "meaning": "a period of roughly two weeks or fifteen days",
+    "note": "French speakers use this convenient single word to schedule fortnightly pay cycles, holidays, or business reviews."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 375,
+  "world_1": 145,
+  "world_2": 134,
+  "thailand_1": 139,
+  "thailand_2": 124,
+  "feature": 279,
+  "real_english": 270,
+  "language_lab": 153,
+  "other_language": 127,
+  "word_bank": 450,
+  "total": 2508
+ },
+ "notes": [
+  "★ words repeated within 30 days: allegations",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 375 words (target 470–510)",
+  "thailand_2: 124 words (target 140–160)",
+  "sentences over 35 words: cover.paragraphs[0] (37 words); cover.paragraphs[4] (38 words); word_bank[1].example (38 words)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: ok"
+ ],
+ "fallback_used": false
+}
