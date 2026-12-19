@@ -1,0 +1,918 @@
+{
+ "plan": {
+  "date": "2026-12-20",
+  "date_long": "Sunday, 20 December 2026",
+  "weekday": "Sun",
+  "issue_no": 52,
+  "language": "Italian",
+  "phrase_theme": "numbers & time",
+  "feature": "Business / Money",
+  "opinion": "say_it_better",
+  "setting": "services & customers",
+  "activity": "Context clue challenge",
+  "trap": "Confusing word pairs (e.g. bored/boring)",
+  "avoid_star_words": [
+   "accessible",
+   "accountability",
+   "align",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "arduous",
+   "assessment",
+   "austere",
+   "backlog",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "breaching",
+   "break the ice",
+   "broader",
+   "buffer zone",
+   "cascades",
+   "catalyst",
+   "catastrophe",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "commence",
+   "communal",
+   "compensate",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "consecutive",
+   "containment",
+   "contamination",
+   "contentious",
+   "contingency",
+   "counterproductive",
+   "culmination",
+   "culpability",
+   "curation",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "deliberate",
+   "deploy",
+   "deposed",
+   "deprivation",
+   "desecration",
+   "detonate",
+   "digital footprints",
+   "dilapidated",
+   "discrepancy",
+   "discretion",
+   "disparity",
+   "dispatched",
+   "disproportionate",
+   "dispute",
+   "divergent",
+   "divert",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "encroached",
+   "enriching",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "evade",
+   "expedite",
+   "extradition",
+   "fall behind",
+   "fallout",
+   "foster",
+   "fragility",
+   "frictionless",
+   "frown upon",
+   "fugitive",
+   "gracefully",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "immersive",
+   "impasse",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "incentives",
+   "indictment",
+   "informant",
+   "infringes",
+   "ingested",
+   "insurgency",
+   "intensified",
+   "intermediary",
+   "intervention",
+   "interventions",
+   "intrusive",
+   "leverage",
+   "literacy",
+   "lucrative",
+   "malnourished",
+   "mandate",
+   "measured",
+   "mitigate",
+   "navigate",
+   "opt for",
+   "opt out",
+   "ousting",
+   "overwhelming",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "proactive",
+   "prominent",
+   "reassure",
+   "rebalancing",
+   "rebuke",
+   "recurrent",
+   "rehabilitation",
+   "relieve",
+   "relinquish",
+   "replenish",
+   "reprimanded",
+   "resignation",
+   "resilience",
+   "retaliate",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scrutiny",
+   "sedentary",
+   "shattered",
+   "shortfall",
+   "skeptical",
+   "sluggish",
+   "stagnant",
+   "stain",
+   "stalemate",
+   "standoff",
+   "stellar",
+   "stifling",
+   "stipulation",
+   "straying",
+   "streamline",
+   "strenuous",
+   "substance",
+   "surpass",
+   "suspended",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "tangible",
+   "tensions",
+   "toll",
+   "transformative",
+   "turnaround",
+   "ubiquitous",
+   "unanimous",
+   "unauthorized",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unplug",
+   "unprecedented",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrelenting",
+   "unrest",
+   "unsolicited",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "volatile"
+  ],
+  "review_pool": [
+   {
+    "word": "culpability",
+    "taught_date": "2026-12-19",
+    "days_ago": 1
+   },
+   {
+    "word": "unprecedented",
+    "taught_date": "2026-12-19",
+    "days_ago": 1
+   },
+   {
+    "word": "discretion",
+    "taught_date": "2026-12-19",
+    "days_ago": 1
+   },
+   {
+    "word": "allegations",
+    "taught_date": "2026-12-19",
+    "days_ago": 1
+   },
+   {
+    "word": "backlog",
+    "taught_date": "2026-12-19",
+    "days_ago": 1
+   },
+   {
+    "word": "ubiquitous",
+    "taught_date": "2026-12-19",
+    "days_ago": 1
+   },
+   {
+    "word": "frictionless",
+    "taught_date": "2026-12-19",
+    "days_ago": 1
+   },
+   {
+    "word": "counterproductive",
+    "taught_date": "2026-12-19",
+    "days_ago": 1
+   },
+   {
+    "word": "buffer zone",
+    "taught_date": "2026-12-17",
+    "days_ago": 3
+   },
+   {
+    "word": "divergent",
+    "taught_date": "2026-12-17",
+    "days_ago": 3
+   },
+   {
+    "word": "rebalancing",
+    "taught_date": "2026-12-17",
+    "days_ago": 3
+   },
+   {
+    "word": "sustainable",
+    "taught_date": "2026-12-17",
+    "days_ago": 3
+   },
+   {
+    "word": "opt out",
+    "taught_date": "2026-12-17",
+    "days_ago": 3
+   },
+   {
+    "word": "resignation",
+    "taught_date": "2026-12-17",
+    "days_ago": 3
+   },
+   {
+    "word": "consecutive",
+    "taught_date": "2026-12-17",
+    "days_ago": 3
+   },
+   {
+    "word": "scrutiny",
+    "taught_date": "2026-12-17",
+    "days_ago": 3
+   },
+   {
+    "word": "rehabilitation",
+    "taught_date": "2026-12-13",
+    "days_ago": 7
+   },
+   {
+    "word": "impasse",
+    "taught_date": "2026-12-13",
+    "days_ago": 7
+   },
+   {
+    "word": "austere",
+    "taught_date": "2026-12-13",
+    "days_ago": 7
+   },
+   {
+    "word": "substance",
+    "taught_date": "2026-12-13",
+    "days_ago": 7
+   },
+   {
+    "word": "bottleneck",
+    "taught_date": "2026-12-13",
+    "days_ago": 7
+   },
+   {
+    "word": "contingency",
+    "taught_date": "2026-12-13",
+    "days_ago": 7
+   },
+   {
+    "word": "opt for",
+    "taught_date": "2026-12-13",
+    "days_ago": 7
+   },
+   {
+    "word": "discrepancy",
+    "taught_date": "2026-12-13",
+    "days_ago": 7
+   },
+   {
+    "word": "precipitated",
+    "taught_date": "2026-11-29",
+    "days_ago": 21
+   },
+   {
+    "word": "stagnant",
+    "taught_date": "2026-11-29",
+    "days_ago": 21
+   },
+   {
+    "word": "unraveling",
+    "taught_date": "2026-11-29",
+    "days_ago": 21
+   },
+   {
+    "word": "precautionary",
+    "taught_date": "2026-11-29",
+    "days_ago": 21
+   },
+   {
+    "word": "recurrent",
+    "taught_date": "2026-11-29",
+    "days_ago": 21
+   },
+   {
+    "word": "disproportionate",
+    "taught_date": "2026-11-29",
+    "days_ago": 21
+   },
+   {
+    "word": "allocation",
+    "taught_date": "2026-11-29",
+    "days_ago": 21
+   },
+   {
+    "word": "pragmatic",
+    "taught_date": "2026-11-29",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Indirect Questions: Word Order After Question Words",
+   "Direct Translation: 'Take a Walk' vs. 'Walk Play'",
+   "Plural Form for Domestic Waste and Equipment",
+   "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns",
+   "Confusing 'Borrow' and 'Lend'"
+  ],
+  "recent_opinions": [
+   "Should professional teams ban internal work messaging outside standard office hours?",
+   "Declining an Extra Beverage at a Networking Reception",
+   "Should households switch to renewable energy providers even if monthly bills increase slightly?",
+   "Intervening to Keep a Virtual Meeting on Schedule",
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay",
+   "Informing a Dining Customer That a Menu Dish Is Unavailable"
+  ],
+  "recent_features": [
+   "The Silent Friction: Reclaiming Focus in an Era of Digital Hyper-Connection",
+   "Exploring Global Flavors: A Working Professional's Guide to Culinary Etiquette",
+   "Creating Sustainable Eco-Friendly Habits at Home",
+   "Mastering the Art of Constructive Gallery Visits",
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue",
+   "Rethinking Workplace Cash Flow: Practical Budgeting Systems for Modern Professionals"
+  ],
+  "recent_language_notes": [
+   "curare",
+   "influenza",
+   "colpo d'aria",
+   "anima",
+   "graffiti",
+   "magone",
+   "tempus",
+   "sirocco",
+   "chemtrail",
+   "planum",
+   "fiasco",
+   "apericena",
+   "labor",
+   "agenda",
+   "pendolare",
+   "hospes",
+   "reception",
+   "abbiocco",
+   "via",
+   "piazza",
+   "vicolo",
+   "ducere",
+   "gondola",
+   "struscio",
+   "merx",
+   "fresco",
+   "Mercatino",
+   "gustus",
+   "al dente",
+   "scarpetta",
+   "espresso",
+   "barista",
+   "pausa",
+   "parlare",
+   "cappuccino",
+   "magari"
+  ],
+  "recent_news_titles": [
+   "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "Luigi Mangione sentenced to more than 35 years after health exec killing",
+   "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+   "Canada Supreme Court rules random traffic stops 'racial profiling'",
+   "RTA clarifies threat to sue party-list MP",
+   "Huge backlog remains as telecom regulator’s meeting aborted",
+   "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+   "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+   "The EU fines TikTok $2 billion over its 'addictive' design",
+   "Govt eyes peace in deep South",
+   "SET extends Uptick Rule to June 2027 to curb short-selling pressure",
+   "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "Outrage after Israeli strike on UN facility in Syria kills four",
+   "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "Cuba frees 700 prisoners as Trump turns up pressure",
+   "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+   "Loxley shifts focus to profitability",
+   "Prachachat in turmoil after govt exit"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "The Guardian",
+   "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "Al Jazeera",
+   "title": "Three survivors rescued after US boat strike in Pacific",
+   "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "DW",
+   "title": "China 'Dune' premiere canceled amid rumored costume furor",
+   "url": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furor/a-80265577?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_1 (second source)",
+   "source": "BBC News",
+   "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "world_2",
+   "source": "BBC News",
+   "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_1",
+   "source": "Bangkok Post",
+   "title": "Thailand pushes for new Nong Khai-Laos railway bridge by 2030",
+   "url": "https://www.bangkokpost.com/thailand/general/3375534/thailand-pushes-for-new-nong-khailaos-railway-bridge-by-2030",
+   "thin": false
+  },
+  {
+   "id": "S7",
+   "role": "thailand_2",
+   "source": "Khaosod English",
+   "title": "Leatherback turtle nest with 126 eggs found on Phang Nga beach",
+   "url": "https://www.khaosodenglish.com/life/animal/2026/12/19/leatherback-turtle-nest-with-126-eggs-found-on-phang-nga-beach/",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "trafficked",
+   "prompted",
+   "tributary",
+   "enclosure",
+   "diversify",
+   "fluctuations",
+   "overdue",
+   "settle"
+  ],
+  "recycled_words": [
+   "scrutiny",
+   "precautionary",
+   "bottleneck",
+   "pragmatic"
+  ],
+  "cover": {
+   "headline": "Three Rescued in Pacific After US Military Strikes Alleged Drug Vessel",
+   "paragraphs": [
+    "Three survivors have been pulled from the eastern Pacific Ocean following a strike by the United States military on a small vessel suspected of involvement in the narcotics trade. United States Southern Command confirmed on Saturday that its Joint Task Force Western Hemisphere executed what it termed a kinetic strike against the low-profile craft. Officials stated that intelligence had confirmed the boat was operating along established smuggling routes. Following the strike on Friday, the military alerted search-and-rescue services.",
+    "The United States Coast Guard directed commercial traffic to assist, leading the merchant vessel Polar Chile to divert its route and locate the three individuals in the water. The survivors were reported to be in stable condition before being transferred onto the Coast Guard cutter Spencer. Authorities plan to coordinate with Colombia regarding their eventual transfer. A Colombian official, speaking anonymously because they lacked authorization to discuss the incident, noted that the action occurred in international waters and that the individuals were being brought to Colombia.",
+    "Video footage released by the military showed the vessel being struck by two blasts before disappearing beneath dark smoke. This Pacific strike follows closely behind an incident on Thursday in the Caribbean Sea where another boat strike killed three people. Official records indicate that at least 253 people have died from similar boat strikes since the current administration began targeting alleged traffickers in September 2025. The Pacific strike represents the fifth such military action conducted over the past three weeks.",
+    "The administration has defended these measures by asserting that the United States is engaged in armed conflict against international cartels. Donald Trump has claimed that destroying these vessels reduces illicit drug distribution and curtails fatal overdoses across American communities. However, officials have provided limited public evidence to back these claims. Analysts note that substantial portions of illicit drugs, especially fentanyl linked to domestic fatalities, are **trafficked** over land borders rather than maritime channels after being synthesized in Mexico from chemical precursors.",
+    "These maritime strikes have faced intense __scrutiny__ from legal scholars and lawmakers who argue the attacks may represent unlawful extrajudicial killings on open seas. Two legal challenges have already emerged against the administration. One lawsuit involves Ecuadorian fishermen who survived a previous strike, while another was filed by the relatives of two Trinidadian citizens killed in a separate naval assault. The ongoing military actions continue to raise complex questions regarding maritime sovereignty and international legal jurisdiction."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Beijing Premiere of Dune Film Canceled After Costume Remarks",
+    "paragraphs": [
+     "The Chinese premiere of Dune: Part Three has been abruptly canceled following controversy regarding comments made by the film's costume designer. Jacqueline West remarked in a recent interview that an outfit worn by Timothee Chalamet drew inspiration from the Dalai Lama, the exiled Tibetan leader.",
+     "The designer's comments **prompted** swift backlash from authorities in Beijing, who consider the spiritual leader a separatist figure. Distributor Legendary East issued an apology, emphasizing that the remarks represented personal artistic opinion rather than the film's official stance, while cinemas pulled advance screenings.",
+     "Director Denis Villeneuve had been scheduled to attend the promotional events. The distributor confirmed that it is actively communicating with Chinese officials to resolve the situation and arrange future release dates for local audiences."
+    ],
+    "source_ids": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "headline": "Chilean Regulators Order Copper Mine Suspension Following Acid Spill",
+    "paragraphs": [
+     "Chilean environmental regulators have ordered the Los Bronces copper mine to halt operations for ten days after acidic solutions leaked into a river **tributary**. The mine is majority-owned by Anglo American and sits east of Santiago.",
+     "The operator explained that sudden snowmelt overloaded holding reservoirs, leading to the spill. While the leak affected regional supply channels, water utilities confirmed that tap water remains safe for household consumption as supplies are sourced from unaffected locations.",
+     "Authorities introduced the temporary halt as a __precautionary__ measure while prosecutors opened a criminal investigation. Anglo American faces potential fines of up to 13.8 million dollars, alongside the possible revocation of operating permits as formal inquiries proceed."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Thailand and Laos Advance Plans for Cross-Border Rail Bridge",
+    "paragraphs": [
+     "Thailand is progressing with plans to build a new railway bridge between Nong Khai and Vientiane by 2030 to enhance regional commerce. Transport Minister Piphat Ratchakitprakarn commented on the plan after bilateral talks in Vientiane with the Lao public works and transport minister on Friday.",
+     "The proposed structure will accommodate both meter-gauge and standard-gauge trains. This dual capability addresses the limitations of the existing bridge, which is currently shared by both road vehicles and trains, effectively resolving a major transport __bottleneck__.",
+     "China agreed to the timeline at a trilateral meeting on December 11, while Laos confirmed its readiness to proceed. Thai officials also invited Lao firms to invest in a Nong Khai freight hub and container yard to reduce logistics costs and boost efficiency for goods moving from China via Laos into Thailand."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   },
+   {
+    "headline": "Endangered Leatherback Sea Turtle Nest Discovered in Phang Nga",
+    "paragraphs": [
+     "Officials in Phang Nga province discovered a leatherback sea turtle nest containing 126 eggs on Bo Dan Beach in Thai Mueang district. The site marks the third documented leatherback nest along the coast this season.",
+     "Coastal conservation officers excavated the location after local community leaders spotted wide tracks on the sand. Marine specialists determined that 86 eggs were viable and relocated them to a safer **enclosure** to protect them from high tides.",
+     "Wardens also built a protective bamboo fence to keep local predators away during the roughly 60-day incubation window. Wildlife authorities urged beachgoers to avoid nesting zones to help young hatchlings return safely to the ocean."
+    ],
+    "source_ids": [
+     "S7"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Smart Cash Flow Strategies for Growing Enterprises",
+   "paragraphs": [
+    "Managing business finances requires discipline, especially when market conditions change unpredictably. Many growing companies focus solely on increasing top-line revenue while neglecting daily cash liquidity. Without adequate reserves, even highly profitable businesses can encounter serious operational difficulties when unexpected expenses arise. Long-term commercial success depends on having enough ready capital to support routine commitments, including payroll obligations, supplier invoices, and facility rents.",
+    "A __pragmatic__ approach begins with careful cash flow forecasting. Leaders should monitor incoming payments alongside fixed operational costs on a weekly basis rather than waiting for month-end financial reports. This consistent discipline enables management to identify seasonal dips early and make informed spending decisions before capital constraints threaten core operations. Regular reviews also reveal recurring patterns in customer payment habits, allowing teams to plan for periods of lower cash receipts with greater accuracy.",
+    "It is equally crucial to **diversify** revenue streams across different client sectors. Relying heavily on one or two major contracts leaves any enterprise vulnerable to sudden supply shocks or payment cancellations. Broadening your customer portfolio spreads commercial risk and provides more predictable revenue patterns throughout the working year. When revenue is distributed across a wider client base, unexpected market **fluctuations** within a single industry will not disrupt your entire organizational framework.",
+    "In addition, small and medium enterprises must practice rigorous inventory management. Holding excessive stock locks up working capital that could otherwise support daily operations or cushion unforeseen emergencies. Organizations should review turnover rates continually and adopt lean purchasing schedules that align closely with genuine customer demand.",
+    "Finally, companies must establish clear payment terms to prevent late collections from draining reserves. Establishing transparent billing timelines and encouraging timely settlements will help protect operating capital, allowing the business to pursue strategic opportunities with confidence and security."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Requesting Payment for an Unpaid Invoice",
+   "situation": "An account manager contacts a corporate client regarding an invoice that is several weeks past its agreed due date.",
+   "formal": "We wish to bring to your attention that invoice 402 is now significantly **overdue**, and we would appreciate your assistance in processing this payment promptly.",
+   "neutral": "Our records show that the payment for invoice 402 is past due, so could you please confirm when you will be able to **settle** this balance?",
+   "casual": "Just checking in about invoice 402 since it is past the due date; let me know when you can send that through.",
+   "useful_phrases": [
+    "We wish to bring to your attention that the invoice is overdue.",
+    "Could you please confirm when you will be able to settle the balance?",
+    "Just checking in to ensure everything is straightforward with the bill."
+   ]
+  },
+  "trap": {
+   "title": "Bored vs. Boring",
+   "wrong": "The client felt very boring during the long service presentation.",
+   "right": "The client felt very bored during the long service presentation.",
+   "explanation": "Thai speakers often use '-ing' when describing how someone feels because 'boring' is mistakenly linked with feeling bored (รู้สึกเบื่อ). In English, '-ed' adjectives describe a person's emotional state, whereas '-ing' adjectives describe the person, thing, or situation that produces that feeling (น่าเบื่อ)."
+  },
+  "word_bank": [
+   {
+    "word": "trafficked",
+    "pos": "verb",
+    "definition": "transported or traded goods or people illegally",
+    "thai": "ลักลอบขนส่งอย่างผิดกฎหมาย",
+    "collocations": [
+     "heavily trafficked route",
+     "trafficked goods",
+     "human trafficking victims"
+    ],
+    "example": "Analysts note that substantial portions of illicit drugs, especially fentanyl linked to domestic fatalities, are **trafficked** over land borders rather than maritime channels after being synthesized in Mexico from chemical precursors."
+   },
+   {
+    "word": "prompted",
+    "pos": "verb",
+    "definition": "caused an action, feeling, or response to occur",
+    "thai": "กระตุ้นหรือก่อให้เกิด",
+    "collocations": [
+     "prompted widespread concern",
+     "prompted swift action",
+     "prompted an investigation"
+    ],
+    "example": "The designer's comments **prompted** swift backlash from authorities in Beijing, who consider the spiritual leader a separatist figure."
+   },
+   {
+    "word": "tributary",
+    "pos": "noun",
+    "definition": "a stream or smaller river that feeds into a larger one",
+    "thai": "ลำน้ำสาขา หรือแคว",
+    "collocations": [
+     "major tributary",
+     "polluted tributary",
+     "tributary river system"
+    ],
+    "example": "Chilean environmental regulators have ordered the Los Bronces copper mine to halt operations for ten days after acidic solutions leaked into a river **tributary**."
+   },
+   {
+    "word": "enclosure",
+    "pos": "noun",
+    "definition": "an area surrounded by a fence, wall, or barrier",
+    "thai": "บริเวณที่มีรั้วล้อมรอบ หรือคอกกัก",
+    "collocations": [
+     "protective enclosure",
+     "secure enclosure",
+     "fenced enclosure"
+    ],
+    "example": "Marine specialists determined that 86 eggs were viable and relocated them to a safer **enclosure** to protect them from high tides."
+   },
+   {
+    "word": "diversify",
+    "pos": "verb",
+    "definition": "to expand the variety of products, services, or investments",
+    "thai": "กระจายความเสี่ยง หรือสร้างความหลากหลาย",
+    "collocations": [
+     "diversify investment portfolios",
+     "diversify the economy",
+     "diversify product ranges"
+    ],
+    "example": "It is equally crucial to **diversify** revenue streams across different client sectors."
+   },
+   {
+    "word": "fluctuations",
+    "pos": "noun",
+    "definition": "irregular rises and falls in number, amount, or level",
+    "thai": "ความผันผวน หรือการขึ้นๆ ลงๆ",
+    "collocations": [
+     "wild currency fluctuations",
+     "sharp price fluctuations",
+     "seasonal fluctuations"
+    ],
+    "example": "When revenue is distributed across a wider client base, unexpected market **fluctuations** within a single industry will not disrupt your entire organizational framework."
+   },
+   {
+    "word": "overdue",
+    "pos": "adjective",
+    "definition": "unpaid, undone, or late past an agreed deadline",
+    "thai": "เลยกำหนดเวลา หรือค้างชำระ",
+    "collocations": [
+     "long overdue reform",
+     "severely overdue payment",
+     "overdue library book"
+    ],
+    "example": "We wish to bring to your attention that invoice 402 is now significantly **overdue**, and we would appreciate your assistance in processing this payment promptly."
+   },
+   {
+    "word": "settle",
+    "pos": "verb",
+    "definition": "to pay an outstanding bill, debt, or financial claim",
+    "thai": "ชำระหนี้ หรือตกลงสะสางบัญชี",
+    "collocations": [
+     "settle an outstanding debt",
+     "settle a dispute",
+     "settle the invoice"
+    ],
+    "example": "Establishing transparent billing timelines and encouraging timely settlements will help protect operating capital, allowing the business to pursue strategic opportunities with confidence and security."
+   },
+   {
+    "word": "scrutiny",
+    "pos": "noun",
+    "definition": "careful, thorough, and critical examination of something",
+    "thai": "การตรวจสอบอย่างละเอียดถี่ถ้วน",
+    "collocations": [],
+    "example": "These maritime strikes have faced intense __scrutiny__ from legal scholars and lawmakers who argue the attacks may represent unlawful extrajudicial killings on open seas."
+   },
+   {
+    "word": "precautionary",
+    "pos": "adjective",
+    "definition": "done ahead of time to guard against danger or harm",
+    "thai": "ที่ทำไว้เพื่อป้องกันล่วงหน้า",
+    "collocations": [],
+    "example": "Authorities introduced the temporary halt as a __precautionary__ measure while prosecutors opened a criminal investigation."
+   },
+   {
+    "word": "bottleneck",
+    "pos": "noun",
+    "definition": "a place or stage where progress slows or gets blocked",
+    "thai": "คอขวด หรือจุดที่เกิดความติดขัด",
+    "collocations": [],
+    "example": "This dual capability addresses the limitations of the existing bridge, which is currently shared by both road vehicles and trains, effectively resolving a major transport __bottleneck__."
+   },
+   {
+    "word": "pragmatic",
+    "pos": "adjective",
+    "definition": "dealing with matters realistically rather than following theory",
+    "thai": "ที่เน้นการปฏิบัติได้จริงตามสถานการณ์",
+    "collocations": [],
+    "example": "A __pragmatic__ approach begins with careful cash flow forecasting."
+   }
+  ],
+  "activity": {
+   "instructions": "Read each sentence carefully and infer the correct meaning of the bold word from the surrounding context.",
+   "items": [
+    "Customs agents intercepted boxes of rare orchids that criminals had illegally **trafficked** across regional boundaries. (a) cultivated carefully (b) smuggled illicitly (c) examined thoroughly",
+    "The unexpected server crash **prompted** management to launch a full technical review. (a) triggered (b) prevented (c) delayed",
+    "Biologists monitored industrial chemical run-off draining from a tiny **tributary** into the primary lake basin. (a) man-made canal (b) underground well (c) feeder stream",
+    "Zookeepers moved vulnerable turtle hatchlings into a temperature-controlled **enclosure** before sunset. (a) open pasture (b) bounded shelter (c) public corridor",
+    "To survive sudden downturns, the logistics firm decided to **diversify** into e-commerce delivery. (a) expand into different fields (b) borrow external money (c) terminate low-margin lines",
+    "Exporters suffered major losses because unpredictable currency **fluctuations** damaged their margins. (a) tax increases (b) erratic variations (c) strict limits"
+   ],
+   "answers": [
+    "(b) smuggled illicitly",
+    "(a) triggered",
+    "(c) feeder stream",
+    "(b) bounded shelter",
+    "(a) expand into different fields",
+    "(b) erratic variations"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "US forces intercepted a suspicious boat because illicit narcotics were trafficked on the open seas.",
+    "corrected": "US forces intercepted a suspicious boat because illicit narcotics were being trafficked on the open seas.",
+    "reason": "verb tense error; continuous passive is needed for an ongoing action"
+   },
+   {
+    "sentence": "The director remarks prompted severe outrage across foreign media agencies yesterday.",
+    "corrected": "The director's remarks prompted severe outrage across foreign media agencies yesterday.",
+    "reason": "missing possessive apostrophe before the noun"
+   },
+   {
+    "sentence": "Inspectors confirmed that toxic runoff reached a fresh tributary in the mountain.",
+    "corrected": "Inspectors confirmed that toxic runoff reached a fresh tributary on the mountain.",
+    "reason": "incorrect preposition with elevated terrain"
+   },
+   {
+    "sentence": "Clients must pay their overdue invoices before the finance department settle the account.",
+    "corrected": "Clients must pay their overdue invoices before the finance department settles the account.",
+    "reason": "subject-verb agreement with singular collective noun"
+   },
+   {
+    "sentence": "Companies should diversify their suppliers for prevent severe operational disruptions.",
+    "corrected": "Companies should diversify their suppliers to prevent severe operational disruptions.",
+    "reason": "incorrect preposition; use to with base infinitive to express purpose"
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Telling the time and counting accurately are essential skills when traveling or doing business in Italy.",
+   "phrases": [
+    {
+     "phrase": "Che ore sono?",
+     "pronunciation": "kay OH-ray SOH-noh",
+     "meaning": "What time is it?"
+    },
+    {
+     "phrase": "A che ora?",
+     "pronunciation": "ah kay OH-rah",
+     "meaning": "At what time?"
+    },
+    {
+     "phrase": "Uno, due, tre",
+     "pronunciation": "OO-noh, DOO-ay, TRAY",
+     "meaning": "One, two, three"
+    }
+   ],
+   "root": {
+    "root": "ora",
+    "meaning": "hour or time",
+    "english_words": "hour, hourly, horoscope",
+    "note": "Derived from Latin hora, this versatile root marks periods of the day across modern Romance languages."
+   },
+   "borrowed": {
+    "word": "tempo",
+    "note": "This musical term for speed comes directly from the Italian word for time and weather."
+   },
+   "curious": {
+    "word": "mezzogiorno",
+    "pronunciation": "med-zoh-JOR-noh",
+    "meaning": "midday, noon, or Southern Italy",
+    "note": "It literally translates to 'half day' and poetically designates Italy's sun-drenched southern territory."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 401,
+  "world_1": 122,
+  "world_2": 111,
+  "thailand_1": 133,
+  "thailand_2": 107,
+  "feature": 290,
+  "real_english": 199,
+  "language_lab": 210,
+  "other_language": 103,
+  "word_bank": 467,
+  "total": 2328
+ },
+ "notes": [
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 401 words (target 470–510)",
+  "world_1: 122 words (target 140–160)",
+  "world_2: 111 words (target 140–160)",
+  "thailand_2: 107 words (target 140–160)",
+  "real_english: 199 words (target 260–320)",
+  "other_language: 103 words (target 140–190)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: ok"
+ ],
+ "fallback_used": false
+}
