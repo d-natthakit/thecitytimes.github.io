@@ -1,0 +1,914 @@
+{
+ "plan": {
+  "date": "2026-12-21",
+  "date_long": "Monday, 21 December 2026",
+  "weekday": "Mon",
+  "issue_no": 53,
+  "language": "German",
+  "phrase_theme": "family & friends",
+  "feature": "Health & Wellbeing",
+  "opinion": "say_it_better",
+  "setting": "workplace email",
+  "activity": "Collocation match",
+  "trap": "Articles (a / an / the)",
+  "avoid_star_words": [
+   "accessible",
+   "accountability",
+   "align",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "arduous",
+   "austere",
+   "backlog",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "breaching",
+   "break the ice",
+   "broader",
+   "buffer zone",
+   "cascades",
+   "catalyst",
+   "catastrophe",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "commence",
+   "communal",
+   "compensate",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "consecutive",
+   "containment",
+   "contamination",
+   "contentious",
+   "contingency",
+   "counterproductive",
+   "culmination",
+   "culpability",
+   "curation",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "deliberate",
+   "deploy",
+   "deposed",
+   "deprivation",
+   "desecration",
+   "detonate",
+   "digital footprints",
+   "dilapidated",
+   "discrepancy",
+   "discretion",
+   "disparity",
+   "dispatched",
+   "disproportionate",
+   "dispute",
+   "divergent",
+   "diversify",
+   "divert",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "enclosure",
+   "encroached",
+   "enriching",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "evade",
+   "expedite",
+   "extradition",
+   "fall behind",
+   "fallout",
+   "fluctuations",
+   "foster",
+   "fragility",
+   "frictionless",
+   "frown upon",
+   "fugitive",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "immersive",
+   "impasse",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "incentives",
+   "indictment",
+   "informant",
+   "infringes",
+   "insurgency",
+   "intensified",
+   "intermediary",
+   "intervention",
+   "intrusive",
+   "leverage",
+   "literacy",
+   "lucrative",
+   "malnourished",
+   "mandate",
+   "measured",
+   "mitigate",
+   "navigate",
+   "opt for",
+   "opt out",
+   "ousting",
+   "overdue",
+   "overwhelming",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "proactive",
+   "prominent",
+   "prompted",
+   "reassure",
+   "rebalancing",
+   "rebuke",
+   "recurrent",
+   "rehabilitation",
+   "relinquish",
+   "replenish",
+   "reprimanded",
+   "resignation",
+   "resilience",
+   "retaliate",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scrutiny",
+   "sedentary",
+   "settle",
+   "shattered",
+   "shortfall",
+   "skeptical",
+   "sluggish",
+   "stagnant",
+   "stalemate",
+   "standoff",
+   "stellar",
+   "stifling",
+   "stipulation",
+   "straying",
+   "streamline",
+   "strenuous",
+   "substance",
+   "surpass",
+   "suspended",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "tangible",
+   "tensions",
+   "toll",
+   "trafficked",
+   "transformative",
+   "tributary",
+   "turnaround",
+   "ubiquitous",
+   "unanimous",
+   "unauthorized",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unplug",
+   "unprecedented",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrelenting",
+   "unrest",
+   "unsolicited",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "volatile"
+  ],
+  "review_pool": [
+   {
+    "word": "trafficked",
+    "taught_date": "2026-12-20",
+    "days_ago": 1
+   },
+   {
+    "word": "prompted",
+    "taught_date": "2026-12-20",
+    "days_ago": 1
+   },
+   {
+    "word": "tributary",
+    "taught_date": "2026-12-20",
+    "days_ago": 1
+   },
+   {
+    "word": "enclosure",
+    "taught_date": "2026-12-20",
+    "days_ago": 1
+   },
+   {
+    "word": "diversify",
+    "taught_date": "2026-12-20",
+    "days_ago": 1
+   },
+   {
+    "word": "fluctuations",
+    "taught_date": "2026-12-20",
+    "days_ago": 1
+   },
+   {
+    "word": "overdue",
+    "taught_date": "2026-12-20",
+    "days_ago": 1
+   },
+   {
+    "word": "settle",
+    "taught_date": "2026-12-20",
+    "days_ago": 1
+   },
+   {
+    "word": "rebuke",
+    "taught_date": "2026-12-18",
+    "days_ago": 3
+   },
+   {
+    "word": "unanimous",
+    "taught_date": "2026-12-18",
+    "days_ago": 3
+   },
+   {
+    "word": "allegations",
+    "taught_date": "2026-12-18",
+    "days_ago": 3
+   },
+   {
+    "word": "deprivation",
+    "taught_date": "2026-12-18",
+    "days_ago": 3
+   },
+   {
+    "word": "insurgency",
+    "taught_date": "2026-12-18",
+    "days_ago": 3
+   },
+   {
+    "word": "fragility",
+    "taught_date": "2026-12-18",
+    "days_ago": 3
+   },
+   {
+    "word": "communal",
+    "taught_date": "2026-12-18",
+    "days_ago": 3
+   },
+   {
+    "word": "toll",
+    "taught_date": "2026-12-14",
+    "days_ago": 7
+   },
+   {
+    "word": "arduous",
+    "taught_date": "2026-12-14",
+    "days_ago": 7
+   },
+   {
+    "word": "dispatched",
+    "taught_date": "2026-12-14",
+    "days_ago": 7
+   },
+   {
+    "word": "mandate",
+    "taught_date": "2026-12-14",
+    "days_ago": 7
+   },
+   {
+    "word": "surpass",
+    "taught_date": "2026-12-14",
+    "days_ago": 7
+   },
+   {
+    "word": "stellar",
+    "taught_date": "2026-12-14",
+    "days_ago": 7
+   },
+   {
+    "word": "sedentary",
+    "taught_date": "2026-12-14",
+    "days_ago": 7
+   },
+   {
+    "word": "replenish",
+    "taught_date": "2026-12-14",
+    "days_ago": 7
+   },
+   {
+    "word": "take steps",
+    "taught_date": "2026-11-30",
+    "days_ago": 21
+   },
+   {
+    "word": "paramount",
+    "taught_date": "2026-11-30",
+    "days_ago": 21
+   },
+   {
+    "word": "vigilant",
+    "taught_date": "2026-11-30",
+    "days_ago": 21
+   },
+   {
+    "word": "standoff",
+    "taught_date": "2026-11-30",
+    "days_ago": 21
+   },
+   {
+    "word": "unravels",
+    "taught_date": "2026-11-30",
+    "days_ago": 21
+   },
+   {
+    "word": "divert",
+    "taught_date": "2026-11-30",
+    "days_ago": 21
+   },
+   {
+    "word": "compromise",
+    "taught_date": "2026-11-30",
+    "days_ago": 21
+   },
+   {
+    "word": "underpin",
+    "taught_date": "2026-11-30",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Bored vs. Boring",
+   "Indirect Questions: Word Order After Question Words",
+   "Direct Translation: 'Take a Walk' vs. 'Walk Play'",
+   "Plural Form for Domestic Waste and Equipment",
+   "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'",
+   "Omitting Articles Before Countable Nouns"
+  ],
+  "recent_opinions": [
+   "Requesting Payment for an Unpaid Invoice",
+   "Should professional teams ban internal work messaging outside standard office hours?",
+   "Declining an Extra Beverage at a Networking Reception",
+   "Should households switch to renewable energy providers even if monthly bills increase slightly?",
+   "Intervening to Keep a Virtual Meeting on Schedule",
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?",
+   "Updating a Manager on a Project Delay"
+  ],
+  "recent_features": [
+   "Smart Cash Flow Strategies for Growing Enterprises",
+   "The Silent Friction: Reclaiming Focus in an Era of Digital Hyper-Connection",
+   "Exploring Global Flavors: A Working Professional's Guide to Culinary Etiquette",
+   "Creating Sustainable Eco-Friendly Habits at Home",
+   "Mastering the Art of Constructive Gallery Visits",
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies",
+   "Protecting Daily Energy: Practical Steps to Beat Physical and Mental Fatigue"
+  ],
+  "recent_language_notes": [
+   "zeit",
+   "glitch",
+   "Dreikäsehoch",
+   "gesund",
+   "festschrift",
+   "Kreislaufzusammenbruch",
+   "fühlen",
+   "Schadenfreude",
+   "Weltschmerz",
+   "Wetter",
+   "foehn",
+   "Kaiserwetter",
+   "machen",
+   "Zeitgeist",
+   "Vorspeise",
+   "werk / wirken",
+   "Doppelgänger",
+   "Feierabendbier",
+   "Haus",
+   "Poltergeist",
+   "Fernweh",
+   "weg",
+   "autobahn",
+   "Zugzwang",
+   "fahren",
+   "Autobahn",
+   "Schwarzfahren",
+   "kaufen",
+   "Glockenspiel",
+   "Hamsterkauf",
+   "essen",
+   "delicatessen",
+   "Kummerspeck",
+   "trinken",
+   "Pretzel",
+   "Kaffeeklatsch",
+   "sprechen",
+   "Kindergarten",
+   "Feierabend"
+  ],
+  "recent_news_titles": [
+   "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+   "Three survivors rescued after US boat strike in Pacific",
+   "China 'Dune' premiere canceled amid rumored costume furor",
+   "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+   "Anglo American copper mine in Chile ordered to suspend operations after spill",
+   "Thailand pushes for new Nong Khai-Laos railway bridge by 2030",
+   "Leatherback turtle nest with 126 eggs found on Phang Nga beach",
+   "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "Luigi Mangione sentenced to more than 35 years after health exec killing",
+   "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+   "Canada Supreme Court rules random traffic stops 'racial profiling'",
+   "RTA clarifies threat to sue party-list MP",
+   "Huge backlog remains as telecom regulator’s meeting aborted",
+   "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+   "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+   "The EU fines TikTok $2 billion over its 'addictive' design",
+   "Govt eyes peace in deep South",
+   "SET extends Uptick Rule to June 2027 to curb short-selling pressure"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "BBC News",
+   "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+   "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "NPR",
+   "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+   "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "DW",
+   "title": "Serbia to seek international help over arms factory blast",
+   "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "The Guardian",
+   "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Bangkok Post Business",
+   "title": "Research offers shrimp disease breakthrough",
+   "url": "https://www.bangkokpost.com/business/general/3375995/research-offers-shrimp-disease-breakthrough",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "Co-payment mulled for Gold Card scheme",
+   "url": "https://www.bangkokpost.com/thailand/general/3375955/copayment-mulled-for-gold-card-scheme",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "defiance",
+   "unprecedented",
+   "fraught",
+   "spillover",
+   "vulnerability",
+   "breakthrough",
+   "overhaul",
+   "replenish"
+  ],
+  "recycled_words": [
+   "prompted",
+   "toll",
+   "sedentary",
+   "compromise"
+  ],
+  "cover": {
+   "headline": "Hezbollah Rallies Tens of Thousands in Beirut as Government Arms Dispute Deepens",
+   "paragraphs": [
+    "Tens of thousands of Hezbollah supporters converged on central Beirut on Sunday, staging their largest demonstration in weeks as a severe power struggle with the Lebanese government escalates. Convoys of vehicles streamed in from across the country, positioning crowds mere hundreds of meters from official state headquarters. The massive gathering displayed open **defiance** against the national leadership, which has firmly committed to disarming non-state groups following a punishing conflict with Israel.",
+    "The immediate trigger for the confrontation was Prime Minister Nawaf Salam's decision to refer a seized Hezbollah munitions convoy to Lebanon's highest national security court. Lebanese authorities confiscated the explosives shipment, rejecting demands from the Iran-backed group to release it. While Hezbollah insists the munitions were reserved solely to resist Israeli forces holding portions of southern Lebanon, state authorities viewed the clandestine transport as an intolerable challenge to sovereign legal order.",
+    "Tensions have reached an **unprecedented** peak as the administration of Salam and President Joseph Aoun enforces disarmament policies under an externally brokered pact with Israel. The Lebanese cabinet recently reversed decades of precedent that had allowed Hezbollah to build autonomous arsenals outside standard military structures. In response, Hezbollah has denounced the diplomatic arrangements as total capitulation, organizing road blockades that disrupted major transit routes, including the capital's international airport link.",
+    "Addressing the assembled masses, Hezbollah leaders portrayed the standoff as an existential battle for Lebanon's Shiite Muslim community. Protesters waved the movement's prominent yellow banners, played factional anthems through towering sound systems, and carried portraits of relatives killed during fighting with Israel. In counter-position, lines of riot police guarded barricades protecting the seat of government, preparing for potential unrest while both sides refused to yield ground.",
+    "The political crisis unfolds against a deeply **fraught** regional background. Hezbollah has been weakened considerably following two grueling wars that decimated large parts of its command structure and civilian support zones. Salam and Aoun nevertheless face enormous domestic resistance from armed factions reluctant to __compromise__ their private arsenals, leaving Lebanon caught between fragile peace initiatives and dangerous street confrontations."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Serbia Invites Foreign Investigators After Fatal Arms Depot Disaster",
+    "paragraphs": [
+     "Serbia has formally requested international assistance to investigate a devastating explosion at the Prva Iskra munitions facility in Baric. The blast killed at least 16 workers, injured over 1,800 people, and potentially claimed four additional victims awaiting autopsies, raising the final __toll__.",
+     "Acting President Aleksandar Cupic announced that Eurojust will deploy a rapid-response unit to Belgrade to support domestic prosecutors. Suspicions arose because the facility manufactured military explosives sent to Ukrainian armed forces resisting Russia's invasion, prompting fears of external sabotage.",
+     "Reports indicate foreign intelligence agencies suspect Russian operatives targeted the plant. While Moscow rejected the claim, Belgrade faces difficult diplomatic choices given its heavy winter dependence on Russian natural gas supplies."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Cyber Incidents Strike Australian Retailers and Federal Agencies",
+    "paragraphs": [
+     "A wave of sophisticated cyber incidents has struck major Australian retailers and government departments, forcing agencies to restrict sensitive portals. Australia's Department of Home Affairs temporarily shut down specific public-facing forms to isolate technical intrusions before core administrative systems were damaged.",
+     "Retailers such as Aldi and Kmart also reported security events affecting internal logistics and supplier communications. The disruptions follow a serious digital attack against Woolworths, which suspended online grocery ordering across multiple states.",
+     "Home Affairs Minister Tony Burke warned that network intrusions will surge during the holiday break. Officials urged organisations to address system **vulnerability** proactively, warning that reduced holiday staffing exposes networks to heightened risks."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Thai Scientists Develop Novel Treatment to Shield Shrimp Farms",
+    "paragraphs": [
+     "Thailand's National Science and Technology Development Agency has unveiled a scientific **breakthrough** designed to protect domestic shrimp hatcheries from severe bacterial and parasitic infections. The technology targets vibriosis and white feces syndrome, conditions that force premature harvests and cause steep financial losses.",
+     "The project, named ShrimpGuard, blends specialized bacteria-killing viruses with natural immune stimulants. Trials suggest this formula boosts larval survival rates by approximately ten percent, offering vital relief to local farmers whose national output has dipped.",
+     "Researchers aim to make the treatment commercially accessible by 2028. This advancement could stabilize aquaculture operations across rural provinces and prevent financial **spillover** damage throughout Thailand's seafood export supply chains."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Proposed Health Card Revisions Seek Co-Payments for Non-Core Care",
+    "paragraphs": [
+     "A civic petition signed by over 64,000 citizens has __prompted__ parliamentary review of Thailand's universal healthcare framework, commonly known as the Gold Card. The proposal introduces targeted patient co-payments for medical treatments that fall outside a designated core benefits package.",
+     "Under the draft bill, an independent regulatory board would update coverage definitions every three years. The legislation exempts vulnerable, low-income citizens from additional charges while adjusting hospital compensation rates to mirror actual inpatient operating costs.",
+     "Supporters argue this structural **overhaul** is necessary because healthcare inflation consistently outpaces per-capita public budgets. If approved, the changes will ease immense financial pressure on state hospitals across the country."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Restorative Workday Rhythms: Simple Routines to Counteract Fatigue",
+   "paragraphs": [
+    "Modern office schedules often trap professionals in an intensely __sedentary__ pattern, where extended blocks of uninterrupted screen exposure gradually deplete mental stamina and physical vitality. When back-to-back meetings dominate the calendar, desk workers rarely notice accumulating musculoskeletal stiffness until persistent physical tension manifests as chronic midday lethargy. Establishing structured micro-restoration pauses throughout the regular working day provides reliable relief, preventing systemic exhaustion without compromising demanding enterprise schedules.",
+    "An effective practical strategy involves intentionally separating high-focus analytical tasks with ergonomic adjustments. Remaining seated in an identical position for hours compresses spinal discs and restricts healthy blood flow throughout the lower body. Simply standing up during phone calls, pacing during audio conferences, or doing gentle upper-body stretches while reading briefs stimulates circulation, restores neural sharpness, and elevates concentration much more effectively than reaching for consecutive cups of coffee.",
+    "Visual strain represents another pervasive drain on personal vitality during standard office routines. The small muscular groups controlling ocular focus become severely fatigued when continuously fixed on luminous digital displays. Making a conscious habit to direct one's gaze toward distant outdoor horizons every half hour eases ocular tension. This deliberate shift in visual range calms an overstimulated nervous system and substantially reduces the incidence of late-afternoon tension headaches.",
+    "Furthermore, incorporating brief respiratory breaks and thoughtful hydration intervals creates an accessible way to **replenish** depleted daytime reserves. Taking two minutes of slow, measured diaphragmatic breathing between intense meetings calms physiological stress indicators, clearing lingering tension and enabling seamless transitions between competing workplace assignments.",
+    "Ultimately, building lasting vitality does not require disruptive overhauls to existing corporate commitments. By embedding brief, deliberate pauses into daily schedules, professionals can systematically safeguard personal wellbeing, sustain optimal output, and preserve the energy needed to thrive both during work hours and in personal life."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Proposing a Revised Delivery Timeline to an Internal Team",
+   "situation": "You realize an internal quarterly report requires additional data verification and will take an extra two days to complete. You need to inform your colleagues and project lead via email without causing panic.",
+   "formal": "Please be advised that final delivery of the quarterly review has been rescheduled for Thursday to accommodate vital data verification. We appreciate your patience as we ensure total analytical accuracy.",
+   "neutral": "I am writing to let everyone know that the quarterly review will be ready by Thursday instead of Tuesday, as we need two extra days to verify the latest figures.",
+   "casual": "Quick heads-up on the quarterly deck: we need two more days to double-check some numbers, so I'll send it around first thing Thursday.",
+   "useful_phrases": [
+    "Please be advised that...",
+    "to accommodate vital data verification",
+    "Quick heads-up on..."
+   ]
+  },
+  "trap": {
+   "title": "Omitting 'The' Before Specific Shared Reports",
+   "wrong": "I have already sent report to our department head this morning.",
+   "right": "I have already sent the report to our department head this morning.",
+   "explanation": "Thai speakers often omit 'the' because the Thai language uses context rather than definite articles, saying phrases like 'ส่งรายงานแล้ว' (song rai-ngan laeo) without specifying a marker. In English, when referring to a specific document that both the writer and reader know about, the definite article 'the' is required."
+  },
+  "word_bank": [
+   {
+    "word": "defiance",
+    "pos": "noun",
+    "definition": "open refusal to obey rules, authority, or opposing forces",
+    "thai": "การท้าทาย, การขัดขืนอย่างเปิดเผย",
+    "collocations": [
+     "in open defiance",
+     "act of defiance",
+     "show of defiance"
+    ],
+    "example": "The massive gathering displayed open **defiance** against the national leadership, which has firmly committed to disarming non-state groups following a punishing conflict with Israel."
+   },
+   {
+    "word": "unprecedented",
+    "pos": "adjective",
+    "definition": "never having happened, existed, or been experienced before",
+    "thai": "ที่ไม่เคยเกิดขึ้นมาก่อน",
+    "collocations": [
+     "unprecedented scale",
+     "unprecedented levels",
+     "unprecedented challenge"
+    ],
+    "example": "Tensions have reached an **unprecedented** peak as the administration of Salam and President Joseph Aoun enforces disarmament policies under an externally brokered pact with Israel."
+   },
+   {
+    "word": "fraught",
+    "pos": "adjective",
+    "definition": "filled with problems, tension, or anxiety",
+    "thai": "ที่เต็มไปด้วยความตึงเครียดหรืออันตราย",
+    "collocations": [
+     "fraught with danger",
+     "fraught situation",
+     "fraught relationship"
+    ],
+    "example": "The political crisis unfolds against a deeply **fraught** regional background."
+   },
+   {
+    "word": "spillover",
+    "pos": "noun",
+    "definition": "an effect or secondary result that spreads into other areas",
+    "thai": "ผลกระทบที่ลุกลามต่อเนื่อง",
+    "collocations": [
+     "spillover effect",
+     "economic spillover",
+     "spillover into"
+    ],
+    "example": "This advancement could stabilize aquaculture operations across rural provinces and prevent financial **spillover** damage throughout Thailand's seafood export supply chains."
+   },
+   {
+    "word": "vulnerability",
+    "pos": "noun",
+    "definition": "weakness that leaves someone or something open to attack or harm",
+    "thai": "ความเปราะบาง, จุดอ่อนที่เสี่ยงต่อภัย",
+    "collocations": [
+     "expose a vulnerability",
+     "security vulnerability",
+     "reduce vulnerability"
+    ],
+    "example": "Officials urged organisations to address system **vulnerability** proactively, warning that reduced holiday staffing exposes networks to heightened risks."
+   },
+   {
+    "word": "breakthrough",
+    "pos": "noun",
+    "definition": "an important discovery or development that helps solve a problem",
+    "thai": "การค้นพบหรือความก้าวหน้าครั้งสำคัญ",
+    "collocations": [
+     "major breakthrough",
+     "scientific breakthrough",
+     "technological breakthrough"
+    ],
+    "example": "Thailand's National Science and Technology Development Agency has unveiled a scientific **breakthrough** designed to protect domestic shrimp hatcheries from severe bacterial and parasitic infections."
+   },
+   {
+    "word": "overhaul",
+    "pos": "noun",
+    "definition": "a thorough examination and complete revision or repair of a system",
+    "thai": "การยกเครื่องใหม่, การปรับปรุงโครงสร้างทั้งหมด",
+    "collocations": [
+     "major overhaul",
+     "system overhaul",
+     "complete overhaul"
+    ],
+    "example": "Supporters argue this structural **overhaul** is necessary because healthcare inflation consistently outpaces per-capita public budgets."
+   },
+   {
+    "word": "replenish",
+    "pos": "verb",
+    "definition": "to fill something up again after it has been used or emptied",
+    "thai": "เติมเต็มใหม่, ฟื้นฟูสิ่งที่หมดไป",
+    "collocations": [
+     "replenish supplies",
+     "replenish stocks",
+     "replenish energy"
+    ],
+    "example": "Furthermore, incorporating brief respiratory breaks and thoughtful hydration intervals creates an accessible way to **replenish** depleted daytime reserves."
+   },
+   {
+    "word": "prompted",
+    "pos": "verb",
+    "definition": "caused an action or reaction to happen",
+    "thai": "กระตุ้นให้เกิด, ทำให้ลงมือทำ",
+    "collocations": [],
+    "example": "A civic petition signed by over 64,000 citizens has __prompted__ parliamentary review of Thailand's universal healthcare framework, commonly known as the Gold Card."
+   },
+   {
+    "word": "toll",
+    "pos": "noun",
+    "definition": "the number of deaths, casualties, or damage caused by an event",
+    "thai": "ยอดความสูญเสีย, จำนวนผู้เสียชีวิตหรือบาดเจ็บ",
+    "collocations": [],
+    "example": "The blast killed at least 16 workers, injured over 1,800 people, and potentially claimed four additional victims awaiting autopsies, raising the final __toll__."
+   },
+   {
+    "word": "sedentary",
+    "pos": "adjective",
+    "definition": "involving a lot of sitting and very little physical movement",
+    "thai": "ที่นั่งอยู่กับที่นานๆ, ที่ไม่ค่อยเคลื่อนไหวร่างกาย",
+    "collocations": [],
+    "example": "Modern office schedules often trap professionals in an intensely __sedentary__ pattern, where extended blocks of uninterrupted screen exposure gradually deplete mental stamina and physical vitality."
+   },
+   {
+    "word": "compromise",
+    "pos": "verb",
+    "definition": "to risk harming or weakening something valuable",
+    "thai": "ทำให้ตกอยู่ในความเสี่ยงหรือเสื่อมเสีย",
+    "collocations": [],
+    "example": "Salam and Aoun nevertheless face enormous domestic resistance from armed factions reluctant to __compromise__ their private arsenals, leaving Lebanon caught between fragile peace initiatives and dangerous street confrontations."
+   }
+  ],
+  "activity": {
+   "instructions": "Match each word on the left with its natural partner on the right to complete common collocations. Partner words: (danger / effect / scale / supplies / system / vulnerability)",
+   "items": [
+    "unprecedented — ?",
+    "fraught with — ?",
+    "spillover — ?",
+    "security — ?",
+    "overhaul a — ?",
+    "replenish — ?"
+   ],
+   "answers": [
+    "scale",
+    "danger",
+    "effect",
+    "vulnerability",
+    "system",
+    "supplies"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "The rally in Beirut was staged in bold defiance against of the latest government directive.",
+    "corrected": "The rally in Beirut was staged in bold defiance of the latest government directive.",
+    "reason": "'defiance of' is the correct preposition; 'against of' is ungrammatical"
+   },
+   {
+    "sentence": "The factory explosion raised the fatal toll after rescuers found more victims inside the depot.",
+    "corrected": "The factory explosion raised the death toll after rescuers found more victims inside the depot.",
+    "reason": "collocation: 'death toll' refers to the total number of fatalities"
+   },
+   {
+    "sentence": "Working long hours at a desk leads to an extreme sedentary lifestyle without daily exercise.",
+    "corrected": "Working long hours at a desk leads to an extremely sedentary lifestyle without daily exercise.",
+    "reason": "use the adverb 'extremely' to modify the adjective 'sedentary'"
+   },
+   {
+    "sentence": "The recent cyberattack may compromise on client confidentiality across multiple departments.",
+    "corrected": "The recent cyberattack may compromise client confidentiality across multiple departments.",
+    "reason": "the transitive verb 'compromise' takes a direct object without 'on'"
+   },
+   {
+    "sentence": "Public debate over healthcare costs prompted for lawmakers to reconsider current hospital subsidies.",
+    "corrected": "Public debate over healthcare costs prompted lawmakers to reconsider current hospital subsidies.",
+    "reason": "the verb 'prompt' takes a direct object followed by an infinitive without 'for'"
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Spending meaningful time with family and close friends forms the backbone of German social life. Expressing these bonds warmly helps nurture lifelong trust and connection.",
+   "phrases": [
+    {
+     "phrase": "Wie geht es deiner Familie?",
+     "pronunciation": "vee gayt es DIE-ner fah-MEE-lyuh",
+     "meaning": "How is your family doing?"
+    },
+    {
+     "phrase": "Wir sind beste Freunde.",
+     "pronunciation": "veer zint BES-teh FROYND-eh",
+     "meaning": "We are best friends."
+    },
+    {
+     "phrase": "Schön, dich wiederzusehen!",
+     "pronunciation": "shurn dikh VEE-der-tsoo-zay-en",
+     "meaning": "It is wonderful to see you again!"
+    }
+   ],
+   "root": {
+    "root": "freund (from Proto-Germanic *frijōnd-)",
+    "meaning": "to love or care for",
+    "english_words": "friend, friendly, befriend",
+    "note": "This ancient Germanic root originally described an affectionate bond between people who cherish each other."
+   },
+   "borrowed": {
+    "word": "gemütlich",
+    "note": "English lifestyle writers frequently borrow this term to capture a unique blend of warmth, friendliness, and relaxed coziness."
+   },
+   "curious": {
+    "word": "Geschwisterliebe",
+    "pronunciation": "geh-SHVIS-ter-lee-beh",
+    "meaning": "the unique affection shared between brothers and sisters",
+    "note": "German neatly combines siblings and love into one word to describe enduring family devotion."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 337,
+  "world_1": 112,
+  "world_2": 107,
+  "thailand_1": 107,
+  "thailand_2": 105,
+  "feature": 293,
+  "real_english": 214,
+  "language_lab": 119,
+  "other_language": 135,
+  "word_bank": 461,
+  "total": 2181
+ },
+ "notes": [
+  "★ words repeated within 30 days: unprecedented, replenish",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 337 words (target 470–510)",
+  "world_1: 112 words (target 140–160)",
+  "world_2: 107 words (target 140–160)",
+  "thailand_1: 107 words (target 140–160)",
+  "thailand_2: 105 words (target 140–160)",
+  "real_english: 214 words (target 260–320)",
+  "language_lab: 119 words (target 150–260)",
+  "whole issue: 2181 words (target 2300–2700)",
+  "sentences over 35 words: feature.paragraphs[1] (36 words)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: HTTP 503 high demand",
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: ok"
+ ],
+ "fallback_used": false
+}
