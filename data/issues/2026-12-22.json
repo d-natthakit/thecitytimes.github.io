@@ -1,0 +1,862 @@
+{
+ "plan": {
+  "date": "2026-12-22",
+  "date_long": "Tuesday, 22 December 2026",
+  "weekday": "Tue",
+  "issue_no": 54,
+  "language": "Spanish",
+  "phrase_theme": "family & friends",
+  "feature": "Tech & Science",
+  "opinion": "two_takes",
+  "setting": "",
+  "activity": "Gap fill",
+  "trap": "Prepositions",
+  "avoid_star_words": [
+   "accessible",
+   "accountability",
+   "align",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "arduous",
+   "austere",
+   "backlog",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "breaching",
+   "break the ice",
+   "breakthrough",
+   "broader",
+   "buffer zone",
+   "cascades",
+   "catalyst",
+   "catastrophe",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "commence",
+   "communal",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "consecutive",
+   "containment",
+   "contamination",
+   "contentious",
+   "contingency",
+   "counterproductive",
+   "culmination",
+   "culpability",
+   "curation",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "defiance",
+   "deliberate",
+   "deploy",
+   "deposed",
+   "deprivation",
+   "desecration",
+   "detonate",
+   "digital footprints",
+   "discrepancy",
+   "discretion",
+   "disparity",
+   "dispatched",
+   "disproportionate",
+   "dispute",
+   "divergent",
+   "diversify",
+   "divert",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "enclosure",
+   "encroached",
+   "enriching",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "evade",
+   "expedite",
+   "fallout",
+   "fluctuations",
+   "foster",
+   "fragility",
+   "fraught",
+   "frictionless",
+   "frown upon",
+   "fugitive",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "immersive",
+   "impasse",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "indictment",
+   "infringes",
+   "insurgency",
+   "intensified",
+   "intermediary",
+   "intervention",
+   "intrusive",
+   "leverage",
+   "literacy",
+   "lucrative",
+   "malnourished",
+   "mandate",
+   "measured",
+   "mitigate",
+   "navigate",
+   "opt for",
+   "opt out",
+   "ousting",
+   "overdue",
+   "overhaul",
+   "overwhelming",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "proactive",
+   "prominent",
+   "prompted",
+   "reassure",
+   "rebalancing",
+   "rebuke",
+   "recurrent",
+   "rehabilitation",
+   "relinquish",
+   "replenish",
+   "reprimanded",
+   "resignation",
+   "resilience",
+   "retaliate",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scrutiny",
+   "sedentary",
+   "settle",
+   "shattered",
+   "shortfall",
+   "skeptical",
+   "sluggish",
+   "spillover",
+   "stagnant",
+   "stalemate",
+   "standoff",
+   "stellar",
+   "stifling",
+   "stipulation",
+   "streamline",
+   "strenuous",
+   "substance",
+   "surpass",
+   "suspended",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "tensions",
+   "toll",
+   "trafficked",
+   "transformative",
+   "tributary",
+   "turnaround",
+   "ubiquitous",
+   "unanimous",
+   "unauthorized",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unplug",
+   "unprecedented",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrelenting",
+   "unrest",
+   "unsolicited",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "volatile",
+   "vulnerability"
+  ],
+  "review_pool": [
+   {
+    "word": "defiance",
+    "taught_date": "2026-12-21",
+    "days_ago": 1
+   },
+   {
+    "word": "unprecedented",
+    "taught_date": "2026-12-21",
+    "days_ago": 1
+   },
+   {
+    "word": "fraught",
+    "taught_date": "2026-12-21",
+    "days_ago": 1
+   },
+   {
+    "word": "spillover",
+    "taught_date": "2026-12-21",
+    "days_ago": 1
+   },
+   {
+    "word": "vulnerability",
+    "taught_date": "2026-12-21",
+    "days_ago": 1
+   },
+   {
+    "word": "breakthrough",
+    "taught_date": "2026-12-21",
+    "days_ago": 1
+   },
+   {
+    "word": "overhaul",
+    "taught_date": "2026-12-21",
+    "days_ago": 1
+   },
+   {
+    "word": "replenish",
+    "taught_date": "2026-12-21",
+    "days_ago": 1
+   },
+   {
+    "word": "culpability",
+    "taught_date": "2026-12-19",
+    "days_ago": 3
+   },
+   {
+    "word": "discretion",
+    "taught_date": "2026-12-19",
+    "days_ago": 3
+   },
+   {
+    "word": "allegations",
+    "taught_date": "2026-12-19",
+    "days_ago": 3
+   },
+   {
+    "word": "backlog",
+    "taught_date": "2026-12-19",
+    "days_ago": 3
+   },
+   {
+    "word": "ubiquitous",
+    "taught_date": "2026-12-19",
+    "days_ago": 3
+   },
+   {
+    "word": "frictionless",
+    "taught_date": "2026-12-19",
+    "days_ago": 3
+   },
+   {
+    "word": "counterproductive",
+    "taught_date": "2026-12-19",
+    "days_ago": 3
+   },
+   {
+    "word": "pivotal",
+    "taught_date": "2026-12-01",
+    "days_ago": 21
+   },
+   {
+    "word": "broader",
+    "taught_date": "2026-12-01",
+    "days_ago": 21
+   },
+   {
+    "word": "retaliate",
+    "taught_date": "2026-12-01",
+    "days_ago": 21
+   },
+   {
+    "word": "systematically",
+    "taught_date": "2026-12-01",
+    "days_ago": 21
+   },
+   {
+    "word": "contamination",
+    "taught_date": "2026-12-01",
+    "days_ago": 21
+   },
+   {
+    "word": "measured",
+    "taught_date": "2026-12-01",
+    "days_ago": 21
+   },
+   {
+    "word": "curriculum",
+    "taught_date": "2026-12-01",
+    "days_ago": 21
+   },
+   {
+    "word": "skeptical",
+    "taught_date": "2026-12-01",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Omitting 'The' Before Specific Shared Reports",
+   "Bored vs. Boring",
+   "Indirect Questions: Word Order After Question Words",
+   "Direct Translation: 'Take a Walk' vs. 'Walk Play'",
+   "Plural Form for Domestic Waste and Equipment",
+   "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans",
+   "Incorrect Preposition After 'Discuss'"
+  ],
+  "recent_opinions": [
+   "Proposing a Revised Delivery Timeline to an Internal Team",
+   "Requesting Payment for an Unpaid Invoice",
+   "Should professional teams ban internal work messaging outside standard office hours?",
+   "Declining an Extra Beverage at a Networking Reception",
+   "Should households switch to renewable energy providers even if monthly bills increase slightly?",
+   "Intervening to Keep a Virtual Meeting on Schedule",
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting",
+   "Should companies mandate a complete ban on personal messaging apps on work devices?"
+  ],
+  "recent_features": [
+   "Restorative Workday Rhythms: Simple Routines to Counteract Fatigue",
+   "Smart Cash Flow Strategies for Growing Enterprises",
+   "The Silent Friction: Reclaiming Focus in an Era of Digital Hyper-Connection",
+   "Exploring Global Flavors: A Working Professional's Guide to Culinary Etiquette",
+   "Creating Sustainable Eco-Friendly Habits at Home",
+   "Mastering the Art of Constructive Gallery Visits",
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects",
+   "The Practical Guide to Evaluating Emerging Workplace Technologies"
+  ],
+  "recent_language_notes": [
+   "hora",
+   "pronto",
+   "madrugada",
+   "mederi",
+   "sanatorium",
+   "dolencia",
+   "sol",
+   "breeze",
+   "chubasco",
+   "Tempus",
+   "Siesta",
+   "Puente",
+   "labor",
+   "cargo",
+   "madrugar",
+   "hospes",
+   "armada",
+   "trasnochar",
+   "dirigere",
+   "patio",
+   "Callejear",
+   "camino",
+   "barrio",
+   "callejón",
+   "comprar",
+   "plaza",
+   "ganga",
+   "gustar",
+   "café",
+   "Empalagar",
+   "Aqua / Agua",
+   "Cafeteria",
+   "Merienda",
+   "hablar",
+   "fiesta",
+   "Sobremesa"
+  ],
+  "recent_news_titles": [
+   "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+   "Hezbollah supporters stream into Beirut for anti-government protest",
+   "Serbia to seek international help over arms factory blast",
+   "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+   "Research offers shrimp disease breakthrough",
+   "Co-payment mulled for Gold Card scheme",
+   "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+   "Three survivors rescued after US boat strike in Pacific",
+   "China 'Dune' premiere canceled amid rumored costume furor",
+   "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+   "Anglo American copper mine in Chile ordered to suspend operations after spill",
+   "Thailand pushes for new Nong Khai-Laos railway bridge by 2030",
+   "Leatherback turtle nest with 126 eggs found on Phang Nga beach",
+   "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "Luigi Mangione sentenced to more than 35 years after health exec killing",
+   "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+   "Canada Supreme Court rules random traffic stops 'racial profiling'",
+   "RTA clarifies threat to sue party-list MP",
+   "Huge backlog remains as telecom regulator’s meeting aborted"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "DW",
+   "title": "Mohamed Mounir, star Egyptian singer, dies at 72",
+   "url": "https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "The Guardian",
+   "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+   "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "BBC News",
+   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "Al Jazeera",
+   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Khaosod English",
+   "title": "Paris Hilton’s children wear Chud Thai during visit to Bangkok’s Wat Arun",
+   "url": "https://www.khaosodenglish.com/life/entertainment/2026/12/22/paris-hiltons-children-wear-chud-thai-during-visit-to-bangkoks-wat-arun/",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post Business",
+   "title": "Dusit Central Park eyes sale of all units",
+   "url": "https://www.bangkokpost.com/business/general/3376519/dusit-central-park-eyes-sale-of-all-units",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "distinctive",
+   "resonance",
+   "oversight",
+   "diverted",
+   "spire",
+   "traction",
+   "counterparts"
+  ],
+  "recycled_words": [
+   "vulnerability",
+   "systematically",
+   "retaliate",
+   "broader"
+  ],
+  "cover": {
+   "headline": "Mohamed Mounir, Celebrated Voice of Nubian Heritage, Dies at 72",
+   "paragraphs": [
+    "Mohamed Mounir, the legendary Egyptian singer whose **distinctive** voice and masterful fusion of traditional Nubian rhythms with modern music captivated generations, died on Monday at the age of 72. His death, confirmed by Egypt's Culture Ministry, represents the quiet departure of one of the Arab world's most cherished cultural figures. Prior to his passing, Mounir had been hospitalized in December for ongoing respiratory issues, with close band members noting that his deepest wish had simply been to perform on stage once more.",
+    "Born on 10 October 1954 in Manshiyat al-Nuba, a village in Egypt's southern province of Aswan, Mounir grew up steeped in the rich traditions of his indigenous homeland. The Nubia region historically spans southern Egypt and northern Sudan. For decades, many Nubian communities felt a lingering sense of loss following their forced relocation in 1964 under President Gamal Abdel Nasser to clear ground for the Aswan High Dam. Rising from this complex heritage, Mounir introduced Nubian expressions and musical heritage to mainstream Egyptian society, bridging a long-standing regional divide.",
+    "Affectionately crowned 'El King' by his devoted followers—a moniker originating from his celebrated theatrical production and album 'The King is King'—Mounir built an expansive career that spanned nearly five decades. Musically, he was known for weaving Nubian sounds with genres ranging from jazz and pop to blues and reggae. His landmark 1981 release, 'Shababeek' (Windows), featured lyrics composed by an artist imprisoned under the Nasser government. The track captured a deep public disillusionment following Egypt's military setback in 1967.",
+    "Although he generally stayed clear of outright political activism, Mounir's lyrical choices consistently carried profound philosophical and social depth. During the historic 2011 uprising that toppled President Hosni Mubarak, his memorable melodies rang across urban plazas, serving as potent anthems of collective unity. Years later, in April 2021, Mounir was selected to headline the musical opening for the royal procession outside the National Museum of Egyptian Civilization, illustrating his enduring **resonance** across varied political eras.",
+    "The news of his death prompted widespread mourning from both senior leaders and ordinary citizens. Egyptian President Abdel Fatah al-Sisi published heartfelt condolences online, while the Musicians Syndicate lamented the departure of an irreplaceable national treasure. In Cairo, hundreds of mourners, including prominent actors and public figures, assembled along the route of his funeral convoy, holding aloft portraits of the singer. Observers across the Arab world agreed that his death marks the close of a defining chapter in modern Middle Eastern musical expression."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Ukrainian Strikes on Kerch Bridge Disrupt Rail Traffic to Crimea",
+    "paragraphs": [
+     "Ukrainian forces carried out a multi-stage bombardment against the 19-kilometer Kerch Bridge over the weekend, severely disrupting railway transit connecting mainland Russia to occupied Crimea. Military officials in Kyiv reported recording more than 20 impacts along the bridge's railway span, utilizing FP-5 Flamingo missiles to strike the structure where the column meets the arch. Ukrainian defense leadership noted that targeting this critical junction exploited a vital structural __vulnerability__.",
+     "Russian-installed regional officials stated that Ukraine deployed over 200 missiles and aerial drones during the assault, prompting authorities to temporarily halt train movements for structural inspections. While short-distance rail routes have resumed, heavier long-distance trains remain halted before the crossing. Displaced rail passengers are currently transported across the Kerch Strait using ferries, while Moscow claimed separate __retaliatory__ strikes against a Ukrainian bridge along the Dnipro River in Zaporizhzhia.",
+     "The Kerch Bridge, opened by Russian President Vladimir Putin in 2018, remains a vital strategic transit artery for moving military personnel, fuel, and heavy armaments into southern Ukraine. Ukrainian defense authorities emphasized that operations against the crossing will persist __systematically__ to isolate Crimea militarily. Analysts observe that degraded rail connectivity on the bridge will complicate Russian logistical maneuvers heading into the coming weeks."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "US House Approves Stricter Export Curbs on Artificial Intelligence Chips",
+    "paragraphs": [
+     "The United States House of Representatives approved landmark legislation on Monday to prevent domestic artificial intelligence semiconductors from being **diverted** to China. The measure, titled the Export Controls Modernization Act, cleared the chamber by a unanimous 331 to zero margin following earlier weekend approval in the Senate. The bill now heads directly to President Donald Trump to be signed into federal law.",
+     "The bipartisan push developed following intense congressional inquiries into whether advanced hardware from leading chipmaker Nvidia had entered foreign markets despite existing prohibitions. The legislative package introduces mandatory serial tracking requirements under the Chip Security Act and establishes tighter legislative **oversight** regarding export authorizations for countries deemed state concerns. Furthermore, related provisions mandate restrictions on foreign servicing of specialized semiconductor fabrication equipment.",
+     "In response to the vote, China's foreign ministry criticized the legislation, urging American officials to stop turning trade policies into strategic instruments. Beijing maintained that expansive trade curbs strain global supply channels. Nevertheless, American lawmakers underscored that establishing rigorous oversight represents an essential step to prevent high-end domestic technologies from being acquired by strategic rivals."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Paris Hilton Showcases Traditional Thai Attire with Family at Wat Arun",
+    "paragraphs": [
+     "American entrepreneur and media personality Paris Hilton visited Wat Arun in Bangkok this week alongside her family, highlighting Thailand's rich cultural traditions. Wat Arun, also known as the Temple of Dawn, is an iconic Buddhist site situated on the western bank of the Chao Phraya River. The historical complex is widely celebrated for its towering central **spire**, which features elaborate porcelain mosaic ornamentation.",
+     "During their tour, Hilton's young children, Phoenix and London, wore Chud Thai, the kingdom's ornate traditional dress made of patterned silk and tailored garments. Renting such heritage garments from adjacent shops has grown into a favored activity for international travelers visiting historic temples in Bangkok. Hilton shared several holiday pictures online, expressing immense joy at introducing her young children to foreign cultural practices during their family journey.",
+     "The cultural excursion to the capital followed an earlier leisure retreat on the resort island of Koh Samui. Hilton rose to worldwide fame in the early 2000s before establishing an expansive consumer enterprise encompassing fashion and lifestyle ventures. The widely viewed photographs provided notable visibility for Thai heritage tourism as Bangkok continues to welcome millions of visitors from across the globe."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Dusit Central Park Nears Complete Sell-Out of Luxury Residences",
+    "paragraphs": [
+     "Dusit Central Park announced strong operational progress on Tuesday, having sold 98 percent of its luxury residential units. The mixed-use development, situated across from Lumpini Park in central Bangkok, confirmed that 394 of its 399 luxury condominiums have found buyers. Project operators expect remaining units to be fully absorbed during the first half of 2027 as high-end buyer demand persists.",
+     "Despite rising energy prices and __broader__ economic uncertainties, the developer plans to transfer 60 percent of total residential sales value to owners before year-end. Meanwhile, Central Park Retail recorded over 25 million customer visits this year, maintaining nearly full occupancy. Concurrently, Central Park Offices achieved an 85 percent occupancy rate, securing diverse international corporate tenants across banking, logistics, and retail consulting sectors.",
+     "Looking forward, the hospitality operator plans to unveil a dedicated wellness facility next year to capitalize on growing wellness travel trends. Project leaders emphasized that Thailand's luxury residential market maintains strong development potential, advising tourism stakeholders to coordinate closely across private industries to attract sustained international luxury investment."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "The Silent Revolution: How Photonic Computing Is Transforming Data Processing",
+   "paragraphs": [
+    "For decades, the foundation of modern digital computing has relied entirely on manipulating electrical charges through silicon microchips. However, as advanced artificial intelligence and complex scientific simulations demand unprecedented computational capacity, traditional electronic chips are beginning to confront immutable physical limitations. When electrical signals travel through minute copper pathways at extreme speeds, they inevitably produce substantial thermal resistance. This persistent overheating creates an engineering ceiling, causing energy consumption to surge while computational speed gains gradually taper off.",
+    "To transcend these hardware barriers, researchers are turning toward optical computing, an innovative architecture that replaces electrical electrons with beams of light known as photons. Photonic microchips transmit data by encoding information directly onto varied wavelengths of laser light. Because light packets move with minimal resistance through micro-fabricated glass waveguides, optical circuits generate negligible heat compared to their silicon **counterparts**. This structural advantage allows data to travel across integrated chips with vastly diminished power dissipation, making high-density computations far cleaner and remarkably efficient.",
+    "The practical implications for data centers are profound. Modern server facilities consume enormous quantities of electricity simply to operate heavy refrigeration systems designed to prevent server racks from melting down under sustained processing loads. By replacing conventional electrical interconnects with high-speed photonic links, commercial operators can transmit petabytes of complex information near the speed of light while slashing cooling expenditures. Several enterprise hardware firms have already begun piloting hybrid systems that blend standard processors with optical processing units.",
+    "Nevertheless, transitioning from electronic infrastructure to photonics presents significant engineering challenges. Light particles do not easily interact with one another inside miniature materials, making basic logic operations difficult to calibrate without precise micro-mirrors and optical resonators. Fabricating hybrid components that combine optical channels with legacy silicon chips also demands rigorous manufacturing standards. Despite these hurdles, ongoing public and private investments are gaining steady commercial **traction**.",
+    "In the coming decade, optical computing will likely operate as an essential backbone behind autonomous navigation networks, climate forecasting platforms, and neural network training. As manufacturing techniques mature, this quiet shift from copper wiring to laser pathways promises to redefine the boundaries of global computing power, delivering immense computational output without inflicting an unsustainable energy penalty on the planet."
+   ],
+   "source_ids": []
+  },
+  "two_takes": {
+   "question": "Should professional offices remove all internal email threads in favor of instant team chat platforms?",
+   "view_a": {
+    "title": "Streamline Everyday Workflows",
+    "text": "Traditional email chains have become hopelessly obsolete for modern enterprise collaboration. Important updates get buried beneath lengthy corporate pleasantries and cluttered subject lines, slowing project momentum. Instant messaging platforms allow team members to clarify details within seconds, creating a transparent working environment where issues are resolved collaboratively. **It is true that** conversational channels feel informal at times, but rapid exchanges keep dynamic teams connected. By discarding formal inboxes, companies can eliminate communication bottlenecks, simplify daily file sharing, and accelerate project execution across distributed locations."
+   },
+   "view_b": {
+    "title": "Preserve Focused Deep Work",
+    "text": "Instant messaging environments frequently trade long-term productivity for superficial responsiveness. Continuous notification sounds create urgent distractions, pulling knowledge workers away from complex analytical tasks. **While** brief chat messages serve quick logistical queries well, structured correspondence encourages thoughtful planning and provides permanent accountability. Replacing formal records with unceasing chat feeds merely produces cognitive exhaustion and fractured concentration. Long-form communication allows professionals to absorb intricate instructions without the relentless pressure to respond instantly. Deliberate, documented messaging remains the cornerstone of serious professional output."
+   },
+   "phrases": [
+    {
+     "phrase": "It is true that",
+     "function": "concession"
+    },
+    {
+     "phrase": "While",
+     "function": "contrast"
+    },
+    {
+     "phrase": "frequently trade",
+     "function": "hedging"
+    }
+   ]
+  },
+  "trap": {
+   "title": "Prepositions: 'Arrive At' vs. 'Arrive To'",
+   "wrong": "We arrived to the conference center fifteen minutes before the keynote address started.",
+   "right": "We arrived at the conference center fifteen minutes before the keynote address started.",
+   "explanation": "Thai speakers often incorrectly use 'to' after the verb 'arrive' because the Thai expression 'ma thueng' (มาถึง) can imply movement toward a destination. However, in English, 'arrive' indicates the completion of a journey rather than directional motion, so you must use 'arrive at' for specific buildings and venues, or 'arrive in' for cities and countries. Use 'to' with dynamic verbs of movement like 'go', 'travel', or 'head', but never with 'arrive'."
+  },
+  "word_bank": [
+   {
+    "word": "distinctive",
+    "pos": "adjective",
+    "definition": "having a quality or feature that makes something easy to recognise and separate from others",
+    "thai": "ที่โดดเด่นเป็นเอกลักษณ์",
+    "collocations": [
+     "distinctive feature",
+     "distinctive voice",
+     "distinctive style"
+    ],
+    "example": "Mohamed Mounir, the legendary Egyptian singer whose **distinctive** voice and masterful fusion of traditional Nubian rhythms with modern music captivated generations, died on Monday at the age of 72."
+   },
+   {
+    "word": "resonance",
+    "pos": "noun",
+    "definition": "the power to evoke enduring emotions, deep meaning, or widespread sympathy",
+    "thai": "ความกังวานในความรู้สึกหรือความหมายที่ลึกซึ้ง",
+    "collocations": [
+     "emotional resonance",
+     "cultural resonance",
+     "find resonance"
+    ],
+    "example": "Years later, in April 2021, Mounir was selected to headline the musical opening for the royal procession outside the National Museum of Egyptian Civilization, illustrating his enduring **resonance** across varied political eras."
+   },
+   {
+    "word": "oversight",
+    "pos": "noun",
+    "definition": "the regular monitoring and supervision of an organization, policy, or process",
+    "thai": "การกำกับดูแลและตรวจสอบ",
+    "collocations": [
+     "regulatory oversight",
+     "strict oversight",
+     "lack of oversight"
+    ],
+    "example": "The legislative package introduces mandatory serial tracking requirements under the Chip Security Act and establishes tighter legislative **oversight** regarding export authorizations for countries deemed state concerns."
+   },
+   {
+    "word": "diverted",
+    "pos": "verb",
+    "definition": "turned away or redirected from an intended path, purpose, or destination",
+    "thai": "ถูกเบี่ยงเบนหรือเปลี่ยนเส้นทาง",
+    "collocations": [
+     "diverted funds",
+     "diverted traffic",
+     "be diverted elsewhere"
+    ],
+    "example": "The United States House of Representatives approved landmark legislation on Monday to prevent domestic artificial intelligence semiconductors from being **diverted** to China."
+   },
+   {
+    "word": "spire",
+    "pos": "noun",
+    "definition": "a tall, sharply pointed structure on top of a tower, church, or temple roof",
+    "thai": "ยอดแหลมของอาคารหรือเจดีย์",
+    "collocations": [
+     "towering spire",
+     "central spire",
+     "cathedral spire"
+    ],
+    "example": "The historical complex is widely celebrated for its towering central **spire**, which features elaborate porcelain mosaic ornamentation."
+   },
+   {
+    "word": "traction",
+    "pos": "noun",
+    "definition": "the extent to which an idea, product, or plan gains acceptance and momentum",
+    "thai": "แรงขับเคลื่อนหรือความนิยมที่เพิ่มขึ้น",
+    "collocations": [
+     "gain traction",
+     "lose traction",
+     "commercial traction"
+    ],
+    "example": "Despite these hurdles, ongoing public and private investments are gaining steady commercial **traction**."
+   },
+   {
+    "word": "counterparts",
+    "pos": "noun",
+    "definition": "people or things that have the same purpose or role in another setting",
+    "thai": "คู่เทียบหรือสิ่งที่ทำหน้าที่เทียบเท่ากัน",
+    "collocations": [
+     "foreign counterparts",
+     "industry counterparts",
+     "traditional counterparts"
+    ],
+    "example": "Because light packets move with minimal resistance through micro-fabricated glass waveguides, optical circuits generate negligible heat compared to their silicon **counterparts**."
+   },
+   {
+    "word": "vulnerability",
+    "pos": "noun",
+    "definition": "a weakness that makes someone or something open to attack or harm",
+    "thai": "จุดอ่อนหรือความล่อแหลม",
+    "collocations": [],
+    "example": "Ukrainian defense leadership noted that targeting this critical junction exploited a vital structural __vulnerability__."
+   },
+   {
+    "word": "systematically",
+    "pos": "adverb",
+    "definition": "done according to a fixed plan or ordered method",
+    "thai": "อย่างเป็นระบบ",
+    "collocations": [],
+    "example": "Ukrainian defense authorities emphasized that operations against the crossing will persist __systematically__ to isolate Crimea militarily."
+   },
+   {
+    "word": "retaliate",
+    "pos": "verb",
+    "definition": "to strike back or take harmful action in response to an attack",
+    "thai": "ตอบโต้หรือแก้แค้น",
+    "collocations": [],
+    "example": "Displaced rail passengers are currently transported across the Kerch Strait using ferries, while Moscow claimed separate __retaliatory__ strikes against a Ukrainian bridge along the Dnipro River in Zaporizhzhia."
+   },
+   {
+    "word": "broader",
+    "pos": "adjective",
+    "definition": "wider in range, scope, or general application",
+    "thai": "ที่กว้างขึ้นหรือรอบด้านขึ้น",
+    "collocations": [],
+    "example": "Despite rising energy prices and __broader__ economic uncertainties, the developer plans to transfer 60 percent of total residential sales value to owners before year-end."
+   }
+  ],
+  "activity": {
+   "instructions": "Complete each sentence using one word from the box: [counterparts, distinctive, diverted, oversight, resonance, traction].",
+   "items": [
+    "The new electric delivery van is finally gaining ______ among city logistics firms.",
+    "Senior bank managers met their European ______ to agree on updated compliance standards.",
+    "Because of emergency repair work, water supplies were temporarily ______ to an older reservoir.",
+    "The architectural committee was praised for its sharp ______ of the massive airport expansion project.",
+    "His heartfelt speech about community spirit created a powerful ______ among older neighborhood residents.",
+    "The historic hotel is famous for its ______ facade made of hand-carved local limestone."
+   ],
+   "answers": [
+    "traction",
+    "counterparts",
+    "diverted",
+    "oversight",
+    "resonance",
+    "distinctive"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "The ancient temple spire was illuminated during the festival, attracting hundreds from tourists.",
+    "corrected": "The ancient temple spire was illuminated during the festival, attracting hundreds of tourists.",
+    "reason": "preposition: 'hundreds of' is required instead of 'hundreds from'."
+   },
+   {
+    "sentence": "The military decided to retaliate against the sudden base attack by launching an immediate airstrike.",
+    "corrected": "The military decided to retaliate for the sudden base attack by launching an immediate airstrike.",
+    "reason": "collocation: English speakers 'retaliate against an enemy', but 'retaliate for an action'."
+   },
+   {
+    "sentence": "The engineer explained the bridge's main vulnerability to the construction team clear.",
+    "corrected": "The engineer explained the bridge's main vulnerability to the construction team clearly.",
+    "reason": "word form: the verb 'explained' requires the adverb 'clearly'."
+   },
+   {
+    "sentence": "Technicians systematically inspected each solar panel to ensure maximum energetic efficiency.",
+    "corrected": "Technicians systematically inspected each solar panel to ensure maximum energy efficiency.",
+    "reason": "collocation: the standard compound noun is 'energy efficiency', not 'energetic efficiency'."
+   },
+   {
+    "sentence": "In broader perspective, the economic downturn had little impact on downtown property values.",
+    "corrected": "In a broader perspective, the economic downturn had little impact on downtown property values.",
+    "reason": "articles: the singular countable noun phrase requires the indefinite article 'a'."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "In Spanish-speaking cultures, bonds of kinship and companionship are woven deeply into everyday speech and weekend gatherings. Casual greetings and warm familial terms frequently blur the line between relatives and close friends.",
+   "phrases": [
+    {
+     "phrase": "Mi gente",
+     "pronunciation": "mee HEN-tay",
+     "meaning": "My people; my close circle of family or lifelong friends."
+    },
+    {
+     "phrase": "¿Cómo está la familia?",
+     "pronunciation": "KOH-moh ehs-TAH lah fah-MEE-lyah",
+     "meaning": "How is the family doing?"
+    },
+    {
+     "phrase": "Somos como hermanos.",
+     "pronunciation": "SOH-mohs KOH-moh ehr-MAH-nohs",
+     "meaning": "We are like brothers and sisters."
+    }
+   ],
+   "root": {
+    "root": "amicus",
+    "meaning": "friend",
+    "english_words": "amicable, amity, amiable",
+    "note": "This Latin base evolved into the Spanish noun 'amigo', inspiring English terms that denote friendliness and cooperation."
+   },
+   "borrowed": {
+    "word": "compadre",
+    "note": "Originally designating a child's godfather, English speakers now casually borrow it to describe a trusted buddy."
+   },
+   "curious": {
+    "word": "amigovio",
+    "pronunciation": "ah-mee-GOH-vyoh",
+    "meaning": "A casual partner who is more than a regular friend but less than a formal partner.",
+    "note": "Formed by blending 'amigo' (friend) and 'novio' (partner), it mirrors the modern English concept of 'friends with benefits'."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 408,
+  "world_1": 199,
+  "world_2": 179,
+  "thailand_1": 191,
+  "thailand_2": 170,
+  "feature": 362,
+  "real_english": 300,
+  "language_lab": 162,
+  "other_language": 146,
+  "word_bank": 447,
+  "total": 2758
+ },
+ "notes": [
+  "dropped 'dispel' from star_words: it does not appear in the articles",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 408 words (target 470–510)",
+  "world_1: 199 words (target 140–160)",
+  "world_2: 179 words (target 140–160)",
+  "thailand_1: 191 words (target 140–160)",
+  "whole issue: 2758 words (target 2300–2700)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: ok"
+ ],
+ "fallback_used": false
+}
