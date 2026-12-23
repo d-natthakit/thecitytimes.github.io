@@ -1,0 +1,871 @@
+{
+ "plan": {
+  "date": "2026-12-23",
+  "date_long": "Wednesday, 23 December 2026",
+  "weekday": "Wed",
+  "issue_no": 55,
+  "language": "French",
+  "phrase_theme": "family & friends",
+  "feature": "Arts & Entertainment",
+  "opinion": "say_it_better",
+  "setting": "meetings & calls",
+  "activity": "Word forms",
+  "trap": "Tenses & time expressions",
+  "avoid_star_words": [
+   "accountability",
+   "align",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "arduous",
+   "austere",
+   "backlog",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "breaching",
+   "break the ice",
+   "breakthrough",
+   "broader",
+   "buffer zone",
+   "cascades",
+   "catalyst",
+   "catastrophe",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "communal",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "consecutive",
+   "containment",
+   "contamination",
+   "contentious",
+   "contingency",
+   "counterparts",
+   "counterproductive",
+   "culmination",
+   "culpability",
+   "curation",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "defiance",
+   "deliberate",
+   "deploy",
+   "deposed",
+   "deprivation",
+   "desecration",
+   "detonate",
+   "digital footprints",
+   "discrepancy",
+   "discretion",
+   "disparity",
+   "dispatched",
+   "disproportionate",
+   "dispute",
+   "distinctive",
+   "divergent",
+   "diversify",
+   "divert",
+   "diverted",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "enclosure",
+   "encroached",
+   "enriching",
+   "escalate",
+   "escalation",
+   "etiquette",
+   "expedite",
+   "fallout",
+   "fluctuations",
+   "foster",
+   "fragility",
+   "fraught",
+   "frictionless",
+   "frown upon",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "immersive",
+   "impasse",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "indictment",
+   "infringes",
+   "insurgency",
+   "intensified",
+   "intervention",
+   "intrusive",
+   "leverage",
+   "literacy",
+   "lucrative",
+   "malnourished",
+   "mandate",
+   "measured",
+   "mitigate",
+   "navigate",
+   "opt for",
+   "opt out",
+   "ousting",
+   "overdue",
+   "overhaul",
+   "oversight",
+   "overwhelming",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "proactive",
+   "prominent",
+   "prompted",
+   "reassure",
+   "rebalancing",
+   "rebuke",
+   "recurrent",
+   "rehabilitation",
+   "relinquish",
+   "replenish",
+   "reprimanded",
+   "resignation",
+   "resilience",
+   "resonance",
+   "retaliate",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scrutiny",
+   "sedentary",
+   "settle",
+   "shattered",
+   "shortfall",
+   "skeptical",
+   "sluggish",
+   "spillover",
+   "spire",
+   "stagnant",
+   "stalemate",
+   "standoff",
+   "stellar",
+   "stifling",
+   "stipulation",
+   "streamline",
+   "strenuous",
+   "substance",
+   "surpass",
+   "suspended",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "tensions",
+   "toll",
+   "traction",
+   "trafficked",
+   "transformative",
+   "tributary",
+   "turnaround",
+   "ubiquitous",
+   "unanimous",
+   "unauthorized",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unplug",
+   "unprecedented",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrelenting",
+   "unsolicited",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "volatile",
+   "vulnerability"
+  ],
+  "review_pool": [
+   {
+    "word": "distinctive",
+    "taught_date": "2026-12-22",
+    "days_ago": 1
+   },
+   {
+    "word": "resonance",
+    "taught_date": "2026-12-22",
+    "days_ago": 1
+   },
+   {
+    "word": "oversight",
+    "taught_date": "2026-12-22",
+    "days_ago": 1
+   },
+   {
+    "word": "diverted",
+    "taught_date": "2026-12-22",
+    "days_ago": 1
+   },
+   {
+    "word": "spire",
+    "taught_date": "2026-12-22",
+    "days_ago": 1
+   },
+   {
+    "word": "traction",
+    "taught_date": "2026-12-22",
+    "days_ago": 1
+   },
+   {
+    "word": "counterparts",
+    "taught_date": "2026-12-22",
+    "days_ago": 1
+   },
+   {
+    "word": "trafficked",
+    "taught_date": "2026-12-20",
+    "days_ago": 3
+   },
+   {
+    "word": "prompted",
+    "taught_date": "2026-12-20",
+    "days_ago": 3
+   },
+   {
+    "word": "tributary",
+    "taught_date": "2026-12-20",
+    "days_ago": 3
+   },
+   {
+    "word": "enclosure",
+    "taught_date": "2026-12-20",
+    "days_ago": 3
+   },
+   {
+    "word": "diversify",
+    "taught_date": "2026-12-20",
+    "days_ago": 3
+   },
+   {
+    "word": "fluctuations",
+    "taught_date": "2026-12-20",
+    "days_ago": 3
+   },
+   {
+    "word": "overdue",
+    "taught_date": "2026-12-20",
+    "days_ago": 3
+   },
+   {
+    "word": "settle",
+    "taught_date": "2026-12-20",
+    "days_ago": 3
+   },
+   {
+    "word": "toll",
+    "taught_date": "2026-12-16",
+    "days_ago": 7
+   },
+   {
+    "word": "stifling",
+    "taught_date": "2026-12-16",
+    "days_ago": 7
+   },
+   {
+    "word": "scrutiny",
+    "taught_date": "2026-12-16",
+    "days_ago": 7
+   },
+   {
+    "word": "unrelenting",
+    "taught_date": "2026-12-16",
+    "days_ago": 7
+   },
+   {
+    "word": "cascades",
+    "taught_date": "2026-12-16",
+    "days_ago": 7
+   },
+   {
+    "word": "lucrative",
+    "taught_date": "2026-12-16",
+    "days_ago": 7
+   },
+   {
+    "word": "enriching",
+    "taught_date": "2026-12-16",
+    "days_ago": 7
+   },
+   {
+    "word": "tensions",
+    "taught_date": "2026-12-02",
+    "days_ago": 21
+   },
+   {
+    "word": "escalation",
+    "taught_date": "2026-12-02",
+    "days_ago": 21
+   },
+   {
+    "word": "desecration",
+    "taught_date": "2026-12-02",
+    "days_ago": 21
+   },
+   {
+    "word": "durability",
+    "taught_date": "2026-12-02",
+    "days_ago": 21
+   },
+   {
+    "word": "transformative",
+    "taught_date": "2026-12-02",
+    "days_ago": 21
+   },
+   {
+    "word": "resilience",
+    "taught_date": "2026-12-02",
+    "days_ago": 21
+   },
+   {
+    "word": "impunity",
+    "taught_date": "2026-12-02",
+    "days_ago": 21
+   },
+   {
+    "word": "encroached",
+    "taught_date": "2026-12-02",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Prepositions: 'Arrive At' vs. 'Arrive To'",
+   "Omitting 'The' Before Specific Shared Reports",
+   "Bored vs. Boring",
+   "Indirect Questions: Word Order After Question Words",
+   "Direct Translation: 'Take a Walk' vs. 'Walk Play'",
+   "Plural Form for Domestic Waste and Equipment",
+   "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns",
+   "Using 'Since' Instead of 'For' with Time Spans"
+  ],
+  "recent_opinions": [
+   "Should professional offices remove all internal email threads in favor of instant team chat platforms?",
+   "Proposing a Revised Delivery Timeline to an Internal Team",
+   "Requesting Payment for an Unpaid Invoice",
+   "Should professional teams ban internal work messaging outside standard office hours?",
+   "Declining an Extra Beverage at a Networking Reception",
+   "Should households switch to renewable energy providers even if monthly bills increase slightly?",
+   "Intervening to Keep a Virtual Meeting on Schedule",
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?",
+   "Suggesting a schedule adjustment during a meeting"
+  ],
+  "recent_features": [
+   "The Silent Revolution: How Photonic Computing Is Transforming Data Processing",
+   "Restorative Workday Rhythms: Simple Routines to Counteract Fatigue",
+   "Smart Cash Flow Strategies for Growing Enterprises",
+   "The Silent Friction: Reclaiming Focus in an Era of Digital Hyper-Connection",
+   "Exploring Global Flavors: A Working Professional's Guide to Culinary Etiquette",
+   "Creating Sustainable Eco-Friendly Habits at Home",
+   "Mastering the Art of Constructive Gallery Visits",
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household",
+   "The Art of Constructive Critique: Navigating Feedback in Creative Projects"
+  ],
+  "recent_language_notes": [
+   "heure (Latin: hora)",
+   "rendez-vous",
+   "quinzaine",
+   "sentire (Latin)",
+   "chagrin",
+   "cafard",
+   "nubes",
+   "avalanche",
+   "grisaille",
+   "travail",
+   "bureau",
+   "métro-boulot-dodo",
+   "hospes (Latin)",
+   "concierge",
+   "pied-à-terre",
+   "tourner (Latin: tornare)",
+   "cul-de-sac",
+   "boussole",
+   "voie",
+   "route",
+   "dépaysement",
+   "vente (Latin: vendere)",
+   "boutique",
+   "lèche-vitrine",
+   "goût (Latin: gustus)",
+   "menu",
+   "terroir",
+   "café",
+   "croissant",
+   "flâner",
+   "parler",
+   "tête-à-tête",
+   "retrouvailles"
+  ],
+  "recent_news_titles": [
+   "Mohamed Mounir, star Egyptian singer, dies at 72",
+   "King of Egyptian pop Mohamed Mounir dies aged 72",
+   "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+   "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "Paris Hilton’s children wear Chud Thai during visit to Bangkok’s Wat Arun",
+   "Dusit Central Park eyes sale of all units",
+   "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+   "Hezbollah supporters stream into Beirut for anti-government protest",
+   "Serbia to seek international help over arms factory blast",
+   "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+   "Research offers shrimp disease breakthrough",
+   "Co-payment mulled for Gold Card scheme",
+   "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+   "Three survivors rescued after US boat strike in Pacific",
+   "China 'Dune' premiere canceled amid rumored costume furor",
+   "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+   "Anglo American copper mine in Chile ordered to suspend operations after spill",
+   "Thailand pushes for new Nong Khai-Laos railway bridge by 2030",
+   "Leatherback turtle nest with 126 eggs found on Phang Nga beach"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "DW",
+   "title": "US: Trump meets new Israeli PM Eisenkot for first time",
+   "url": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "BBC News",
+   "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "Al Jazeera",
+   "title": "Maradona’s medical team sentenced over football legend’s death",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_1 (second source)",
+   "source": "BBC News",
+   "title": "Six members of Maradona's medical team guilty of contributing to his death",
+   "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "world_2",
+   "source": "BBC News",
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_1",
+   "source": "Bangkok Post Business",
+   "title": "New Year tourism spending to hit B20.4bn",
+   "url": "https://www.bangkokpost.com/business/general/3377458/new-year-tourism-spending-to-hit-b204bn",
+   "thin": false
+  },
+  {
+   "id": "S7",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "BTS extends New Year services until 2am",
+   "url": "https://www.bangkokpost.com/thailand/general/3377346/bts-extends-new-year-services-until-2am",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "unconventional",
+   "collapsing",
+   "domestic",
+   "accommodate",
+   "immersive",
+   "aesthetic",
+   "accessible"
+  ],
+  "recycled_words": [
+   "tensions"
+  ],
+  "cover": {
+   "headline": "Israeli Prime Minister Eisenkot Meets US President Trump in Florida",
+   "paragraphs": [
+    "Israeli Prime Minister Gadi Eisenkot has met with US President Donald Trump at his Florida estate for the first face-to-face talks between the two leaders since Eisenkot **took office** twelve days ago. Eisenkot, who formed a minority coalition government after October elections, called Trump Israel's greatest friend. Trump described the new Israeli leader as a nice, tough guy, expressing confidence that the two governments would work well together.",
+    "Top of the agenda were rising Middle East __tensions__, particularly regarding policy toward Iran. Eisenkot reiterated his long-standing position that Iran must not acquire nuclear or **unconventional** weapons, signaling that Israel's strategic approach remains unchanged. For his part, Trump noted that there is no immediate plan for a military strike on Iran, emphasizing instead the continuing role of financial sanctions.",
+    "The leaders also addressed the situation in Syria. Trump stated that Israel will be granting back Syrian territory occupied since the fall of Bashar Assad's regime in late 2024. He noted that Syria's current administration wants Israeli forces off its land and mentioned that Washington has dismantled its sanctions against Damascus while encouraging normalized ties between Israel and Syria.",
+    "Regarding Gaza, the discussion touched upon Trump's peace proposal. Eisenkot maintained that reconstruction cannot begin until Hamas disarms, ruling out a troop withdrawal in the near future. Trump remarked that he would support continued Israeli ground operations if Hamas refuses to disarm, leaving the final decision to the Israeli prime minister.",
+    "The high-level visit occurs against a backdrop of domestic political instability in Israel. Former Prime Minister Benjamin Netanyahu has been encouraging public protests against Eisenkot's administration, which relies partly on votes from Arab-led parties. Meanwhile, Israeli defense officials dismissed recent claims by Netanyahu regarding a canceled strike on Iran, calling those allegations untrue."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Argentine Court Sentences Medical Staff Over Maradona's Death",
+    "paragraphs": [
+     "A court in Argentina has convicted six members of Diego Maradona's medical team for their role in the football legend's 2020 death. The healthcare professionals were found criminally responsible for failing to provide adequate care while Maradona was recovering at home from brain surgery. Sentences for the defendants range from three to ten years in prison.",
+     "Three of the staff members were found guilty of homicide with indirect intent, meaning they acted despite knowing their negligence could cause severe harm or death. This final ruling comes after an earlier trial suffered a **collapsing** failure when a judge violated courtroom rules by permitting documentary filming.",
+     "Family members expressed relief outside the courthouse following the verdict. While the defense team plans to appeal the decisions, local supporters gathered to celebrate the unanimous ruling, viewing it as long-awaited justice for the national icon."
+    ],
+    "source_ids": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "headline": "Strikes on Infrastructure Escalate Ahead of Planned Ceasefire",
+    "paragraphs": [
+     "Russia and Ukraine have intensified attacks on critical bridge infrastructure just prior to a scheduled 48-hour Christmas ceasefire. Drone strikes suspended transit across a key passage linking Russian-occupied mainland Ukraine to Crimea, while Russian air attacks targeted major transit routes in the southern city of Zaporizhzhia.",
+     "Ukrainian President Volodymyr Zelensky accused Russian forces of attempting to divide Zaporizhzhia by destroying its transit links across the Dnipro river. Local authorities reported six civilian fatalities from the recent strikes, alongside wide electrical outages affecting nearly sixty thousand households.",
+     "In response to the offensive, Ukraine deployed additional air defense systems and announced the successful launch of a **domestic** ballistic missile targeting a Russian military installation in Kherson. The temporary truce is set to begin Wednesday night, with two additional short ceasefires planned for New Year and Orthodox Christmas."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Tourism Authority Projects New Year Holiday Revenue Boost",
+    "paragraphs": [
+     "The Tourism Authority of Thailand expects holiday spending during the New Year period to reach over twenty billion baht. Officials attribute this projected growth to major countdown festivals hosted across five strategic destinations, including a historical celebration in Ayutthaya.",
+     "The total revenue estimate accounts for domestic trip spending as well as international arrival earnings, supported by a three percent increase in international flight capacity. However, tourism operators in destination areas like Khao Yai warn that economic **fluctuations** may lead travelers to choose short day-trips over overnight stays.",
+     "Despite ongoing concerns regarding visitor sentiment and recent flood impacts, regional authorities remain optimistic that seasonal cool weather will encourage last-minute bookings. Tourism agencies plan to continue leveraging cultural heritage events to stimulate economic activity nationwide."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   },
+   {
+    "headline": "Bangkok Trains Extend Operating Hours for New Year Celebrations",
+    "paragraphs": [
+     "Bangkok's BTS Green and Gold lines will extend their service hours until two in the morning on January first to **accommodate** late-night holiday celebrants. The operational adjustment covers all major transit lines, including Sukhumvit and Silom routes.",
+     "Final train departures will leave key interchange locations like Siam station shortly after two in the morning. Additionally, park-and-ride facilities at select terminus stations will operate continuously to support commuters attending celebrations across the capital.",
+     "Special parking privileges, including free overnight parking at Mo Chit station, have also been arranged. Transit authorities encourage passengers to use advanced single-journey tickets or smart cards to avoid queues during peak hours."
+    ],
+    "source_ids": [
+     "S7"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Designing Modern Stage Production: The Fusion of Art and Tech",
+   "paragraphs": [
+    "Modern theatrical productions and live performance venues are undergoing a quiet revolution. Gone are the days when stage design relied solely on painted wooden backdrops and static lighting setups. Today, contemporary theater craft blends structural design with modern digital technology to create **immersive** visual environments that deeply engage audiences.",
+    "At the center of this transformation is the integration of high-definition projection mapping and dynamic spatial audio. Set designers work alongside software engineers to build physical environments that appear to change shape in real time. Digital visual projection allows a single stage set to transition smoothly from an urban streetscape to an open forest without requiring lengthy scene changes or physical disruption.",
+    "Despite the rapid adoption of digital visual effects, physical stage design remains foundational. Today's creative teams focus heavily on texture, form, and material choices to maintain an authentic **aesthetic** quality. By combining tactile physical elements with projection techniques, directors can achieve striking visual balance without overwhelming the narrative core of the performance.",
+    "Furthermore, technological advances have made sophisticated stage techniques more **accessible** to medium-sized performance companies and regional venues. Lower equipment costs allow smaller artistic groups to experiment with modern lighting systems and digital backdrop media, enriching the broader cultural landscape beyond major commercial theater districts.",
+    "Looking ahead, live stage entertainment will continue to evolve as artistic teams refine these multidisciplinary tools. By maintaining a sharp focus on storytelling while thoughtfully integrating technology, performance directors ensure that live theater remains a compelling and relevant artistic medium for contemporary audiences."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Interruption During a Meeting",
+   "situation": "You need to politely interrupt a colleague during a virtual meeting to add critical information before the discussion moves forward.",
+   "formal": "Pardon the interruption, but may I briefly contribute a pertinent point regarding this item before we proceed?",
+   "neutral": "Sorry to jump in, but I'd like to add a quick detail on this topic before we move on.",
+   "casual": "Mind if I chime in real quick with a quick point on this before we change topics?",
+   "useful_phrases": [
+    "Pardon the interruption, but...",
+    "Sorry to jump in, but...",
+    "Mind if I chime in real quick..."
+   ]
+  },
+  "trap": {
+   "title": "Tenses: Using Present Simple for Current Ongoing Actions",
+   "wrong": "Right now, I discuss the project timeline with my international team.",
+   "right": "Right now, I am discussing the project timeline with my international team.",
+   "explanation": "Thai speakers often use the base verb form without progressive structures because Thai relies on time markers like ตอนนี้ to indicate current timing. In English, when describing an action happening at this exact moment, you must use the present continuous tense (be + verb-ing) rather than the present simple."
+  },
+  "word_bank": [
+   {
+    "word": "unconventional",
+    "pos": "adjective",
+    "definition": "different from what is normal, traditional, or widely accepted",
+    "thai": "นอกแบบแผน, ผิดแผกไปจากเดิม",
+    "collocations": [
+     "unconventional methods",
+     "unconventional approach",
+     "unconventional warfare"
+    ],
+    "example": "Eisenkot reiterated his long-standing position that Iran must not acquire nuclear or **unconventional** weapons, signaling that Israel's strategic approach remains unchanged."
+   },
+   {
+    "word": "collapsing",
+    "pos": "adjective",
+    "definition": "failing completely or suddenly breaking down",
+    "thai": "ที่พังทลาย, ที่ล้มเหลวอย่างกะทันหัน",
+    "collocations": [
+     "collapsing economy",
+     "collapsing structure",
+     "collapsing system"
+    ],
+    "example": "This final ruling comes after an earlier trial suffered a **collapsing** failure when a judge violated courtroom rules by permitting documentary filming."
+   },
+   {
+    "word": "domestic",
+    "pos": "adjective",
+    "definition": "relating to the inside of a particular country; not foreign",
+    "thai": "ภายในประเทศ",
+    "collocations": [
+     "domestic market",
+     "domestic politics",
+     "domestic flight"
+    ],
+    "example": "The high-level visit occurs against a backdrop of domestic political instability in Israel."
+   },
+   {
+    "word": "accommodate",
+    "pos": "verb",
+    "definition": "to provide what is needed; to make room for or fit in",
+    "thai": "รองรับ, อำนวยความสะดวก",
+    "collocations": [
+     "accommodate requests",
+     "accommodate guests",
+     "accommodate needs"
+    ],
+    "example": "Bangkok's BTS Green and Gold lines will extend their service hours until two in the morning on January first to **accommodate** late-night holiday celebrants."
+   },
+   {
+    "word": "immersive",
+    "pos": "adjective",
+    "definition": "surrounding an audience so they feel entirely involved in an experience",
+    "thai": "ที่ให้ความรู้สึกสมจริงและกลมกลืน",
+    "collocations": [
+     "immersive experience",
+     "immersive technology",
+     "immersive environment"
+    ],
+    "example": "Today, contemporary theater craft blends structural design with modern digital technology to create **immersive** visual environments that deeply engage audiences."
+   },
+   {
+    "word": "aesthetic",
+    "pos": "noun",
+    "definition": "an artistic style, visual appearance, or guiding set of beauty principles",
+    "thai": "ความงดงาม, สุนทรียภาพ",
+    "collocations": [
+     "visual aesthetic",
+     "modern aesthetic",
+     "aesthetic appeal"
+    ],
+    "example": "Today's creative teams focus heavily on texture, form, and material choices to maintain an authentic **aesthetic** quality."
+   },
+   {
+    "word": "accessible",
+    "pos": "adjective",
+    "definition": "easy to obtain, enter, use, or understand",
+    "thai": "เข้าถึงได้ง่าย",
+    "collocations": [
+     "easily accessible",
+     "accessible to everyone",
+     "accessible format"
+    ],
+    "example": "Furthermore, technological advances have made sophisticated stage techniques more **accessible** to medium-sized performance companies and regional venues."
+   },
+   {
+    "word": "tensions",
+    "pos": "noun",
+    "definition": "feelings of anger, hostility, or strain between groups or individuals",
+    "thai": "ความตึงเครียด",
+    "collocations": [],
+    "example": "Top of the agenda were rising Middle East __tensions__, particularly regarding policy toward Iran."
+   }
+  ],
+  "activity": {
+   "instructions": "Complete each sentence by changing the base word in brackets into the correct word form.",
+   "items": [
+    "The young director gained fame by solving production problems ______ throughout his debut film. (unconventional)",
+    "Engineers were alarmed by the sudden ______ of the support beam during rehearsal. (collapsing)",
+    "The city decided to invest ______ in green public transport this year. (domestic)",
+    "The hotel provided spacious ______ for all visiting performers. (accommodate)",
+    "Virtual reality headsets allow users to ______ themselves in ancient history lessons. (immersive)",
+    "City planners are working to improve the ______ of historic train stations. (accessible)"
+   ],
+   "answers": [
+    "unconventionally",
+    "collapse",
+    "domestically",
+    "accommodations",
+    "immerse",
+    "accessibility"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "The two leaders held talks to reduce geopolitical tensions in the Middle East.",
+    "corrected": "The two leaders held talks to reduce geopolitical tensions in the Middle East.",
+    "reason": "Correct sentence"
+   },
+   {
+    "sentence": "The museum curator chose the paintings purely for their aesthetic value.",
+    "corrected": "The museum curator chose the paintings purely for their aesthetic value.",
+    "reason": "Correct sentence"
+   },
+   {
+    "sentence": "Organizers struggled to accommodate with the large crowd at the festival.",
+    "corrected": "Organizers struggled to accommodate the large crowd at the festival.",
+    "reason": "The transitive verb accommodate takes a direct object without the preposition with."
+   },
+   {
+    "sentence": "Officials are concerned about rising tension between neighboring communities.",
+    "corrected": "Officials are concerned about rising tensions between neighboring communities.",
+    "reason": "The plural noun tensions commonly describes ongoing political strain or hostility."
+   },
+   {
+    "sentence": "The new transit system will make remote districts more accessible for workers.",
+    "corrected": "The new transit system will make remote districts more accessible to workers.",
+    "reason": "The adjective accessible typically pairs with the preposition to when indicating availability."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "French culture places deep value on warm bonds with family and close lifelong companions. Here are essential everyday expressions used when speaking about relatives and friends.",
+   "phrases": [
+    {
+     "phrase": "mon pote",
+     "pronunciation": "mohn pot",
+     "meaning": "my buddy / my mate"
+    },
+    {
+     "phrase": "chez mes parents",
+     "pronunciation": "shay may pah-rahn",
+     "meaning": "at my parents' place"
+    },
+    {
+     "phrase": "on est très proches",
+     "pronunciation": "ohn ay treh prosh",
+     "meaning": "we are very close"
+    }
+   ],
+   "root": {
+    "root": "ami (Latin: amicus)",
+    "meaning": "friend",
+    "english_words": "amiable, amicable, amity",
+    "note": "This root highlights goodwill, kindness, and harmonious relationships across Latin-derived vocabulary."
+   },
+   "borrowed": {
+    "word": "fiancé",
+    "note": "Borrowed directly into English, it originally stems from the Old French verb meaning to promise or trust."
+   },
+   "curious": {
+    "word": "frérot",
+    "pronunciation": "fray-roh",
+    "meaning": "little brother or very close male friend",
+    "note": "This endearing slang term blends family loyalty with deep everyday friendship."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 291,
+  "world_1": 140,
+  "world_2": 135,
+  "thailand_1": 123,
+  "thailand_2": 105,
+  "feature": 250,
+  "real_english": 173,
+  "language_lab": 149,
+  "other_language": 113,
+  "word_bank": 295,
+  "total": 1935
+ },
+ "notes": [
+  "dropped 'take office' from star_words: it does not appear in the articles",
+  "dropped 'counterparts' from recycled_words: it does not appear in the articles",
+  "dropped 'lucreative' from recycled_words: it does not appear in the articles",
+  "dropped 'fluctuations' from recycled_words: it does not appear in the articles",
+  "★ words repeated within 30 days: immersive",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 291 words (target 470–510)",
+  "thailand_1: 123 words (target 140–160)",
+  "thailand_2: 105 words (target 140–160)",
+  "feature: 250 words (target 310–370)",
+  "real_english: 173 words (target 260–320)",
+  "other_language: 113 words (target 140–190)",
+  "whole issue: 1935 words (target 2300–2700)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok",
+  "gemini-3.8-flash: ok"
+ ],
+ "fallback_used": false
+}
