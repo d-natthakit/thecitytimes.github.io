@@ -1,0 +1,844 @@
+{
+ "plan": {
+  "date": "2026-12-24",
+  "date_long": "Thursday, 24 December 2026",
+  "weekday": "Thu",
+  "issue_no": 56,
+  "language": "Italian",
+  "phrase_theme": "family & friends",
+  "feature": "Home / Environment",
+  "opinion": "two_takes",
+  "setting": "",
+  "activity": "Synonym choice",
+  "trap": "Countable/uncountable & plurals",
+  "avoid_star_words": [
+   "accessible",
+   "accommodate",
+   "accountability",
+   "aesthetic",
+   "align",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "arduous",
+   "austere",
+   "backlog",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "breaching",
+   "break the ice",
+   "breakthrough",
+   "broader",
+   "buffer zone",
+   "cascades",
+   "catalyst",
+   "catastrophe",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "collapsing",
+   "communal",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "consecutive",
+   "containment",
+   "contamination",
+   "contentious",
+   "contingency",
+   "counterparts",
+   "counterproductive",
+   "culpability",
+   "curation",
+   "curriculum",
+   "custodian",
+   "defectors",
+   "defiance",
+   "deliberate",
+   "deploy",
+   "deposed",
+   "deprivation",
+   "desecration",
+   "detonate",
+   "digital footprints",
+   "discrepancy",
+   "discretion",
+   "dispatched",
+   "disproportionate",
+   "dispute",
+   "distinctive",
+   "divergent",
+   "diversify",
+   "divert",
+   "diverted",
+   "domestic",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "enclosure",
+   "encroached",
+   "enriching",
+   "escalation",
+   "etiquette",
+   "expedite",
+   "fallout",
+   "fluctuations",
+   "foster",
+   "fragility",
+   "fraught",
+   "frictionless",
+   "frown upon",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "immersive",
+   "impasse",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "indictment",
+   "infringes",
+   "insurgency",
+   "intensified",
+   "intervention",
+   "intrusive",
+   "leverage",
+   "literacy",
+   "lucrative",
+   "malnourished",
+   "mandate",
+   "measured",
+   "mitigate",
+   "navigate",
+   "opt for",
+   "opt out",
+   "ousting",
+   "overdue",
+   "overhaul",
+   "oversight",
+   "overwhelming",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "proactive",
+   "prominent",
+   "prompted",
+   "reassure",
+   "rebalancing",
+   "rebuke",
+   "recurrent",
+   "rehabilitation",
+   "relinquish",
+   "replenish",
+   "reprimanded",
+   "resignation",
+   "resilience",
+   "resonance",
+   "retaliate",
+   "sabotage",
+   "salvage",
+   "scavenge",
+   "scrutiny",
+   "sedentary",
+   "settle",
+   "shattered",
+   "shortfall",
+   "skeptical",
+   "sluggish",
+   "spillover",
+   "spire",
+   "stagnant",
+   "standoff",
+   "stellar",
+   "stifling",
+   "stipulation",
+   "streamline",
+   "strenuous",
+   "substance",
+   "surpass",
+   "suspended",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "tensions",
+   "toll",
+   "traction",
+   "trafficked",
+   "transformative",
+   "tributary",
+   "turnaround",
+   "ubiquitous",
+   "unanimous",
+   "unauthorized",
+   "unconventional",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unplug",
+   "unprecedented",
+   "unravel",
+   "unraveling",
+   "unravels",
+   "unrelenting",
+   "unsolicited",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "volatile",
+   "vulnerability"
+  ],
+  "review_pool": [
+   {
+    "word": "unconventional",
+    "taught_date": "2026-12-23",
+    "days_ago": 1
+   },
+   {
+    "word": "collapsing",
+    "taught_date": "2026-12-23",
+    "days_ago": 1
+   },
+   {
+    "word": "domestic",
+    "taught_date": "2026-12-23",
+    "days_ago": 1
+   },
+   {
+    "word": "accommodate",
+    "taught_date": "2026-12-23",
+    "days_ago": 1
+   },
+   {
+    "word": "immersive",
+    "taught_date": "2026-12-23",
+    "days_ago": 1
+   },
+   {
+    "word": "aesthetic",
+    "taught_date": "2026-12-23",
+    "days_ago": 1
+   },
+   {
+    "word": "accessible",
+    "taught_date": "2026-12-23",
+    "days_ago": 1
+   },
+   {
+    "word": "defiance",
+    "taught_date": "2026-12-21",
+    "days_ago": 3
+   },
+   {
+    "word": "unprecedented",
+    "taught_date": "2026-12-21",
+    "days_ago": 3
+   },
+   {
+    "word": "fraught",
+    "taught_date": "2026-12-21",
+    "days_ago": 3
+   },
+   {
+    "word": "spillover",
+    "taught_date": "2026-12-21",
+    "days_ago": 3
+   },
+   {
+    "word": "vulnerability",
+    "taught_date": "2026-12-21",
+    "days_ago": 3
+   },
+   {
+    "word": "breakthrough",
+    "taught_date": "2026-12-21",
+    "days_ago": 3
+   },
+   {
+    "word": "overhaul",
+    "taught_date": "2026-12-21",
+    "days_ago": 3
+   },
+   {
+    "word": "replenish",
+    "taught_date": "2026-12-21",
+    "days_ago": 3
+   },
+   {
+    "word": "buffer zone",
+    "taught_date": "2026-12-17",
+    "days_ago": 7
+   },
+   {
+    "word": "divergent",
+    "taught_date": "2026-12-17",
+    "days_ago": 7
+   },
+   {
+    "word": "rebalancing",
+    "taught_date": "2026-12-17",
+    "days_ago": 7
+   },
+   {
+    "word": "sustainable",
+    "taught_date": "2026-12-17",
+    "days_ago": 7
+   },
+   {
+    "word": "opt out",
+    "taught_date": "2026-12-17",
+    "days_ago": 7
+   },
+   {
+    "word": "resignation",
+    "taught_date": "2026-12-17",
+    "days_ago": 7
+   },
+   {
+    "word": "consecutive",
+    "taught_date": "2026-12-17",
+    "days_ago": 7
+   },
+   {
+    "word": "scrutiny",
+    "taught_date": "2026-12-17",
+    "days_ago": 7
+   }
+  ],
+  "recent_traps": [
+   "Tenses: Using Present Simple for Current Ongoing Actions",
+   "Prepositions: 'Arrive At' vs. 'Arrive To'",
+   "Omitting 'The' Before Specific Shared Reports",
+   "Bored vs. Boring",
+   "Indirect Questions: Word Order After Question Words",
+   "Direct Translation: 'Take a Walk' vs. 'Walk Play'",
+   "Plural Form for Domestic Waste and Equipment",
+   "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Garbage' or 'Trash' as Plural Nouns"
+  ],
+  "recent_opinions": [
+   "Interruption During a Meeting",
+   "Should professional offices remove all internal email threads in favor of instant team chat platforms?",
+   "Proposing a Revised Delivery Timeline to an Internal Team",
+   "Requesting Payment for an Unpaid Invoice",
+   "Should professional teams ban internal work messaging outside standard office hours?",
+   "Declining an Extra Beverage at a Networking Reception",
+   "Should households switch to renewable energy providers even if monthly bills increase slightly?",
+   "Intervening to Keep a Virtual Meeting on Schedule",
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom",
+   "Should households compost their organic kitchen waste at home?"
+  ],
+  "recent_features": [
+   "Designing Modern Stage Production: The Fusion of Art and Tech",
+   "The Silent Revolution: How Photonic Computing Is Transforming Data Processing",
+   "Restorative Workday Rhythms: Simple Routines to Counteract Fatigue",
+   "Smart Cash Flow Strategies for Growing Enterprises",
+   "The Silent Friction: Reclaiming Focus in an Era of Digital Hyper-Connection",
+   "Exploring Global Flavors: A Working Professional's Guide to Culinary Etiquette",
+   "Creating Sustainable Eco-Friendly Habits at Home",
+   "Mastering the Art of Constructive Gallery Visits",
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide",
+   "Creating a Sustainable Home: Simple Habits for Every Household"
+  ],
+  "recent_language_notes": [
+   "ora",
+   "tempo",
+   "mezzogiorno",
+   "curare",
+   "influenza",
+   "colpo d'aria",
+   "anima",
+   "graffiti",
+   "magone",
+   "tempus",
+   "sirocco",
+   "chemtrail",
+   "planum",
+   "fiasco",
+   "apericena",
+   "labor",
+   "agenda",
+   "pendolare",
+   "hospes",
+   "reception",
+   "abbiocco",
+   "via",
+   "piazza",
+   "vicolo",
+   "ducere",
+   "gondola",
+   "struscio",
+   "merx",
+   "fresco",
+   "Mercatino",
+   "gustus",
+   "al dente",
+   "scarpetta",
+   "espresso",
+   "barista",
+   "pausa",
+   "parlare",
+   "cappuccino",
+   "magari"
+  ],
+  "recent_news_titles": [
+   "US: Trump meets new Israeli PM Eisenkot for first time",
+   "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+   "Maradona’s medical team sentenced over football legend’s death",
+   "Six members of Maradona's medical team guilty of contributing to his death",
+   "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "New Year tourism spending to hit B20.4bn",
+   "BTS extends New Year services until 2am",
+   "Mohamed Mounir, star Egyptian singer, dies at 72",
+   "King of Egyptian pop Mohamed Mounir dies aged 72",
+   "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+   "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "Paris Hilton’s children wear Chud Thai during visit to Bangkok’s Wat Arun",
+   "Dusit Central Park eyes sale of all units",
+   "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+   "Hezbollah supporters stream into Beirut for anti-government protest",
+   "Serbia to seek international help over arms factory blast",
+   "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+   "Research offers shrimp disease breakthrough",
+   "Co-payment mulled for Gold Card scheme"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "Al Jazeera",
+   "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "BBC News",
+   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "BBC News",
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "DW",
+   "title": "Catherine Pollard sworn in as UN's first female interim leader",
+   "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Bangkok Post Business",
+   "title": "SEC boosts cyberdefences as threats grow",
+   "url": "https://www.bangkokpost.com/business/investment/3378017/sec-boosts-cyberdefences-as-threats-grow",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "Committee asks govt to map risks",
+   "url": "https://www.bangkokpost.com/thailand/general/3377960/committee-asks-govt-to-map-risks",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "reprisals",
+   "deadlock",
+   "takeover",
+   "roadmap",
+   "scam",
+   "subsidy",
+   "reassurance",
+   "sustainable"
+  ],
+  "recycled_words": [],
+  "cover": {
+   "headline": "A Deadly Wave of Missile Attacks Strikes Ukraine Before Christmas Ceasefire Begins",
+   "paragraphs": [
+    "Heavy Russian air attacks struck cities across Ukraine late Tuesday into Wednesday, killing at least 20 people and injuring dozens more just hours before a planned 48-hour Christmas truce took effect. Ukrainian President Volodymyr Zelenskyy denounced the barrage as extreme cruelty, noting that Moscow launched 36 ballistic missiles, 40 cruise missiles, and over 240 drones against civilian and transport infrastructure.",
+    "The strikes targeted four districts in the capital city of Kyiv, killing six residents and wounding at least 14 others, including a six-year-old child. In the Podilskyi district, four people died when a road was hit, causing 14 vehicles to burst into flames. Another victim was discovered in the courtyard of an apartment building, while rescue crews searched under the rubble of hit residential structures to extract trapped families.",
+    "Beyond the capital, violent strikes hit Zaporizhzhia and Dnipro. In Zaporizhzhia, a drone strike on an apartment complex killed seven people, including a mother and her two daughters. Across the nation, hundreds of thousands of residents woke up on Wednesday morning without running water or electricity as power grids collapsed under the heavy assault.",
+    "The international community reacted with immediate anger. Canada summoned Russia's ambassador in Ottawa after a Russian drone hit a Canadian diplomatic residential building in Kyiv. Canadian Foreign Minister Anita Anand condemned the strike, calling any threat to diplomatic personnel indefensible. Meanwhile, the International Committee of the Red Cross condemned an attack that struck its primary office in the capital, which Ukrainian officials called an assault on basic human life.",
+    "President Zelenskyy highlighted that defending against ballistic attacks remains difficult due to a global shortage of air defense interceptors, though Ukrainian aviation and electronic warfare units successfully shot down numerous drones and cruise missiles. Despite the violence, Moscow's Defence Ministry confirmed that its forces began observing the truce at 21:00 GMT on Wednesday. Both nations warned of potential __**reprisals__** if the other side breaks the agreement. This 48-hour pause is the first of three planned temporary truces brokered by the United States, with further pauses scheduled over the New Year and Orthodox Christmas in January."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "US President Signals No Immediate Military Action Against Iran After Meeting Israeli Leader",
+    "paragraphs": [
+     "US President Donald Trump announced there are no immediate plans for further military action against Iran following talks with Israel's new Prime Minister Gadi Eisenkot at Mar-a-Lago in Florida. The meeting focused on regional security and the ongoing Gaza peace initiative.",
+     "Prime Minister Eisenkot stated that preventing Iran from acquiring a nuclear weapon remains his top priority, though he noted that targeting regime change had been a strategic mistake. While Eisenkot warned of heavy consequences if anyone uses **unconventional** weapons, he clarified that chemical threats are not direct or immediate. Iran denied seeking nuclear or chemical capabilities, accusing opponents of trying to justify hostility.",
+     "Regarding Gaza, Eisenkot reaffirmed his commitment to Trump's peace plan requiring Hamas to disarm. Although Trump stated he would support Israel if it chooses to act against Hamas, he emphasized that decisions regarding military action remain in Israel's hands."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Diplomat Catherine Pollard Sworn In as First Female Interim Leader of the United Nations",
+    "paragraphs": [
+     "Guyanese diplomat Catherine Pollard has been sworn in as the interim leader of the United Nations, becoming the first woman to lead the organization in its 81-year history. She will serve a two-month term starting January 1, following the conclusion of Secretary-General Antonio Guterres's tenure.",
+     "The temporary appointment occurred because world powers on the UN Security Council reached a diplomatic **deadlock**. Across 11 informal votes since the summer, member nations failed to agree on a permanent successor, as no candidate secured support from all five veto-wielding permanent members amid international political tensions.",
+     "Pollard emphasized that while the leadership is transitioning, the UN's global work cannot face interruption. General Assembly President Khalilur Rahman confirmed she will hold full leadership authority during this temporary period while urging nations to select a permanent leader soon."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Thai Regulator Strengthens Cybersecurity Rules to Counter Financial Scams and AI Threats",
+    "paragraphs": [
+     "Thailand's Securities and Exchange Commission (SEC) is introducing stricter security guidelines to protect financial market infrastructure, asset management firms, and individual investors from rising cyber-attacks. The measures aim to secure stock market operations and digital asset platforms against unauthorized access and system breaches.",
+     "Under the new rules, regulated businesses must implement multi-factor authentication, facial recognition, and complex passwords to prevent account **takeover** attacks. The SEC is also introducing network restrictions for high-risk systems and expanding web monitoring to detect stolen corporate credentials. Furthermore, the agency is working with the Electronic Transactions Development Agency to create a long-term **roadmap** to protect systems against future quantum decryption threats.",
+     "To combat online investment **scam** operations involving deepfake videos and artificial intelligence, the SEC is developing a public verification tool with Microsoft. The regulator is also partnering with LINE, Post Thailand, and local government departments to send public warnings, while taking legal action against unlicensed content creators offering unauthorized financial advice."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Parliamentary Committee Urges Government Action over Industrial Water Contamination",
+    "paragraphs": [
+     "A House committee on water management has asked the government to map pollution hazards in Prachin Buri and surrounding provinces. The move follows growing public fear over industrial waste dumping that threatens local agricultural land and water supplies.",
+     "Committee vice-chairman Jesdata Dontreesaernee proposed a two-step plan to resolve the crisis. The first step involves creating hazard maps to separate safe farming areas from contaminated zones. The second step provides a financial **subsidy** for affected farmers and aquaculture workers, allowing them to pause operations until chemical levels drop safely.",
+     "Lawmakers urged authorities to speed up water and seafood testing, warning that delays fuel public fear and harm the local economy. In response, the Interior Ministry confirmed a multi-agency approach to inspect factory sites, destroy unsafe agricultural goods, and shut down non-compliant facilities."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Designing Eco-Friendly Home Habits That Stand the Test of Time",
+   "paragraphs": [
+    "Creating an environmentally friendly home often starts with enthusiastic ambition, yet many household sustainability efforts falter after a few weeks. People frequently purchase complex sorting bins, expensive eco-friendly gadgets, or specialized cleaning products, only to find these additions inconvenient for daily routines. Building a truly green lifestyle requires shifting focus from dramatic overhauls toward practical, low-friction habits that seamlessly fit into everyday household management.",
+    "The key to long-term success lies in reducing home energy consumption through simple environmental adjustments. Setting air conditioning units just one degree higher, keeping filter units clean, and using natural daylight during morning hours significantly cuts monthly electricity demands. Additionally, installing simple water-saving nozzles on faucets reduces overall consumption without lowering household comfort. These subtle changes yield noticeable utility savings while protecting surrounding natural resources.",
+    "Managing everyday household waste also requires a practical, structured framework. Rather than attempting zero-waste living immediately, focus on eliminating single-use plastics from routine grocery trips and setting up a clear two-bin system for basic recyclables. Making recycling physical locations easily **accessible** near kitchen counters encourages consistent participation from every family member. Sorting waste becomes an automatic daily habit rather than a stressful chore.",
+    "Food management is another critical area where small changes create a massive environmental impact. Planning weekly meals before shopping prevents excessive food purchases that eventually end up in neighborhood landfills. Storing fresh produce correctly and designating a visible shelf in the refrigerator for items that need immediate consumption dramatically cuts organic waste while saving money.",
+    "Ultimately, home environmental stewardship is not about achieving complete perfection overnight. By establishing manageable routines, monitoring energy use, and making thoughtful purchasing choices, households provide clear **reassurance** to their families that modern living can be both comfortable and environmentally **sustainable**. Lasting green habits thrive when simplicity leads the way."
+   ],
+   "source_ids": []
+  },
+  "two_takes": {
+   "question": "Should residential communities enforce strict quiet hours starting at 9:00 PM on weekdays?",
+   "view_a": {
+    "title": "Essential Rest",
+    "text": "Establishing mandatory quiet hours by 9:00 PM is essential for supporting public health and worker productivity. Most adults need predictable rest to function effectively at their jobs the following morning. While critics may argue that strict rules limit individual freedom, shared residential spaces require clear boundaries to prevent disruptive noise from music, television, or late maintenance work. Enforcing an early quiet policy creates a peaceful environment where residents can genuinely unwind without facing unexpected disturbances from neighbors."
+   },
+   "view_b": {
+    "title": "Personal Flexibility",
+    "text": "Setting a strict 9:00 PM noise deadline fails to reflect modern work routines and diverse working hours. Many professionals return home late from evening shifts, commuting, or night classes, needing time to cook dinner or complete basic household chores. Although maintaining peaceful neighborhoods is important, an early cutoff creates unnecessary friction between neighbors over minor evening activities. Communities should rely on mutual respect and reasonable tolerance rather than rigid policies that penalize individuals with non-traditional schedules."
+   },
+   "phrases": [
+    {
+     "phrase": "While critics may argue that",
+     "function": "concession"
+    },
+    {
+     "phrase": "Most adults need",
+     "function": "hedging"
+    },
+    {
+     "phrase": "Although maintaining peaceful neighborhoods is important",
+     "function": "contrast"
+    }
+   ]
+  },
+  "trap": {
+   "title": "Countable vs. Uncountable: Pluralizing Household Waste",
+   "wrong": "Our apartment complex generates many wastes every single week.",
+   "right": "Our apartment complex generates a lot of waste every single week.",
+   "explanation": "Thai speakers often add an 's' to uncountable nouns like 'waste' because in Thai, words like ขยะ (kha-ya) can refer to multiple items of trash without changing form. In English, 'waste' is an uncountable mass noun that cannot be pluralized as 'wastes' when referring to general garbage. Use expressions like 'a lot of waste' or 'amount of waste' instead."
+  },
+  "word_bank": [
+   {
+    "word": "reprisals",
+    "pos": "noun (plural)",
+    "definition": "violent or harmful acts against someone who has hurt you",
+    "thai": "การล้างแค้น, การตอบโต้",
+    "collocations": [
+     "fear of reprisals",
+     "launch reprisals",
+     "threat of reprisals"
+    ],
+    "example": "Both nations warned of potential __**reprisals__** if the other side breaks the agreement."
+   },
+   {
+    "word": "deadlock",
+    "pos": "noun",
+    "definition": "a situation in which people cannot agree and no progress is possible",
+    "thai": "ทางตัน, ภาวะชะงักงัน",
+    "collocations": [
+     "break the deadlock",
+     "diplomatic deadlock",
+     "reach a deadlock"
+    ],
+    "example": "The temporary appointment occurred because world powers on the UN Security Council reached a diplomatic **deadlock**."
+   },
+   {
+    "word": "takeover",
+    "pos": "noun",
+    "definition": "an act of gaining control over something, such as an account or organization",
+    "thai": "การเข้าควบคุม, การฮุบกิจการ",
+    "collocations": [
+     "account takeover",
+     "corporate takeover",
+     "hostile takeover"
+    ],
+    "example": "Under the new rules, regulated businesses must implement multi-factor authentication, facial recognition, and complex passwords to prevent account **takeover** attacks."
+   },
+   {
+    "word": "roadmap",
+    "pos": "noun",
+    "definition": "a detailed plan that shows how something will develop over time",
+    "thai": "แผนการดำเนินงาน, แผนแม่บท",
+    "collocations": [
+     "detailed roadmap",
+     "strategic roadmap",
+     "roadmap for recovery"
+    ],
+    "example": "Furthermore, the agency is working with the Electronic Transactions Development Agency to create a long-term **roadmap** to protect systems against future quantum decryption threats."
+   },
+   {
+    "word": "scam",
+    "pos": "noun",
+    "definition": "a dishonest or illegal plan to make money by tricking people",
+    "thai": "การหลอกลวง, กลโกง",
+    "collocations": [
+     "investment scam",
+     "online scam",
+     "run a scam"
+    ],
+    "example": "To combat online investment **scam** operations involving deepfake videos and artificial intelligence, the SEC is developing a public verification tool with Microsoft."
+   },
+   {
+    "word": "subsidy",
+    "pos": "noun",
+    "definition": "money given by a government or organization to reduce costs",
+    "thai": "เงินอุดหนุน",
+    "collocations": [
+     "government subsidy",
+     "financial subsidy",
+     "state subsidy"
+    ],
+    "example": "The second step provides a financial **subsidy** for affected farmers and aquaculture workers, allowing them to pause operations until chemical levels drop safely."
+   },
+   {
+    "word": "reassurance",
+    "pos": "noun",
+    "definition": "words or actions that comfort someone and remove their doubts",
+    "thai": "การให้ความมั่นใจ, คำปลอบโยน",
+    "collocations": [
+     "offer reassurance",
+     "give reassurance",
+     "seek reassurance"
+    ],
+    "example": "By establishing manageable routines, monitoring energy use, and making thoughtful purchasing choices, households provide clear **reassurance** to their families that modern living can be both comfortable and environmentally **sustainable**."
+   },
+   {
+    "word": "sustainable",
+    "pos": "adjective",
+    "definition": "able to continue for a long time without damaging the environment",
+    "thai": "ยั่งยืน",
+    "collocations": [
+     "sustainable development",
+     "sustainable growth",
+     "sustainable practices"
+    ],
+    "example": "By establishing manageable routines, monitoring energy use, and making thoughtful purchasing choices, households provide clear **reassurance** to their families that modern living can be both comfortable and environmentally **sustainable**."
+   }
+  ],
+  "activity": {
+   "instructions": "Choose the letter of the word or phrase closest in meaning to the bold word.",
+   "items": [
+    "The board feared violent **reprisals** if they revealed the whistleblower's identity. (a) retaliation (b) negotiations (c) rewards",
+    "After ten hours of talks, the negotiators managed to break the **deadlock**. (a) partnership (b) stalemate (c) schedule",
+    "The executives presented a strategic **roadmap** for expanding into digital banking over the next five years. (a) blueprint (b) advertisement (c) audit",
+    "The company reported a fraudulent **scam** that targeted elderly clients through fake investment seminars. (a) scheme (b) donation (c) competition",
+    "The government offered a renewable energy **subsidy** to help small businesses install solar panels. (a) grant (b) penalty (c) bill",
+    "Many urban planners are searching for **sustainable** alternatives to traditional concrete construction. (a) eco-friendly (b) temporary (c) expensive"
+   ],
+   "answers": [
+    "(a) retaliation",
+    "(b) stalemate",
+    "(a) blueprint",
+    "(a) scheme",
+    "(a) grant",
+    "(a) eco-friendly"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "Ukraine and Russia signed an agreement to prevent violent reprisal along the northern border.",
+    "corrected": "Ukraine and Russia signed an agreement to prevent violent reprisals along the northern border.",
+    "reason": "Plural noun needed"
+   },
+   {
+    "sentence": "Diplomats worked hard to break deadlock between the security council members yesterday afternoon.",
+    "corrected": "Diplomats worked hard to break the deadlock between the security council members yesterday afternoon.",
+    "reason": "Missing definite article"
+   },
+   {
+    "sentence": "Banks introduced two-factor verification to guard against an unauthorized account taking over.",
+    "corrected": "Banks introduced two-factor verification to guard against an unauthorized account takeover.",
+    "reason": "Incorrect compound noun"
+   },
+   {
+    "sentence": "Officials gave strong reassurance for the public that the tap water was clean and safe to drink.",
+    "corrected": "Officials gave strong reassurance to the public that the tap water was clean and safe to drink.",
+    "reason": "Wrong preposition after noun"
+   },
+   {
+    "sentence": "Environmental groups praised the city council for adopting sustainable methods in an eco-friendly manner.",
+    "corrected": "Environmental groups praised the city council for adopting sustainable practices in an eco-friendly manner.",
+    "reason": "Unnatural collocation"
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Family and close friends form the beating heart of social life in Italy. Spending time with loved ones often revolves around sharing generous meals and warm, open conversation.",
+   "phrases": [
+    {
+     "phrase": "Come sta la tua famiglia?",
+     "pronunciation": "KOH-meh STAH lah TOO-ah fah-MEEL-yah",
+     "meaning": "How is your family?"
+    },
+    {
+     "phrase": "Ti presento un caro amico.",
+     "pronunciation": "tee pray-ZEN-toh oon KAH-roh ah-MEE-koh",
+     "meaning": "Let me introduce a dear friend."
+    },
+    {
+     "phrase": "Ci vediamo a cena da noi.",
+     "pronunciation": "chee veh-DYAH-moh ah CHAY-nah dah NOY",
+     "meaning": "See you at dinner at our place."
+    }
+   ],
+   "root": {
+    "root": "amare",
+    "meaning": "to love",
+    "english_words": "amateur, amiable, amity",
+    "note": "This ancient root highlights the affectionate bonds that link close relatives and lifelong companions."
+   },
+   "borrowed": {
+    "word": "bambino",
+    "note": "English speakers use this charming Italian noun for a baby or small child, usually to express gentle affection."
+   },
+   "curious": {
+    "word": "mammone",
+    "pronunciation": "mahm-MOH-neh",
+    "meaning": "a grown son who relies too heavily on his mother",
+    "note": "This humorous noun describes an adult man who still lives at home and enjoys his mother's endless pampering."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 347,
+  "world_1": 143,
+  "world_2": 132,
+  "thailand_1": 157,
+  "thailand_2": 131,
+  "feature": 296,
+  "real_english": 272,
+  "language_lab": 200,
+  "other_language": 146,
+  "word_bank": 349,
+  "total": 2348
+ },
+ "notes": [
+  "dropped 'unconventional' from recycled_words: it does not appear in the articles",
+  "dropped 'accessible' from recycled_words: it does not appear in the articles",
+  "dropped 'scrutiny' from recycled_words: it does not appear in the articles",
+  "dropped 'vulnerability' from recycled_words: it does not appear in the articles",
+  "★ words repeated within 30 days: sustainable",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 347 words (target 470–510)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok",
+  "gemini-3.8-flash: ok"
+ ],
+ "fallback_used": false
+}
