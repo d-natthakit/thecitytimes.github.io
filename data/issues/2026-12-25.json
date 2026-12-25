@@ -1,0 +1,910 @@
+{
+ "plan": {
+  "date": "2026-12-25",
+  "date_long": "Friday, 25 December 2026",
+  "weekday": "Fri",
+  "issue_no": 57,
+  "language": "German",
+  "phrase_theme": "thanks & compliments",
+  "feature": "Food & Travel",
+  "opinion": "say_it_better",
+  "setting": "social & small talk",
+  "activity": "Mini crossword clues",
+  "trap": "Direct translation from Thai",
+  "avoid_star_words": [
+   "accessible",
+   "accommodate",
+   "accountability",
+   "aesthetic",
+   "align",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "arduous",
+   "austere",
+   "backlog",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "breaching",
+   "break the ice",
+   "breakthrough",
+   "broader",
+   "buffer zone",
+   "cascades",
+   "catalyst",
+   "catastrophe",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "collapsing",
+   "communal",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "consecutive",
+   "containment",
+   "contamination",
+   "contentious",
+   "contingency",
+   "counterparts",
+   "counterproductive",
+   "culpability",
+   "curation",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "defiance",
+   "deliberate",
+   "deploy",
+   "deposed",
+   "deprivation",
+   "desecration",
+   "detonate",
+   "digital footprints",
+   "discrepancy",
+   "discretion",
+   "dispatched",
+   "disproportionate",
+   "dispute",
+   "distinctive",
+   "divergent",
+   "diversify",
+   "divert",
+   "diverted",
+   "domestic",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "enclosure",
+   "encroached",
+   "enriching",
+   "escalation",
+   "etiquette",
+   "expedite",
+   "fallout",
+   "fluctuations",
+   "foster",
+   "fragility",
+   "fraught",
+   "frictionless",
+   "frown upon",
+   "grounded",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "hyperscale",
+   "immersive",
+   "impasse",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "indictment",
+   "infringes",
+   "insurgency",
+   "intensified",
+   "intervention",
+   "intrusive",
+   "literacy",
+   "lucrative",
+   "malnourished",
+   "mandate",
+   "measured",
+   "navigate",
+   "opt for",
+   "opt out",
+   "ousting",
+   "overdue",
+   "overhaul",
+   "oversight",
+   "overwhelming",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "proactive",
+   "prominent",
+   "prompted",
+   "reassurance",
+   "reassure",
+   "rebalancing",
+   "rebuke",
+   "recurrent",
+   "rehabilitation",
+   "relinquish",
+   "replenish",
+   "reprimanded",
+   "reprisals",
+   "resignation",
+   "resilience",
+   "resonance",
+   "retaliate",
+   "roadmap",
+   "sabotage",
+   "salvage",
+   "scam",
+   "scavenge",
+   "scrutiny",
+   "sedentary",
+   "settle",
+   "shattered",
+   "shortfall",
+   "skeptical",
+   "sluggish",
+   "spillover",
+   "spire",
+   "stagnant",
+   "standoff",
+   "stellar",
+   "stifling",
+   "stipulation",
+   "strenuous",
+   "subsidy",
+   "substance",
+   "surpass",
+   "suspended",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "takeover",
+   "tensions",
+   "toll",
+   "traction",
+   "trafficked",
+   "transformative",
+   "tributary",
+   "turnaround",
+   "ubiquitous",
+   "unanimous",
+   "unauthorized",
+   "unconventional",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unplug",
+   "unprecedented",
+   "unraveling",
+   "unravels",
+   "unrelenting",
+   "unsolicited",
+   "uphold",
+   "verdict",
+   "vigilant",
+   "vitality",
+   "volatile",
+   "vulnerability"
+  ],
+  "review_pool": [
+   {
+    "word": "reprisals",
+    "taught_date": "2026-12-24",
+    "days_ago": 1
+   },
+   {
+    "word": "deadlock",
+    "taught_date": "2026-12-24",
+    "days_ago": 1
+   },
+   {
+    "word": "takeover",
+    "taught_date": "2026-12-24",
+    "days_ago": 1
+   },
+   {
+    "word": "roadmap",
+    "taught_date": "2026-12-24",
+    "days_ago": 1
+   },
+   {
+    "word": "scam",
+    "taught_date": "2026-12-24",
+    "days_ago": 1
+   },
+   {
+    "word": "subsidy",
+    "taught_date": "2026-12-24",
+    "days_ago": 1
+   },
+   {
+    "word": "reassurance",
+    "taught_date": "2026-12-24",
+    "days_ago": 1
+   },
+   {
+    "word": "sustainable",
+    "taught_date": "2026-12-24",
+    "days_ago": 1
+   },
+   {
+    "word": "distinctive",
+    "taught_date": "2026-12-22",
+    "days_ago": 3
+   },
+   {
+    "word": "resonance",
+    "taught_date": "2026-12-22",
+    "days_ago": 3
+   },
+   {
+    "word": "oversight",
+    "taught_date": "2026-12-22",
+    "days_ago": 3
+   },
+   {
+    "word": "diverted",
+    "taught_date": "2026-12-22",
+    "days_ago": 3
+   },
+   {
+    "word": "spire",
+    "taught_date": "2026-12-22",
+    "days_ago": 3
+   },
+   {
+    "word": "traction",
+    "taught_date": "2026-12-22",
+    "days_ago": 3
+   },
+   {
+    "word": "counterparts",
+    "taught_date": "2026-12-22",
+    "days_ago": 3
+   },
+   {
+    "word": "rebuke",
+    "taught_date": "2026-12-18",
+    "days_ago": 7
+   },
+   {
+    "word": "unanimous",
+    "taught_date": "2026-12-18",
+    "days_ago": 7
+   },
+   {
+    "word": "allegations",
+    "taught_date": "2026-12-18",
+    "days_ago": 7
+   },
+   {
+    "word": "deprivation",
+    "taught_date": "2026-12-18",
+    "days_ago": 7
+   },
+   {
+    "word": "insurgency",
+    "taught_date": "2026-12-18",
+    "days_ago": 7
+   },
+   {
+    "word": "fragility",
+    "taught_date": "2026-12-18",
+    "days_ago": 7
+   },
+   {
+    "word": "communal",
+    "taught_date": "2026-12-18",
+    "days_ago": 7
+   },
+   {
+    "word": "hazardous",
+    "taught_date": "2026-12-04",
+    "days_ago": 21
+   },
+   {
+    "word": "catastrophe",
+    "taught_date": "2026-12-04",
+    "days_ago": 21
+   },
+   {
+    "word": "reassure",
+    "taught_date": "2026-12-04",
+    "days_ago": 21
+   },
+   {
+    "word": "gruesome",
+    "taught_date": "2026-12-04",
+    "days_ago": 21
+   },
+   {
+    "word": "dispute",
+    "taught_date": "2026-12-04",
+    "days_ago": 21
+   },
+   {
+    "word": "unfamiliar",
+    "taught_date": "2026-12-04",
+    "days_ago": 21
+   },
+   {
+    "word": "break the ice",
+    "taught_date": "2026-12-04",
+    "days_ago": 21
+   },
+   {
+    "word": "etiquette",
+    "taught_date": "2026-12-04",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Countable vs. Uncountable: Pluralizing Household Waste",
+   "Tenses: Using Present Simple for Current Ongoing Actions",
+   "Prepositions: 'Arrive At' vs. 'Arrive To'",
+   "Omitting 'The' Before Specific Shared Reports",
+   "Bored vs. Boring",
+   "Indirect Questions: Word Order After Question Words",
+   "Direct Translation: 'Take a Walk' vs. 'Walk Play'",
+   "Plural Form for Domestic Waste and Equipment",
+   "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'"
+  ],
+  "recent_opinions": [
+   "Should residential communities enforce strict quiet hours starting at 9:00 PM on weekdays?",
+   "Interruption During a Meeting",
+   "Should professional offices remove all internal email threads in favor of instant team chat platforms?",
+   "Proposing a Revised Delivery Timeline to an Internal Team",
+   "Requesting Payment for an Unpaid Invoice",
+   "Should professional teams ban internal work messaging outside standard office hours?",
+   "Declining an Extra Beverage at a Networking Reception",
+   "Should households switch to renewable energy providers even if monthly bills increase slightly?",
+   "Intervening to Keep a Virtual Meeting on Schedule",
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?",
+   "Starting small talk with a colleague in a breakroom"
+  ],
+  "recent_features": [
+   "Designing Eco-Friendly Home Habits That Stand the Test of Time",
+   "Designing Modern Stage Production: The Fusion of Art and Tech",
+   "The Silent Revolution: How Photonic Computing Is Transforming Data Processing",
+   "Restorative Workday Rhythms: Simple Routines to Counteract Fatigue",
+   "Smart Cash Flow Strategies for Growing Enterprises",
+   "The Silent Friction: Reclaiming Focus in an Era of Digital Hyper-Connection",
+   "Exploring Global Flavors: A Working Professional's Guide to Culinary Etiquette",
+   "Creating Sustainable Eco-Friendly Habits at Home",
+   "Mastering the Art of Constructive Gallery Visits",
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life",
+   "Navigating International Food Markets: A Traveler's Practical Guide"
+  ],
+  "recent_language_notes": [
+   "freund (from Proto-Germanic *frijōnd-)",
+   "gemütlich",
+   "Geschwisterliebe",
+   "zeit",
+   "glitch",
+   "Dreikäsehoch",
+   "gesund",
+   "festschrift",
+   "Kreislaufzusammenbruch",
+   "fühlen",
+   "Schadenfreude",
+   "Weltschmerz",
+   "Wetter",
+   "foehn",
+   "Kaiserwetter",
+   "machen",
+   "Zeitgeist",
+   "Vorspeise",
+   "werk / wirken",
+   "Doppelgänger",
+   "Feierabendbier",
+   "Haus",
+   "Poltergeist",
+   "Fernweh",
+   "weg",
+   "autobahn",
+   "Zugzwang",
+   "fahren",
+   "Autobahn",
+   "Schwarzfahren",
+   "kaufen",
+   "Glockenspiel",
+   "Hamsterkauf",
+   "essen",
+   "delicatessen",
+   "Kummerspeck",
+   "trinken",
+   "Pretzel",
+   "Kaffeeklatsch",
+   "sprechen",
+   "Kindergarten",
+   "Feierabend"
+  ],
+  "recent_news_titles": [
+   "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+   "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "Catherine Pollard sworn in as UN's first female interim leader",
+   "SEC boosts cyberdefences as threats grow",
+   "Committee asks govt to map risks",
+   "US: Trump meets new Israeli PM Eisenkot for first time",
+   "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+   "Maradona’s medical team sentenced over football legend’s death",
+   "Six members of Maradona's medical team guilty of contributing to his death",
+   "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "New Year tourism spending to hit B20.4bn",
+   "BTS extends New Year services until 2am",
+   "Mohamed Mounir, star Egyptian singer, dies at 72",
+   "King of Egyptian pop Mohamed Mounir dies aged 72",
+   "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+   "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "Paris Hilton’s children wear Chud Thai during visit to Bangkok’s Wat Arun",
+   "Dusit Central Park eyes sale of all units"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "BBC News",
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "The Guardian",
+   "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+   "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "DW",
+   "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+   "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "NPR",
+   "title": "U.S. and China agree to extend their trade truce for 6 months",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Bangkok Post Business",
+   "title": "Gold faces tough year as prices continue to dip",
+   "url": "https://www.bangkokpost.com/business/investment/3378449/gold-faces-tough-year-as-prices-continue-to-dip",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "Injured green sea turtle brought in for treatment",
+   "url": "https://www.bangkokpost.com/thailand/general/3378371/injured-green-sea-turtle-brought-in-for-treatment",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "structural",
+   "safeguard",
+   "consultation",
+   "monetary policy",
+   "rehabilitation",
+   "culinary",
+   "strike a balance",
+   "rapport"
+  ],
+  "recycled_words": [
+   "dispute",
+   "unfamiliar",
+   "etiquette",
+   "reassurance"
+  ],
+  "cover": {
+   "headline": "Dutch Court Halts Meta Smart Glasses Sales Over Severe Privacy Concerns",
+   "paragraphs": [
+    "In a major legal set-back for wearable technology, an Amsterdam court has ordered Meta to immediately halt sales of its AI-powered smart glasses in the Netherlands. The court ruled that Meta failed to provide effective **safeguards** to protect the privacy of bystanders. Consumer rights groups and privacy advocates brought the case forward, arguing that built-in cameras allow users to record people in public without their knowledge or consent.",
+    "The Amsterdam District Court warned that smart glasses could lead to **structural** and large-scale unlawful breaches of personal privacy. Because the hardware resembles standard eyewear, judges noted that everyday citizens can no longer know if they are being filmed. This uncertainty, the court stated, undermines the natural spontaneity that is essential to personal freedom in public spaces.",
+    "The legal ruling also strictly forbids Meta from using any video footage recorded of Dutch residents to train its artificial intelligence models. Starting January 18, Meta could face daily fines of 100,000 euros for non-compliance, up to a maximum penalty of 10 million euros. While new sales are banned, the decision does not make using previously purchased glasses illegal.",
+    "Meta strongly disagreed with the verdict, stating its intent to appeal the interim decision. The tech giant maintained that its products contain advanced privacy protections that comply fully with European Union data laws. Meta recently introduced a camera-free version of its glasses, which industry analysts view as an effort to counter growing public backlash against subtle recording hardware.",
+    "However, public sentiment regarding wearable cameras has grown increasingly hostile throughout the year. Earlier tests by Dutch watchdogs revealed that several commercial smart devices gave unsafe advice or misread critical safety labels. Although visually impaired users rely on camera-assisted AI to describe their surroundings, regulators are taking a harder stance to protect personal privacy."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Deadly Suicide Bombing at Pakistan Funeral Kills 27 People",
+    "paragraphs": [
+     "A suicide bomber attacked a crowded funeral service in Pakistan's northwestern Khyber Pakhtunkhwa province on Thursday, killing at least 27 people. The blast occurred in Qambar Khel village, injuring dozens of mourners. Emergency teams transported the wounded to hospitals in Peshawar, where several victims remain in critical condition.",
+     "Police reported that the funeral was for a member of a local peace committee involved in negotiations with regional militants. While no group has claimed responsibility for the attack, government officials pointed to militant organizations operating near the border. Pakistani authorities strongly condemned the bombing as a cowardly act targeting unarmed citizens.",
+     "The attack followed cross-border air strikes between Pakistan and Afghanistan earlier in the week, as tensions between the neighboring nations continue to rise. Local security forces have fought a long-standing insurgency in the region, which has been under emergency rule since October."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "US and China Extend Trade Truce for Six Months",
+    "paragraphs": [
+     "The United States and China have formally agreed to extend their current trade truce by six months until July 2027. The agreement follows discussions between leaders from both nations aimed at stabilizing bilateral commerce. Under the extended deal, both economies will maintain lower tariff rates and keep export restrictions relaxed on key industrial materials.",
+     "Officials from both countries welcomed the decision, stating that the extension avoids unnecessary economic disruption while key industries recover. Through ongoing **consultation**, both sides hope to maintain steady communication. The move provides welcome stability after earlier trade __disputes__ pushed import tariffs on goods to historic highs.",
+     "Despite the extended truce, technical friction remains high over foreign access to high-powered artificial intelligence chips. Recent US legislative measures aimed at restricting advanced technology exports have drawn criticism from Beijing. China has warned of potential counter-responses, though both nations emphasize a shared goal of steady economic relations."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Gold Prices Drop Under Pressure From High Global Interest Rates",
+    "paragraphs": [
+     "Gold trading in Thailand faces a challenging period as global bullion prices continue to decline. International prices dropped significantly toward the end of the year following heavy selling pressure. In local markets, domestic gold bar prices fell to around 57,100 to 57,300 baht per baht-weight, a traditional Thai unit of weight equal to 15.2 grams.",
+     "Financial analysts attribute the price pressure to high US interest rates, which strengthened the American currency. Extended global conflicts pushed oil prices higher and fueled inflation, prompting central banks to maintain a tight **monetary policy**. Local gold traders expect prices to fluctuate within a narrow range during early 2027 while high interest rates persist.",
+     "Market experts project that gold may regain momentum in the second half of next year. If global interest rates stabilize, gold prices could recover slowly by late 2027. Domestic prices are expected to climb toward 75,000 to 76,000 baht per baht-weight as economic conditions evolve."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Injured Green Sea Turtle Rescued Near Phuket Pier",
+    "paragraphs": [
+     "Marine conservation officials have rescued an injured green sea turtle discovered floating near Ao Po Pier in Phuket. Local residents reported the distressed animal through a government emergency hotline. A specialized team responded immediately, securing the marine creature and transporting it to a local research facility for emergency care.",
+     "An initial medical exam showed that the female turtle weighed 49 kilograms and suffered from a shell fracture caused by a hard impact. Veterinary staff also noted that the animal was relatively thin and struggled with abnormal buoyancy. The medical team treats her shell wounds while administering fluids to help her regain strength.",
+     "The turtle is currently undergoing full **rehabilitation** at the Sireetarn Rare Marine Animal Rescue Centre in Phuket. Officials confirmed that once the sea turtle recovers her physical strength and heals fully, veterinarians will release her back into her natural wild habitat."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Mastering the Art of Street Food: A Mindful Guide for Travelers",
+   "paragraphs": [
+    "Exploring street food markets is one of the most rewarding parts of international travel. From bustling night bazaars to modest roadside stalls, local vendors offer an authentic taste of regional traditions. However, dining in vibrant, fast-paced street environments can sometimes feel overwhelming for visitors who are __unfamiliar__ with local dining norms.",
+    "To enjoy street food safely and respectfully, travelers must **strike a balance** between curiosity and practical caution. Observing local crowds is often the best indicator of quality and hygiene. Busy stalls with high customer turnover generally serve fresher food, as ingredients are cooked continuously at high temperatures rather than sitting out in open air.",
+    "Understanding basic dining __etiquette__ is equally important when navigating foreign food stalls. Paying attention to local customs, such as how payment is handed over or where trash is deposited, prevents small misunderstandings. Learning a few polite phrases in the local language shows respect and builds immediate **rapport** with vendors who take pride in their craft.",
+    "Dietary preferences also require clear communication. If you have specific food allergies or restrictions, preparing printed translation cards beforehand offers welcome __reassurance__ and helps avoid confusion. Rather than assuming a dish matches your expectations, polite inquiries about key ingredients prevent unwanted surprises while respecting the chef's original recipe.",
+    "Ultimately, **culinary** exploration works best with an open mind and sensible preparation. Trying small portions from well-reviewed stalls allows travelers to discover unique flavors without risking stomach discomfort. Embracing local food traditions with care ensures memorable travel experiences while supporting small family businesses."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Joining a Shared Table at a Crowded Lunch Venue",
+   "situation": "You walk into a busy, bustling café during peak lunch hour holding your food tray. Every individual table is taken, but you notice a single empty chair across from a person sitting alone with a laptop.",
+   "formal": "Pardon me, would you have any objection if I occupied this vacant chair? Please rest assured that I will not disturb your work, though do let me know if you are expecting a colleague shortly.",
+   "neutral": "Hello there, excuse me, is anyone currently sitting here? It is quite crowded today, so would you mind if I joined this table for a quick bite?",
+   "casual": "Hi! Anyone sitting here, or can I grab this seat? It is super packed today, so I really appreciate it.",
+   "useful_phrases": [
+    "would you have any objection if I occupied this vacant chair?",
+    "is anyone currently sitting here?",
+    "anyone sitting here, or can I grab this seat?"
+   ]
+  },
+  "trap": {
+   "title": "Direct Translation: 'Sit Play' vs. 'Relax' or 'Hang Out'",
+   "wrong": "After ordering my coffee, I decided to sit play by the window.",
+   "right": "After ordering my coffee, I decided to relax by the window.",
+   "explanation": "In everyday Thai conversations, speakers frequently use the phrase นั่งเล่น (nang len) to describe resting or idling without performing any intense task. Directly translating this action as 'sit play' sounds confusing in English because adults do not 'play' while resting. Instead, natural English expressions include verbs such as 'relax', 'take a break', 'sit back', or simply 'hang out'."
+  },
+  "word_bank": [
+   {
+    "word": "structural",
+    "pos": "adjective",
+    "definition": "related to the fundamental structure or basic organization of a system",
+    "thai": "เชิงโครงสร้าง",
+    "collocations": [
+     "structural change",
+     "structural weakness",
+     "structural reform"
+    ],
+    "example": "The Amsterdam District Court warned that smart glasses could lead to **structural** and large-scale unlawful breaches of personal privacy."
+   },
+   {
+    "word": "safeguard",
+    "pos": "noun",
+    "definition": "a rule or measure designed to protect against harm or loss",
+    "thai": "สิ่งป้องกัน",
+    "collocations": [
+     "effective safeguard",
+     "put in place safeguards",
+     "safeguard against"
+    ],
+    "example": "The court ruled that Meta failed to provide effective **safeguards** to protect the privacy of bystanders."
+   },
+   {
+    "word": "consultation",
+    "pos": "noun",
+    "definition": "the process of discussing something to reach an agreement or advice",
+    "thai": "การปรึกษาหารือ",
+    "collocations": [
+     "close consultation",
+     "in consultation with",
+     "public consultation"
+    ],
+    "example": "Through ongoing **consultation**, both sides hope to maintain steady communication."
+   },
+   {
+    "word": "monetary policy",
+    "pos": "noun phrase",
+    "definition": "actions by a central bank to control money supply and interest rates",
+    "thai": "นโยบายการเงิน",
+    "collocations": [
+     "tight monetary policy",
+     "implement monetary policy",
+     "monetary policy decision"
+    ],
+    "example": "Extended global conflicts pushed oil prices higher and fueled inflation, prompting central banks to maintain a tight **monetary policy**."
+   },
+   {
+    "word": "rehabilitation",
+    "pos": "noun",
+    "definition": "the process of restoring someone or something to good health or normal life",
+    "thai": "การฟื้นฟูสภาพ",
+    "collocations": [
+     "undergo rehabilitation",
+     "rehabilitation center",
+     "full rehabilitation"
+    ],
+    "example": "The turtle is currently undergoing full **rehabilitation** at the Sireetarn Rare Marine Animal Rescue Centre in Phuket."
+   },
+   {
+    "word": "culinary",
+    "pos": "adjective",
+    "definition": "related to cooking, food preparation, or the kitchen",
+    "thai": "เกี่ยวกับการทำอาหาร",
+    "collocations": [
+     "culinary skills",
+     "culinary delight",
+     "culinary arts"
+    ],
+    "example": "Ultimately, **culinary** exploration works best with an open mind and sensible preparation."
+   },
+   {
+    "word": "strike a balance",
+    "pos": "verb phrase",
+    "definition": "to find a good middle position between two contrasting choices",
+    "thai": "สร้างความสมดุล",
+    "collocations": [
+     "strike a balance between",
+     "try to strike a balance",
+     "strike the right balance"
+    ],
+    "example": "To enjoy street food safely and respectfully, travelers must **strike a balance** between curiosity and practical caution."
+   },
+   {
+    "word": "rapport",
+    "pos": "noun",
+    "definition": "a harmonious relationship built on mutual trust and understanding",
+    "thai": "ความสัมพันธ์อันดี",
+    "collocations": [
+     "build rapport",
+     "establish a good rapport",
+     "rapport with someone"
+    ],
+    "example": "Learning a few polite phrases in the local language shows respect and builds immediate **rapport** with vendors who take pride in their craft."
+   },
+   {
+    "word": "dispute",
+    "pos": "noun",
+    "definition": "a disagreement or argument between people, groups, or countries",
+    "thai": "ข้อพิพาท",
+    "collocations": [],
+    "example": "The move provides welcome stability after earlier trade __disputes__ pushed import tariffs on goods to historic highs."
+   },
+   {
+    "word": "unfamiliar",
+    "pos": "adjective",
+    "definition": "not known or well known to someone",
+    "thai": "ไม่คุ้นเคย",
+    "collocations": [],
+    "example": "However, dining in vibrant, fast-paced street environments can sometimes feel overwhelming for visitors who are __unfamiliar__ with local dining norms."
+   },
+   {
+    "word": "etiquette",
+    "pos": "noun",
+    "definition": "the customary code of polite behavior in society or a profession",
+    "thai": "มารยาท",
+    "collocations": [],
+    "example": "Understanding basic dining __etiquette__ is equally important when navigating foreign food stalls."
+   },
+   {
+    "word": "reassurance",
+    "pos": "noun",
+    "definition": "the action of removing someone's doubts or fears",
+    "thai": "การทำให้มั่นใจ",
+    "collocations": [],
+    "example": "If you have specific food allergies or restrictions, preparing printed translation cards beforehand offers welcome __reassurance__ and helps avoid confusion."
+   }
+  ],
+  "activity": {
+   "instructions": "Solve the mini crossword clues using today's target words. The letter count for each answer is given in parentheses.",
+   "items": [
+    "Actions taken by a central bank to control interest rates and money supply (8, 6)",
+    "Measures or rules put in place to protect against potential danger or loss (10)",
+    "A friendly relationship of mutual understanding and trust between people (7)",
+    "To find a satisfactory middle ground between two opposite things (6, A, 7)",
+    "Formal discussions held to reach a decision or agreement (12)",
+    "The process of recovering health or strength after injury or illness (14)"
+   ],
+   "answers": [
+    "monetary policy",
+    "safeguards",
+    "rapport",
+    "strike a balance",
+    "consultation",
+    "rehabilitation"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "Dutch Court Halts Meta Smart Glasses Sales Over Severe Privacy Concerns.",
+    "corrected": "Dutch Court Halts Meta Smart Glasses Sales Over Severe Privacy Concerns.",
+    "reason": "Correct as written; standard headline format."
+   },
+   {
+    "sentence": "US and China extend trade truce for six months to carry out deeper consultations.",
+    "corrected": "The US and China extend a trade truce for six months to carry out deeper consultations.",
+    "reason": "Country names like 'US' require the definite article 'The' in full sentences."
+   },
+   {
+    "sentence": "Central banks maintained a tight monetary policy to strike balance between inflation and growth.",
+    "corrected": "Central banks maintained a tight monetary policy to strike a balance between inflation and growth.",
+    "reason": "The idiom requires the indefinite article 'a': 'strike a balance'."
+   },
+   {
+    "sentence": "The marine animal rescue centre provided full rehabilitation for the sea turtle.",
+    "corrected": "The marine animal rescue centre provided full rehabilitation for the sea turtle.",
+    "reason": "Correct as written; properly uses 'rehabilitation'."
+   },
+   {
+    "sentence": "Travelers should study local etiquette to build rapport to street food vendors.",
+    "corrected": "Travelers should study local etiquette to build rapport with street food vendors.",
+    "reason": "The noun 'rapport' takes the preposition 'with', not 'to'."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Expressing gratitude and giving sincere compliments is an essential part of German social interactions.",
+   "phrases": [
+    {
+     "phrase": "Vielen Dank!",
+     "pronunciation": "FEE-len dank",
+     "meaning": "Thank you very much!"
+    },
+    {
+     "phrase": "Das ist sehr nett von Ihnen.",
+     "pronunciation": "das ist zayr net fon EE-nen",
+     "meaning": "That is very kind of you."
+    },
+    {
+     "phrase": "Gute Arbeit!",
+     "pronunciation": "GOO-teh AR-bite",
+     "meaning": "Good job!"
+    }
+   ],
+   "root": {
+    "root": "dank-",
+    "meaning": "thought or gratitude",
+    "english_words": "thank, thankful, thankless",
+    "note": "This Germanic root connects memory and gratitude, linking the act of thinking of someone to thanking them."
+   },
+   "borrowed": {
+    "word": "danke",
+    "note": "English speakers frequently use 'danke' as a casual, friendly way to say thanks."
+   },
+   "curious": {
+    "word": "Augenschmaus",
+    "pronunciation": "OW-gen-shmows",
+    "meaning": "a feast for the eyes",
+    "note": "Combines 'Auge' (eye) and 'Schmaus' (feast) to describe something visually delightful."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 296,
+  "world_1": 142,
+  "world_2": 148,
+  "thailand_1": 154,
+  "thailand_2": 143,
+  "feature": 251,
+  "real_english": 242,
+  "language_lab": 157,
+  "other_language": 102,
+  "word_bank": 427,
+  "total": 2253
+ },
+ "notes": [
+  "★ words repeated within 30 days: rehabilitation",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 296 words (target 470–510)",
+  "feature: 251 words (target 310–370)",
+  "other_language: 102 words (target 140–190)",
+  "whole issue: 2253 words (target 2300–2700)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok",
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok"
+ ],
+ "fallback_used": false
+}
