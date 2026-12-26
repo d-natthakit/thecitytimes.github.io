@@ -1,0 +1,901 @@
+{
+ "plan": {
+  "date": "2026-12-27",
+  "date_long": "Sunday, 27 December 2026",
+  "weekday": "Sun",
+  "issue_no": 59,
+  "language": "French",
+  "phrase_theme": "thanks & compliments",
+  "feature": "Business / Money",
+  "opinion": "say_it_better",
+  "setting": "services & customers",
+  "activity": "Context clue challenge",
+  "trap": "Confusing word pairs (e.g. bored/boring)",
+  "avoid_star_words": [
+   "accessible",
+   "accommodate",
+   "accountability",
+   "aesthetic",
+   "align",
+   "allegations",
+   "allocation",
+   "arduous",
+   "austere",
+   "backlog",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "breaching",
+   "break the ice",
+   "breakthrough",
+   "broader",
+   "broker",
+   "buffer zone",
+   "cascades",
+   "catalyst",
+   "catastrophe",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "collapsing",
+   "communal",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "consecutive",
+   "consultation",
+   "containment",
+   "contamination",
+   "contentious",
+   "contingency",
+   "cornerstone",
+   "counterparts",
+   "counterproductive",
+   "culinary",
+   "culpability",
+   "curation",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "defiance",
+   "deposed",
+   "deprivation",
+   "desecration",
+   "digital footprints",
+   "discrepancy",
+   "discretion",
+   "dispatched",
+   "disproportionate",
+   "dispute",
+   "distinctive",
+   "divergent",
+   "diversify",
+   "divert",
+   "diverted",
+   "domestic",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "enclosure",
+   "encroached",
+   "enriching",
+   "escalation",
+   "etiquette",
+   "expedite",
+   "fallout",
+   "fluctuations",
+   "foster",
+   "fragility",
+   "fraught",
+   "frictionless",
+   "frown upon",
+   "gloom",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "immersive",
+   "impasse",
+   "impending",
+   "implementation",
+   "impunity",
+   "indictment",
+   "infringes",
+   "insurgency",
+   "intensified",
+   "intercepted",
+   "intervention",
+   "intrusive",
+   "literacy",
+   "lucrative",
+   "malnourished",
+   "mandate",
+   "measured",
+   "monetary policy",
+   "navigate",
+   "opt for",
+   "opt out",
+   "ousting",
+   "overdue",
+   "overhaul",
+   "oversight",
+   "overwhelming",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "proactive",
+   "prominent",
+   "prompted",
+   "rapport",
+   "reassurance",
+   "reassure",
+   "rebalancing",
+   "rebuke",
+   "recurrent",
+   "rehabilitation",
+   "relinquish",
+   "replenish",
+   "reprimanded",
+   "reprisals",
+   "resignation",
+   "resilience",
+   "resonance",
+   "retaliate",
+   "roadmap",
+   "sabotage",
+   "safeguard",
+   "scam",
+   "scrutiny",
+   "sedentary",
+   "settle",
+   "shattered",
+   "shortfall",
+   "skeptical",
+   "sluggish",
+   "solidarity",
+   "spillover",
+   "spire",
+   "stagnant",
+   "standoff",
+   "stellar",
+   "stifling",
+   "stipulation",
+   "strenuous",
+   "strike a balance",
+   "structural",
+   "subsidy",
+   "substance",
+   "surpass",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "takeover",
+   "tensions",
+   "toll",
+   "traction",
+   "trafficked",
+   "transformative",
+   "tributary",
+   "turnaround",
+   "ubiquitous",
+   "unanimous",
+   "unauthorized",
+   "unconventional",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unplug",
+   "unprecedented",
+   "unraveling",
+   "unravels",
+   "unrelenting",
+   "unsolicited",
+   "uphold",
+   "vigilant",
+   "volatile",
+   "vulnerability"
+  ],
+  "review_pool": [
+   {
+    "word": "gloom",
+    "taught_date": "2026-12-26",
+    "days_ago": 1
+   },
+   {
+    "word": "solidarity",
+    "taught_date": "2026-12-26",
+    "days_ago": 1
+   },
+   {
+    "word": "intercepted",
+    "taught_date": "2026-12-26",
+    "days_ago": 1
+   },
+   {
+    "word": "cornerstone",
+    "taught_date": "2026-12-26",
+    "days_ago": 1
+   },
+   {
+    "word": "broker",
+    "taught_date": "2026-12-26",
+    "days_ago": 1
+   },
+   {
+    "word": "unsolicited",
+    "taught_date": "2026-12-26",
+    "days_ago": 1
+   },
+   {
+    "word": "strike a balance",
+    "taught_date": "2026-12-26",
+    "days_ago": 1
+   },
+   {
+    "word": "reprisals",
+    "taught_date": "2026-12-24",
+    "days_ago": 3
+   },
+   {
+    "word": "deadlock",
+    "taught_date": "2026-12-24",
+    "days_ago": 3
+   },
+   {
+    "word": "takeover",
+    "taught_date": "2026-12-24",
+    "days_ago": 3
+   },
+   {
+    "word": "roadmap",
+    "taught_date": "2026-12-24",
+    "days_ago": 3
+   },
+   {
+    "word": "scam",
+    "taught_date": "2026-12-24",
+    "days_ago": 3
+   },
+   {
+    "word": "subsidy",
+    "taught_date": "2026-12-24",
+    "days_ago": 3
+   },
+   {
+    "word": "reassurance",
+    "taught_date": "2026-12-24",
+    "days_ago": 3
+   },
+   {
+    "word": "sustainable",
+    "taught_date": "2026-12-24",
+    "days_ago": 3
+   },
+   {
+    "word": "trafficked",
+    "taught_date": "2026-12-20",
+    "days_ago": 7
+   },
+   {
+    "word": "prompted",
+    "taught_date": "2026-12-20",
+    "days_ago": 7
+   },
+   {
+    "word": "tributary",
+    "taught_date": "2026-12-20",
+    "days_ago": 7
+   },
+   {
+    "word": "enclosure",
+    "taught_date": "2026-12-20",
+    "days_ago": 7
+   },
+   {
+    "word": "diversify",
+    "taught_date": "2026-12-20",
+    "days_ago": 7
+   },
+   {
+    "word": "fluctuations",
+    "taught_date": "2026-12-20",
+    "days_ago": 7
+   },
+   {
+    "word": "overdue",
+    "taught_date": "2026-12-20",
+    "days_ago": 7
+   },
+   {
+    "word": "settle",
+    "taught_date": "2026-12-20",
+    "days_ago": 7
+   },
+   {
+    "word": "catalyst",
+    "taught_date": "2026-12-06",
+    "days_ago": 21
+   },
+   {
+    "word": "condemned",
+    "taught_date": "2026-12-06",
+    "days_ago": 21
+   },
+   {
+    "word": "embroiled",
+    "taught_date": "2026-12-06",
+    "days_ago": 21
+   },
+   {
+    "word": "fallout",
+    "taught_date": "2026-12-06",
+    "days_ago": 21
+   },
+   {
+    "word": "headway",
+    "taught_date": "2026-12-06",
+    "days_ago": 21
+   },
+   {
+    "word": "insurgency",
+    "taught_date": "2026-12-06",
+    "days_ago": 21
+   },
+   {
+    "word": "unison",
+    "taught_date": "2026-12-06",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Word Order in Question Clauses",
+   "Direct Translation: 'Sit Play' vs. 'Relax' or 'Hang Out'",
+   "Countable vs. Uncountable: Pluralizing Household Waste",
+   "Tenses: Using Present Simple for Current Ongoing Actions",
+   "Prepositions: 'Arrive At' vs. 'Arrive To'",
+   "Omitting 'The' Before Specific Shared Reports",
+   "Bored vs. Boring",
+   "Indirect Questions: Word Order After Question Words",
+   "Direct Translation: 'Take a Walk' vs. 'Walk Play'",
+   "Plural Form for Domestic Waste and Equipment",
+   "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'"
+  ],
+  "recent_opinions": [
+   "Should professionals respond to routine work messages on personal phones during weekends?",
+   "Joining a Shared Table at a Crowded Lunch Venue",
+   "Should residential communities enforce strict quiet hours starting at 9:00 PM on weekdays?",
+   "Interruption During a Meeting",
+   "Should professional offices remove all internal email threads in favor of instant team chat platforms?",
+   "Proposing a Revised Delivery Timeline to an Internal Team",
+   "Requesting Payment for an Unpaid Invoice",
+   "Should professional teams ban internal work messaging outside standard office hours?",
+   "Declining an Extra Beverage at a Networking Reception",
+   "Should households switch to renewable energy providers even if monthly bills increase slightly?",
+   "Intervening to Keep a Virtual Meeting on Schedule",
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client"
+  ],
+  "recent_features": [
+   "Navigating Digital Boundaries in Modern Workplace Culture",
+   "Mastering the Art of Street Food: A Mindful Guide for Travelers",
+   "Designing Eco-Friendly Home Habits That Stand the Test of Time",
+   "Designing Modern Stage Production: The Fusion of Art and Tech",
+   "The Silent Revolution: How Photonic Computing Is Transforming Data Processing",
+   "Restorative Workday Rhythms: Simple Routines to Counteract Fatigue",
+   "Smart Cash Flow Strategies for Growing Enterprises",
+   "The Silent Friction: Reclaiming Focus in an Era of Digital Hyper-Connection",
+   "Exploring Global Flavors: A Working Professional's Guide to Culinary Etiquette",
+   "Creating Sustainable Eco-Friendly Habits at Home",
+   "Mastering the Art of Constructive Gallery Visits",
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles"
+  ],
+  "recent_language_notes": [
+   "ami (Latin: amicus)",
+   "fiancé",
+   "frérot",
+   "heure (Latin: hora)",
+   "rendez-vous",
+   "quinzaine",
+   "sentire (Latin)",
+   "chagrin",
+   "cafard",
+   "nubes",
+   "avalanche",
+   "grisaille",
+   "travail",
+   "bureau",
+   "métro-boulot-dodo",
+   "hospes (Latin)",
+   "concierge",
+   "pied-à-terre",
+   "tourner (Latin: tornare)",
+   "cul-de-sac",
+   "boussole",
+   "voie",
+   "route",
+   "dépaysement",
+   "vente (Latin: vendere)",
+   "boutique",
+   "lèche-vitrine",
+   "goût (Latin: gustus)",
+   "menu",
+   "terroir",
+   "café",
+   "croissant",
+   "flâner",
+   "parler",
+   "tête-à-tête",
+   "retrouvailles"
+  ],
+  "recent_news_titles": [
+   "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "Highlighting Japan's role in the Thai economy",
+   "Russia jobs broker rearrested",
+   "Sale of Meta smart glasses banned in Netherlands",
+   "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+   "Pakistan: Suicide bombing at funeral kills at least 27 people",
+   "U.S. and China agree to extend their trade truce for 6 months",
+   "Gold faces tough year as prices continue to dip",
+   "Injured green sea turtle brought in for treatment",
+   "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+   "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "Catherine Pollard sworn in as UN's first female interim leader",
+   "SEC boosts cyberdefences as threats grow",
+   "Committee asks govt to map risks"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "BBC News",
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "The Guardian",
+   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "DW",
+   "title": "Fire at retirement home in Brazil leaves several dead",
+   "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "Al Jazeera",
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Bangkok Post",
+   "title": "Russian jailed for letting 6-year-old son steer motorcycle",
+   "url": "https://www.bangkokpost.com/thailand/general/3378870/russian-jailed-for-letting-6yearold-son-steer-motorcycle",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_1 (second source)",
+   "source": "Khaosod English",
+   "title": "Russian father jailed for four months after letting six-year-old ride motorcycle in Phuket",
+   "url": "https://www.khaosodenglish.com/news/2026/12/26/russian-father-jailed-for-four-months-after-letting-six-year-old-ride-motorcycle-in-phuket/",
+   "thin": false
+  },
+  {
+   "id": "S7",
+   "role": "thailand_2",
+   "source": "Khaosod English",
+   "title": "Koh Phangan van driver assaults Turkish sisters after one vomits in his van",
+   "url": "https://www.khaosodenglish.com/news/crimecourtscalamity/2026/12/26/koh-phangan-van-driver-assaults-turkish-sisters-after-one-vomits-in-his-van/",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "resurgence",
+   "strained",
+   "liable",
+   "siege",
+   "reckless",
+   "escalated",
+   "remedy"
+  ],
+  "recycled_words": [
+   "solidarity",
+   "intercepted",
+   "fallout",
+   "fluctuations"
+  ],
+  "cover": {
+   "headline": "Over 50 Chadian Soldiers Killed in Fatal Clash Near Niger Border",
+   "paragraphs": [
+    "A deadly clash in the Lake Chad basin has left 56 Chadian soldiers dead and 145 others injured, military officials reported on Friday. The violence occurred near the Niger border when Boko Haram militants targeted an army patrol. Brigadier General Chanane Issakha Acheikha announced the casualty figures on national television a day after the five-hour battle, revealing that three of the wounded service members remain in serious condition. Military authorities confirmed that more than 200 militants, including four senior leaders, died during the counter-engagement.",
+    "The assault reflects a troubling **resurgence** of extremist violence in the Lake Chad basin, a vital water source for millions across West Africa. For over a decade, the marshy territory bordering Nigeria, Niger, Cameroon, and Chad has served as a stronghold for Boko Haram and its splinter faction, the Islamic State West Africa Province. These groups frequently launch raids on remote outposts, conduct kidnappings, and target military patrols throughout the island areas.",
+    "In response to the tragedy, Chadian President Mahamat Idriss Déby visited wounded troops in the hospital on Saturday. He vowed that military forces would continue pursuing the remaining fighters, who reportedly fled across the border into neighboring Niger. Regional operations rely heavily on coordinated cross-border tracking, but security cooperation faces operational challenges across the vast, difficult terrain.",
+    "International allies quickly voiced support for the central African nation. French President Emmanuel Macron condemned the attack and expressed __solidarity__ with the Chadian people. Diplomatic relations between France and Chad had recently **strained** after Chad ended a long-standing military partnership in 2024, though recent joint military exercises suggested a gradual effort to rebuild strategic ties.",
+    "The incident also underscores broader regional instability following Niger's decision in March 2025 to withdraw from the Multinational Joint Task Force. The joint force, established in 2015 alongside Nigeria and Cameroon, was designed to counter militant violence across shared borders. Regional leaders now face renewed pressure to reinforce cross-border security mechanisms to prevent further tragic loss of life."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Deadly Christmas Night Fire Strikes Brazilian Care Home",
+    "paragraphs": [
+     "A devastating fire at a retirement home in Porto Belo, a municipality in southern Brazil's Santa Catarina state, has claimed at least 14 lives. The blaze broke out around 7:30 p.m. local time on Christmas Day, quickly sweeping through the residential care facility.",
+     "Emergency services deployed nine specialized vehicles, including fire engines, rescue units, and a ladder truck, to control the flames. Firefighters managed to rescue seven occupants, who were immediately transported to nearby medical facilities. Officials indicated that the victims were highly likely to be elderly residents of the facility.",
+     "State Governor Jorginho Mello announced an official period of mourning and confirmed that forensic experts are investigating the cause. Authorities stated that any party found **liable** for safety violations will face legal accountability following the investigation's conclusions."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Falling Missile Debris Kills Two in Riyadh Amid Yemeni Escalate",
+    "paragraphs": [
+     "Falling debris from an __intercepted__ missile killed two women and injured 24 people in Riyadh on Saturday. Saudi Arabian Civil Defence reported that the deceased were Egyptian and Syrian nationals, while several civilian buildings sustained damage. The Houthi movement in Yemen claimed responsibility for targeting energy targets in the Saudi capital.",
+     "The attack marks the first conflict-related deaths reported in Riyadh since October. Concurrently, heavy fighting raged in the Yemeni city of Taiz, where a Houthi strike on a school housing displaced civilians killed seven people and injured 60 others. Local political groups have called for an immediate end to the prolonged **siege** of the city.",
+     "The renewed escalation has deepened the regional humanitarian crisis, displacing an estimated 440,000 people since July. The Saudi-led coalition responded by taking unstated action against four maritime vessels accused of supplying weapons to Houthi forces."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Russian Tourist Sentenced to Prison Over Child Steering Motorcycle",
+    "paragraphs": [
+     "A Russian tourist in Phuket has been sentenced to four months in prison without suspension after allowing his six-year-old son to operate a motorcycle on a public road. Police opened an investigation after video footage went viral showing the child steering the vehicle while the father sat behind him.",
+     "Law enforcement officers traced the rental motorcycle to a driver named Boris. Officers arrested the father at Vichit Police Station and confiscated the vehicle, which was registered in Udon Thani. The father confessed to all three charges brought against him, including driving without regard for public safety and permitting an unlicensed individual to operate a vehicle.",
+     "Senior police officials described the ruling as a strong stern warning to parents regarding **reckless** behavior. Authorities reiterated that letting young children control motor vehicles on public roads is illegal and poses severe safety risks to all road users."
+    ],
+    "source_ids": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "headline": "Koh Phangan Van Driver surrenders After Dispute with Passengers",
+    "paragraphs": [
+     "A van driver on Koh Phangan turned himself in to local police following an altercation that left two Turkish sisters injured. The incident occurred in the early morning hours in the Thong Sala area after the passengers hired transport from Haad Rin.",
+     "According to police statements, a dispute arose after one of the passengers became ill inside the vehicle. The driver demanded compensation for cleaning the interior, leading to a heated argument that **escalated** into a physical fight outside the tourists' hotel. One sister sustained serious injuries requiring transfer to a hospital on neighboring Koh Samui.",
+     "The driver claimed he acted in self-defense during the argument and expressed regret over the injuries. Officers charged him with using physical force, pending additional medical reports to determine if further legal charges are warranted."
+    ],
+    "source_ids": [
+     "S7"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Managing Business Cash Reserves Through Seasonal Economic Shifts",
+   "paragraphs": [
+    "Every small enterprise inevitably encounters unexpected financial __fallout__ caused by shifting customer demand or unexpected operational costs. Establishing a disciplined cash reserve strategy helps business owners handle revenue __fluctuations__ without disrupting ongoing operations or compromising long-term growth plans. A well-managed financial buffer offers stability during market downtime.",
+    "Financial advisors generally recommend storing three to six months of core operating expenses in easily accessible liquid accounts. This policy ensures that recurring costs, such as staff payroll, facility rent, and essential vendor invoices, remain fully covered even during dry periods. Having immediate liquidity prevents managers from taking high-interest emergency loans to meet short-term commitments.",
+    "Maintaining reserves requires a systematic approach to cash flow tracking. Leaders must regularly evaluate monthly burn rates and separate core operational funds from growth capital. When cash reserves drop below established minimum thresholds, management should temporarily limit non-essential spending until funds are replenished.",
+    "Furthermore, businesses should explore practical ways to **remedy** underlying cash collection delays. Implementing clearer billing terms, offering modest early-payment discounts, and conducting regular audits of accounts receivable will significantly improve working capital consistency. Faster payment cycles reduce reliance on emergency funds.",
+    "Ultimately, financial resilience is built through continuous monitoring rather than occasional adjustments. By maintaining structured cash reserves and managing operational risk prudently, small business owners can navigate market uncertainties with confidence, protecting their enterprise's financial health over the long term."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Addressing an Unsatisfied Customer",
+   "situation": "A customer is unhappy with a service delay and demands an immediate resolution from your team.",
+   "formal": "We sincerely apologize for the inconvenience caused by this delay and are actively working to resolve the matter promptly.",
+   "neutral": "I am sorry for the delay you experienced, and we are fixing the problem right now.",
+   "casual": "So sorry about the wait! We are on it right now and will get this fixed for you.",
+   "useful_phrases": [
+    "We sincerely apologize for the inconvenience caused...",
+    "We are actively working to resolve the matter...",
+    "We are on it right now..."
+   ]
+  },
+  "trap": {
+   "title": "Bored vs. Boring",
+   "wrong": "The customer was very boring because the service was late.",
+   "right": "The customer was very bored because the service was late.",
+   "explanation": "Thai speakers often confuse adjectives ending in '-ed' and '-ing' because the Thai word 'น่า' (naa) translates to '-ing' while 'รู้สึก' (rue-suek) means feeling an emotion. Use '-ed' to describe how a person feels (bored), and '-ing' to describe the thing or situation causing the feeling (boring)."
+  },
+  "word_bank": [
+   {
+    "word": "resurgence",
+    "pos": "n.",
+    "definition": "a growth or increase that happens after a period of little activity",
+    "thai": "การฟื้นตัวใหม่",
+    "collocations": [
+     "experience a resurgence",
+     "troubling resurgence",
+     "resurgence of violence"
+    ],
+    "example": "The assault reflects a troubling **resurgence** of extremist violence in the Lake Chad basin, a vital water source for millions across West Africa."
+   },
+   {
+    "word": "strained",
+    "pos": "adj.",
+    "definition": "showing signs of tension, mistrust, or lack of friendliness",
+    "thai": "ตึงเครียด",
+    "collocations": [
+     "strained relations",
+     "strained atmosphere",
+     "strained resources"
+    ],
+    "example": "Diplomatic relations between France and Chad had recently **strained** after Chad ended a long-standing military partnership in 2024, though recent joint military exercises suggested a gradual effort to rebuild strategic ties."
+   },
+   {
+    "word": "liable",
+    "pos": "adj.",
+    "definition": "legally responsible for something or its consequences",
+    "thai": "ต้องรับผิดชอบตามกฎหมาย",
+    "collocations": [
+     "held liable",
+     "liable for damages",
+     "personally liable"
+    ],
+    "example": "Authorities stated that any party found **liable** for safety violations will face legal accountability following the investigation's conclusions."
+   },
+   {
+    "word": "siege",
+    "pos": "n.",
+    "definition": "a prolonged military surrounding of a place to force surrender",
+    "thai": "การปิดล้อม",
+    "collocations": [
+     "under siege",
+     "lay siege to",
+     "lift the siege"
+    ],
+    "example": "Local political groups have called for an immediate end to the prolonged **siege** of the city."
+   },
+   {
+    "word": "reckless",
+    "pos": "adj.",
+    "definition": "doing something dangerous without thinking about the risks or consequences",
+    "thai": "ประมาทเลินเล่อ",
+    "collocations": [
+     "reckless driving",
+     "reckless behavior",
+     "reckless disregard"
+    ],
+    "example": "Senior police officials described the ruling as a strong stern warning to parents regarding **reckless** behavior."
+   },
+   {
+    "word": "escalated",
+    "pos": "v.",
+    "definition": "became greater, more serious, or more intense",
+    "thai": "บานปลาย",
+    "collocations": [
+     "escalated quickly",
+     "escalated into a fight",
+     "escalated tension"
+    ],
+    "example": "The driver demanded compensation for cleaning the interior, leading to a heated argument that **escalated** into a physical fight outside the tourists' hotel."
+   },
+   {
+    "word": "remedy",
+    "pos": "v.",
+    "definition": "to correct, fix, or improve a bad situation or problem",
+    "thai": "แก้ไข",
+    "collocations": [
+     "remedy a problem",
+     "remedy the situation",
+     "help to remedy"
+    ],
+    "example": "Furthermore, businesses should explore practical ways to **remedy** underlying cash collection delays."
+   },
+   {
+    "word": "solidarity",
+    "pos": "n.",
+    "definition": "unity or agreement of feeling and support among individuals or groups",
+    "thai": "ความเป็นน้ำหนึ่งใจเดียวกัน",
+    "collocations": [],
+    "example": "French President Emmanuel Macron condemned the attack and expressed __solidarity__ with the Chadian people."
+   },
+   {
+    "word": "intercepted",
+    "pos": "adj.",
+    "definition": "caught or stopped before reaching an intended destination",
+    "thai": "ที่ถูกสกัดกั้น",
+    "collocations": [],
+    "example": "Falling debris from an __intercepted__ missile killed two women and injured 24 people in Riyadh on Saturday."
+   },
+   {
+    "word": "fallout",
+    "pos": "n.",
+    "definition": "the unexpected negative results or consequences of an event",
+    "thai": "ผลกระทบที่ตามมา",
+    "collocations": [],
+    "example": "Every small enterprise inevitably encounters unexpected financial __fallout__ caused by shifting customer demand or unexpected operational costs."
+   },
+   {
+    "word": "fluctuations",
+    "pos": "n.",
+    "definition": "irregular changes or shifts in numbers, levels, or amounts",
+    "thai": "ความผันผวน",
+    "collocations": [],
+    "example": "Establishing a disciplined cash reserve strategy helps business owners handle revenue __fluctuations__ without disrupting ongoing operations or compromising long-term growth plans."
+   }
+  ],
+  "activity": {
+   "instructions": "Read each sentence below and choose the option (a, b, or c) that best matches the meaning of the highlighted word in context.",
+   "items": [
+    "The city experienced a **resurgence** of interest in traditional art forms this year. (a) complete decline (b) renewed popularity (c) sudden total ban",
+    "Communication between the two department managers has remained **strained** all month. (a) tense and difficult (b) very friendly (c) creative and open",
+    "The court decided the company was **liable** for repairing the damaged property. (a) forbidden (b) legally responsible (c) completely unconcerned",
+    "The quiet village felt as though it was under **siege** from media reporters. (a) protected by (b) surrounded and pressured by (c) welcoming to",
+    "His **reckless** choices behind the wheel put everyone in the car in severe danger. (a) careful and safe (b) quick and smart (c) careless and dangerous",
+    "Management took quick action to **remedy** the customer service delays before complaints grew. (a) fix or correct (b) ignore completely (c) explain away"
+   ],
+   "answers": [
+    "(b) renewed popularity",
+    "(a) tense and difficult",
+    "(b) legally responsible",
+    "(b) surrounded and pressured by",
+    "(c) careless and dangerous",
+    "(a) fix or correct"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "Over 50 Chadian Soldiers Killed in Fatal Clash Near Niger Border.",
+    "corrected": "Over 50 Chadian soldiers were killed in a fatal clash near the Niger border.",
+    "reason": "Missing passive auxiliary verb 'were' and article 'the' before border."
+   },
+   {
+    "sentence": "Falling Missile Debris Kills Two in Riyadh Amid Yemeni Escalate.",
+    "corrected": "Falling Missile Debris Kills Two in Riyadh Amid Yemeni Escalation.",
+    "reason": "Incorrect word form; 'escalate' is a verb, but the noun 'escalation' is needed after an adjective."
+   },
+   {
+    "sentence": "Russian Tourist Sentenced to Prison Over Child Steering Motorcycle.",
+    "corrected": "Russian Tourist Sentenced to Prison Over Child Steering a Motorcycle.",
+    "reason": "Missing singular countable noun article 'a' before 'motorcycle'."
+   },
+   {
+    "sentence": "Koh Phangan Van Driver surrenders After Dispute with Passengers.",
+    "corrected": "Koh Phangan Van Driver Surrenders After Dispute with Passengers.",
+    "reason": "Inconsistent title capitalization on the verb 'surrenders'."
+   },
+   {
+    "sentence": "Managing Business Cash Reserves Through Seasonal Economic Shifts.",
+    "corrected": "Managing Business Cash Reserves During Seasonal Economic Shifts.",
+    "reason": "Preposition choice; 'during' is better suited for time periods than 'through' here."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Expressing gratitude and complimenting others in French is easy and adds warmth to social interactions. A few polite words can make a wonderful impression.",
+   "phrases": [
+    {
+     "phrase": "Merci beaucoup",
+     "pronunciation": "mair-SEE boh-KOO",
+     "meaning": "Thank you very much"
+    },
+    {
+     "phrase": "C'est très gentil",
+     "pronunciation": "say tray zhahn-TEE",
+     "meaning": "That is very kind of you"
+    },
+    {
+     "phrase": "Chapeau !",
+     "pronunciation": "shah-POH",
+     "meaning": "Hats off! / Well done!"
+    }
+   ],
+   "root": {
+    "root": "grata (Latin: gratus)",
+    "meaning": "pleasing, agreeable, or thankful",
+    "english_words": "gratitude, grateful, congratulate, grace",
+    "note": "This root forms the French word 'grâce' and gives English many terms related to thanks and goodwill."
+   },
+   "borrowed": {
+    "word": "compliment",
+    "note": "Borrowed from French 'compliment', which originally referred to a formal expression of respect or civility."
+   },
+   "curious": {
+    "word": "joie de vivre",
+    "pronunciation": "zhwah duh VEE-vruh",
+    "meaning": "joy of living; cheerful enjoyment of life",
+    "note": "This phrase describes an upbeat, keen delight in everyday experiences that English captures best by borrowing the phrase directly."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 326,
+  "world_1": 128,
+  "world_2": 141,
+  "thailand_1": 144,
+  "thailand_2": 131,
+  "feature": 226,
+  "real_english": 164,
+  "language_lab": 208,
+  "other_language": 128,
+  "word_bank": 395,
+  "total": 2184
+ },
+ "notes": [
+  "dropped 'counterparts' from star_words: it does not appear in the articles",
+  "thailand_2 has only one outlet as a source",
+  "cover: 326 words (target 470–510)",
+  "feature: 226 words (target 310–370)",
+  "real_english: 164 words (target 260–320)",
+  "whole issue: 2184 words (target 2300–2700)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: HTTP 503 high demand",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: HTTP 503 high demand",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok"
+ ],
+ "fallback_used": false
+}
