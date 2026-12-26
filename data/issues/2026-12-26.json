@@ -1,0 +1,897 @@
+{
+ "plan": {
+  "date": "2026-12-26",
+  "date_long": "Saturday, 26 December 2026",
+  "weekday": "Sat",
+  "issue_no": 58,
+  "language": "Spanish",
+  "phrase_theme": "thanks & compliments",
+  "feature": "Cultures / Digital Life",
+  "opinion": "two_takes",
+  "setting": "",
+  "activity": "Odd one out",
+  "trap": "Word order & questions",
+  "avoid_star_words": [
+   "accessible",
+   "accommodate",
+   "accountability",
+   "aesthetic",
+   "align",
+   "allegations",
+   "allocation",
+   "anticipate",
+   "arduous",
+   "austere",
+   "backlog",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "breaching",
+   "break the ice",
+   "breakthrough",
+   "broader",
+   "buffer zone",
+   "cascades",
+   "catalyst",
+   "catastrophe",
+   "clemency",
+   "coalition",
+   "cognitive",
+   "collapsing",
+   "communal",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "consecutive",
+   "consultation",
+   "containment",
+   "contamination",
+   "contentious",
+   "contingency",
+   "counterparts",
+   "counterproductive",
+   "culinary",
+   "culpability",
+   "curation",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "defiance",
+   "deliberate",
+   "deposed",
+   "deprivation",
+   "desecration",
+   "digital footprints",
+   "discrepancy",
+   "discretion",
+   "dispatched",
+   "disproportionate",
+   "dispute",
+   "distinctive",
+   "divergent",
+   "diversify",
+   "divert",
+   "diverted",
+   "domestic",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "enclosure",
+   "encroached",
+   "enriching",
+   "escalation",
+   "etiquette",
+   "expedite",
+   "fallout",
+   "fluctuations",
+   "foster",
+   "fragility",
+   "fraught",
+   "frictionless",
+   "frown upon",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "hospitality",
+   "hygiene",
+   "immersive",
+   "impasse",
+   "impediments",
+   "impending",
+   "implementation",
+   "impunity",
+   "indictment",
+   "infringes",
+   "insurgency",
+   "intensified",
+   "intervention",
+   "intrusive",
+   "literacy",
+   "lucrative",
+   "malnourished",
+   "mandate",
+   "measured",
+   "monetary policy",
+   "navigate",
+   "opt for",
+   "opt out",
+   "ousting",
+   "overdue",
+   "overhaul",
+   "oversight",
+   "overwhelming",
+   "paramount",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "preliminary",
+   "proactive",
+   "prominent",
+   "prompted",
+   "rapport",
+   "reassurance",
+   "reassure",
+   "rebalancing",
+   "rebuke",
+   "recurrent",
+   "rehabilitation",
+   "relinquish",
+   "replenish",
+   "reprimanded",
+   "reprisals",
+   "resignation",
+   "resilience",
+   "resonance",
+   "retaliate",
+   "roadmap",
+   "sabotage",
+   "safeguard",
+   "scam",
+   "scavenge",
+   "scrutiny",
+   "sedentary",
+   "settle",
+   "shattered",
+   "shortfall",
+   "skeptical",
+   "sluggish",
+   "spillover",
+   "spire",
+   "stagnant",
+   "standoff",
+   "stellar",
+   "stifling",
+   "stipulation",
+   "strenuous",
+   "strike a balance",
+   "structural",
+   "subsidy",
+   "substance",
+   "surpass",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "takeover",
+   "tensions",
+   "toll",
+   "traction",
+   "trafficked",
+   "transformative",
+   "tributary",
+   "turnaround",
+   "ubiquitous",
+   "unanimous",
+   "unauthorized",
+   "unconventional",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unlawful",
+   "unplug",
+   "unprecedented",
+   "unraveling",
+   "unravels",
+   "unrelenting",
+   "unsolicited",
+   "uphold",
+   "vigilant",
+   "vitality",
+   "volatile",
+   "vulnerability"
+  ],
+  "review_pool": [
+   {
+    "word": "structural",
+    "taught_date": "2026-12-25",
+    "days_ago": 1
+   },
+   {
+    "word": "safeguard",
+    "taught_date": "2026-12-25",
+    "days_ago": 1
+   },
+   {
+    "word": "consultation",
+    "taught_date": "2026-12-25",
+    "days_ago": 1
+   },
+   {
+    "word": "monetary policy",
+    "taught_date": "2026-12-25",
+    "days_ago": 1
+   },
+   {
+    "word": "rehabilitation",
+    "taught_date": "2026-12-25",
+    "days_ago": 1
+   },
+   {
+    "word": "culinary",
+    "taught_date": "2026-12-25",
+    "days_ago": 1
+   },
+   {
+    "word": "strike a balance",
+    "taught_date": "2026-12-25",
+    "days_ago": 1
+   },
+   {
+    "word": "rapport",
+    "taught_date": "2026-12-25",
+    "days_ago": 1
+   },
+   {
+    "word": "unconventional",
+    "taught_date": "2026-12-23",
+    "days_ago": 3
+   },
+   {
+    "word": "collapsing",
+    "taught_date": "2026-12-23",
+    "days_ago": 3
+   },
+   {
+    "word": "domestic",
+    "taught_date": "2026-12-23",
+    "days_ago": 3
+   },
+   {
+    "word": "accommodate",
+    "taught_date": "2026-12-23",
+    "days_ago": 3
+   },
+   {
+    "word": "immersive",
+    "taught_date": "2026-12-23",
+    "days_ago": 3
+   },
+   {
+    "word": "aesthetic",
+    "taught_date": "2026-12-23",
+    "days_ago": 3
+   },
+   {
+    "word": "accessible",
+    "taught_date": "2026-12-23",
+    "days_ago": 3
+   },
+   {
+    "word": "culpability",
+    "taught_date": "2026-12-19",
+    "days_ago": 7
+   },
+   {
+    "word": "unprecedented",
+    "taught_date": "2026-12-19",
+    "days_ago": 7
+   },
+   {
+    "word": "discretion",
+    "taught_date": "2026-12-19",
+    "days_ago": 7
+   },
+   {
+    "word": "allegations",
+    "taught_date": "2026-12-19",
+    "days_ago": 7
+   },
+   {
+    "word": "backlog",
+    "taught_date": "2026-12-19",
+    "days_ago": 7
+   },
+   {
+    "word": "ubiquitous",
+    "taught_date": "2026-12-19",
+    "days_ago": 7
+   },
+   {
+    "word": "frictionless",
+    "taught_date": "2026-12-19",
+    "days_ago": 7
+   },
+   {
+    "word": "counterproductive",
+    "taught_date": "2026-12-19",
+    "days_ago": 7
+   },
+   {
+    "word": "reprimanded",
+    "taught_date": "2026-12-05",
+    "days_ago": 21
+   },
+   {
+    "word": "stipulation",
+    "taught_date": "2026-12-05",
+    "days_ago": 21
+   },
+   {
+    "word": "posthumous",
+    "taught_date": "2026-12-05",
+    "days_ago": 21
+   },
+   {
+    "word": "clemency",
+    "taught_date": "2026-12-05",
+    "days_ago": 21
+   },
+   {
+    "word": "bolstered",
+    "taught_date": "2026-12-05",
+    "days_ago": 21
+   },
+   {
+    "word": "comprehensive",
+    "taught_date": "2026-12-05",
+    "days_ago": 21
+   },
+   {
+    "word": "digital footprints",
+    "taught_date": "2026-12-05",
+    "days_ago": 21
+   },
+   {
+    "word": "unsolicited",
+    "taught_date": "2026-12-05",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Direct Translation: 'Sit Play' vs. 'Relax' or 'Hang Out'",
+   "Countable vs. Uncountable: Pluralizing Household Waste",
+   "Tenses: Using Present Simple for Current Ongoing Actions",
+   "Prepositions: 'Arrive At' vs. 'Arrive To'",
+   "Omitting 'The' Before Specific Shared Reports",
+   "Bored vs. Boring",
+   "Indirect Questions: Word Order After Question Words",
+   "Direct Translation: 'Take a Walk' vs. 'Walk Play'",
+   "Plural Form for Domestic Waste and Equipment",
+   "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'",
+   "Omitting 'The' Before Specific Workplace Reports",
+   "Confusing 'Bored' and 'Boring'",
+   "Word Order in Indirect Questions"
+  ],
+  "recent_opinions": [
+   "Joining a Shared Table at a Crowded Lunch Venue",
+   "Should residential communities enforce strict quiet hours starting at 9:00 PM on weekdays?",
+   "Interruption During a Meeting",
+   "Should professional offices remove all internal email threads in favor of instant team chat platforms?",
+   "Proposing a Revised Delivery Timeline to an Internal Team",
+   "Requesting Payment for an Unpaid Invoice",
+   "Should professional teams ban internal work messaging outside standard office hours?",
+   "Declining an Extra Beverage at a Networking Reception",
+   "Should households switch to renewable energy providers even if monthly bills increase slightly?",
+   "Intervening to Keep a Virtual Meeting on Schedule",
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?",
+   "Requesting a Deadline Extension for a Workplace Project",
+   "Explaining a Billing Adjustment to a Client",
+   "Should office professionals completely separate their personal and work devices?"
+  ],
+  "recent_features": [
+   "Mastering the Art of Street Food: A Mindful Guide for Travelers",
+   "Designing Eco-Friendly Home Habits That Stand the Test of Time",
+   "Designing Modern Stage Production: The Fusion of Art and Tech",
+   "The Silent Revolution: How Photonic Computing Is Transforming Data Processing",
+   "Restorative Workday Rhythms: Simple Routines to Counteract Fatigue",
+   "Smart Cash Flow Strategies for Growing Enterprises",
+   "The Silent Friction: Reclaiming Focus in an Era of Digital Hyper-Connection",
+   "Exploring Global Flavors: A Working Professional's Guide to Culinary Etiquette",
+   "Creating Sustainable Eco-Friendly Habits at Home",
+   "Mastering the Art of Constructive Gallery Visits",
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence",
+   "Preventing Burnout: Daily Strategies for Workplace Energy",
+   "Rethinking Operating Reserves for Volatile Business Cycles",
+   "Designing Healthy Habits for a Clutter-Free Digital Life"
+  ],
+  "recent_language_notes": [
+   "amicus",
+   "compadre",
+   "amigovio",
+   "hora",
+   "pronto",
+   "madrugada",
+   "mederi",
+   "sanatorium",
+   "dolencia",
+   "sol",
+   "breeze",
+   "chubasco",
+   "Tempus",
+   "Siesta",
+   "Puente",
+   "labor",
+   "cargo",
+   "madrugar",
+   "hospes",
+   "armada",
+   "trasnochar",
+   "dirigere",
+   "patio",
+   "Callejear",
+   "camino",
+   "barrio",
+   "callejón",
+   "comprar",
+   "plaza",
+   "ganga",
+   "gustar",
+   "café",
+   "Empalagar",
+   "Aqua / Agua",
+   "Cafeteria",
+   "Merienda",
+   "hablar",
+   "fiesta",
+   "Sobremesa"
+  ],
+  "recent_news_titles": [
+   "Sale of Meta smart glasses banned in Netherlands",
+   "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+   "Pakistan: Suicide bombing at funeral kills at least 27 people",
+   "U.S. and China agree to extend their trade truce for 6 months",
+   "Gold faces tough year as prices continue to dip",
+   "Injured green sea turtle brought in for treatment",
+   "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+   "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "Catherine Pollard sworn in as UN's first female interim leader",
+   "SEC boosts cyberdefences as threats grow",
+   "Committee asks govt to map risks",
+   "US: Trump meets new Israeli PM Eisenkot for first time",
+   "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+   "Maradona’s medical team sentenced over football legend’s death",
+   "Six members of Maradona's medical team guilty of contributing to his death",
+   "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "New Year tourism spending to hit B20.4bn",
+   "BTS extends New Year services until 2am"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "NPR",
+   "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "BBC News",
+   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "The Guardian",
+   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "BBC News",
+   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Bangkok Post Business",
+   "title": "Highlighting Japan's role in the Thai economy",
+   "url": "https://www.bangkokpost.com/business/general/3378771/highlighting-japans-role-in-the-thai-economy",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "Russia jobs broker rearrested",
+   "url": "https://www.bangkokpost.com/thailand/general/3378753/russia-jobs-broker-rearrested",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "gloom",
+   "solidarity",
+   "intercepted",
+   "cornerstone",
+   "broker",
+   "unsolicited",
+   "strike a balance"
+  ],
+  "recycled_words": [
+   "structural",
+   "backlog"
+  ],
+  "cover": {
+   "headline": "Pope Leo XIV Urges Global Conscience Awakening in Christmas Address",
+   "paragraphs": [
+    "In his annual Christmas Day message at St. Peter's Square, Pope Leo XIV called on humanity to wake up to the suffering of vulnerable children trapped in violent global conflicts. Addressing roughly 25,000 gathered faithful during his traditional Latin Urbi et Orbi speech, the religious leader lamented the intense cold and __structural__ hardship surrounding young victims in Ukraine, Gaza, and Sudan.",
+    "The American pontiff warned that humanity is losing its way despite living in an era defined by extraordinary technological advances. Using the deep **gloom** of night as a central metaphor, he deplored severe violations of international law, the abandonment of orphans, and the broad denial of basic human dignity. He stressed that technological progress means very little when modern society remains paralyzed by deep moral contradictions.",
+    "Focusing heavily on specific crises, the Pope highlighted how recent heavy rains and freezing temperatures have severely worsened the plight of displaced civilians in Gaza. With an estimated 1.4 million people living in fragile tents, he pointed out that humanitarian aid reaching the territory remains dangerously insufficient. He also remembered those enduring the seemingly endless war in Sudan, where millions lack basic food and medicine, alongside families caught in the Ukrainian war.",
+    "The pontiff delivered a strong critique of economic systems that prioritize financial profit over human welfare. In his homily inside St. Peter's Basilica, he warned against modern culture that exalts individual efficiency at the expense of community care. He stressed that widespread social injustices, extreme violence, and global conflict ultimately stem from a systemic failure to recognize the innate dignity of every human face.",
+    "Throughout his address, Pope Leo emphasized that artificial intelligence represents one of the most urgent challenges confronting the world today. Referencing his May encyclical, he urged global leaders and technology developers to establish robust regulations that place the common good ahead of pure commercial gains. He insisted that technical progress must strictly serve humanity rather than exacerbate existing inequalities.",
+    "Despite the somber assessment of world affairs, the Pope concluded his message with an encouraging call for spiritual renewal and practical compassion. He urged believers to look beyond current global gloom and recover their shared sense of humanity. Continuing a renewed Vatican tradition, he extended warm holiday greetings in ten different languages, praying that genuine peace might reign within families and communities worldwide."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "NATO Strengthens Eastern Defenses After Finland Intercepts Missile",
+    "paragraphs": [
+     "NATO announced plans on Friday to bolster its eastern defenses after Finnish fighter jets successfully **intercepted** an armed Russian cruise missile over central Finland. Officials believe the weapon was a Russian Kh-101 cruise missile fired from an aircraft. This incident marks the first confirmed downing of an armed cruise missile in the Nordic-Baltic region since the war in Ukraine began.",
+     "Finnish President Alexander Stubb clarified that there is no indication Finland was targeted directly, but he called the situation exceptional and warned of real risks regarding unintended military escalation. Foreign Minister Elina Valtonen summoned Russia's ambassador to demand an explanation, emphasizing that Finland views the airspace violation with absolute seriousness.",
+     "NATO Secretary General Mark Rutte expressed total **solidarity** with Finland, emphasizing that the military alliance will step up its protective posture along the eastern flank. Meanwhile, European leaders strongly condemned the reckless incident, stating that such provocations only serve to strengthen European unity and resolve."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Severe Winter Storms Disrupt Travel and Power Across the US",
+    "paragraphs": [
+     "Heavy winter storms brought gusty winds, torrential rain, and heavy snow across the United States on Christmas Day, disrupting holiday travel for thousands of families. By Friday afternoon, over 2,600 flights had been delayed and hundreds cancelled, adding to extensive flight cancellations reported on Christmas Eve.",
+     "The severe weather severely impacted electrical grids, leaving about 150,000 customers on the East Coast without power by late afternoon. States such as Maine, Connecticut, and New York bore the main impact of these outages. Officials advised residents to keep emergency supplies ready while utility crews worked constantly to clear the repair __backlog__.",
+     "The disruptions coincided with one of the busiest holiday travel periods in two decades, with over 120 million Americans expected to travel long distances. Weather services issued continuous warnings for flash flooding and blizzards extending from the eastern coast up into several Canadian provinces."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Officials Reaffirm Japan's Vital Role in Driving Thai Economic Growth",
+    "paragraphs": [
+     "Thai government officials recently dismissed reports suggesting Japanese companies were planning to shift manufacturing operations out of Thailand. Authorities clarified that Japanese corporate investment remains a firm **cornerstone** of the national economy, backed by decades of mutual trust and strategic cooperation.",
+     "Concerns originally arose following complaints from major Japanese automakers regarding intense market competition from subsidized foreign electric vehicles. However, senior officials from the National Economic and Social Development Council and the Board of Investment confirmed that Japanese firms maintain strong investor confidence and view Thailand as a primary regional manufacturing hub.",
+     "Japan has consistently supported Thailand through major industrial phases, including the development of key industrial zones in the 1990s. Even during past financial downturns, Japanese enterprises continued expanding their local operations. Officials emphasized that Thailand will remain a trusted, long-term base for international production."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Broker Rearrested Over Alleged Recruitment of Thai Workers for Russia",
+    "paragraphs": [
+     "Police in Nong Hong re-arrested a Buri Ram job **broker** on Thursday for allegedly organizing overseas placements for six Thai citizens to join combat operations in Russia. The suspect was detained under a fresh arrest warrant just one day after securing bail for a separate illegal recruitment case.",
+     "Investigators revealed the suspect arranged foreign placements by collecting substantial brokerage fees from local workers while receiving separate commission payments from a Russian firm. The case gained public urgency after the family of a 54-year-old Thai laborer confirmed he died in combat on October 4 without receiving his promised monthly wage.",
+     "The victim's family appealed to government agencies for financial assistance to recover unpaid earnings and repatriate his body for religious rites. They urged authorities to enforce strict legal action to prevent other workers from being misled into taking extreme personal risks abroad."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Navigating Digital Boundaries in Modern Workplace Culture",
+   "paragraphs": [
+    "In an increasingly interconnected world, working professionals often struggle to maintain personal time while managing high office expectations. The rise of instant messaging tools and cloud platforms has blurred the line between office hours and personal life. To protect mental energy, individuals must learn to **strike a balance** between professional availability and essential daily rest.",
+    "Establishing effective digital boundaries begins with intentional communication within professional teams. Workers often receive **unsolicited** work messages during late evenings or weekends, creating unnecessary urgency and anxiety. By setting clear expectations regarding response times, employees can manage urgent tasks without letting digital alerts dominate their personal routines.",
+    "Organizations also play a key role in shaping sustainable communication habits across departments. When leadership promotes realistic workload expectations, employees feel empowered to disconnect after standard working hours. Implementing clear workplace policies prevents unnecessary burnout and fosters a healthy culture where individuals can deliver high-quality work consistently without sacrificing personal well-being.",
+    "Developing individual digital discipline requires continuous practice and conscious reflection. Practical steps include disabling work notifications on personal devices past specific hours and scheduling intentional quiet blocks for focused reading. Establishing these healthy boundaries allows professionals to build long-term career resilience while maintaining meaningful personal relationships outside the digital office landscape."
+   ],
+   "source_ids": []
+  },
+  "two_takes": {
+   "question": "Should professionals respond to routine work messages on personal phones during weekends?",
+   "view_a": {
+    "title": "Stay Connected",
+    "text": "Checking weekend messages ensures smooth workflow for Monday morning. __Although__ immediate replies are rarely required, scanning urgent updates helps professionals stay organized. *It seems likely that* keeping an eye on project alerts prevents sudden workload spikes, giving workers better peace of mind throughout their weekend."
+   },
+   "view_b": {
+    "title": "Protect Free Time",
+    "text": "Weekend work messages disrupt essential rest and increase long-term stress. *In contrast to* brief check-ins, complete digital disconnection allows working adults to recharge fully. Setting clear availability limits protects personal relationships and prevents continuous professional burnout."
+   },
+   "phrases": [
+    {
+     "phrase": "Although immediate replies are rarely required",
+     "function": "concession"
+    },
+    {
+     "phrase": "It seems likely that keeping an eye on project alerts prevents sudden workload spikes",
+     "function": "hedging"
+    },
+    {
+     "phrase": "In contrast to brief check-ins",
+     "function": "contrast"
+    }
+   ]
+  },
+  "trap": {
+   "title": "Word Order in Question Clauses",
+   "wrong": "Can you tell me where is the manager?",
+   "right": "Can you tell me where the manager is?",
+   "explanation": "Thai speakers often use direct question word order ('where is the manager') inside indirect questions like 'Can you tell me...'. In English, when a question is embedded inside another sentence, use statement word order (subject + verb: 'where the manager is'). In Thai, question words naturally sit at the end or middle without changing verb positions (เช่น คุณบอกได้ไหมว่าผู้จัดการอยู่ที่ไหน)."
+  },
+  "word_bank": [
+   {
+    "word": "gloom",
+    "pos": "noun",
+    "definition": "partial or total darkness, or a feeling of sadness and lack of hope",
+    "thai": "ความมืดสลัว หรือ ความรู้สึกสิ้นหวังเศร้าหมอง",
+    "collocations": [
+     "deep gloom",
+     "economic gloom",
+     "cast a gloom"
+    ],
+    "example": "Using the deep **gloom** of night as a central metaphor, he deplored severe violations of international law, the abandonment of orphans, and the broad denial of basic human dignity."
+   },
+   {
+    "word": "solidarity",
+    "pos": "noun",
+    "definition": "mutual agreement and support among members of a group with shared aims",
+    "thai": "ความสามัคคี ความเป็นน้ำหนึ่งใจเดียวกัน",
+    "collocations": [
+     "express solidarity",
+     "show solidarity",
+     "international solidarity"
+    ],
+    "example": "NATO Secretary General Mark Rutte expressed total **solidarity** with Finland, emphasizing that the military alliance will step up its protective posture along the eastern flank."
+   },
+   {
+    "word": "intercepted",
+    "pos": "verb (past)",
+    "definition": "stopped and seized someone or something before arrival at a destination",
+    "thai": "สกัดกั้น หรือ ดักจับกลางทาง",
+    "collocations": [
+     "intercepted a missile",
+     "intercepted a pass",
+     "intercepted communications"
+    ],
+    "example": "NATO announced plans on Friday to bolster its eastern defenses after Finnish fighter jets successfully **intercepted** an armed Russian cruise missile over central Finland."
+   },
+   {
+    "word": "cornerstone",
+    "pos": "noun",
+    "definition": "a basic, fundamental, and indispensable element of something",
+    "thai": "ศิลาฤกษ์ หรือ เสาหลักที่เป็นรากฐานสำคัญ",
+    "collocations": [
+     "cornerstone of policy",
+     "remain a cornerstone",
+     "lay the cornerstone"
+    ],
+    "example": "Authorities clarified that Japanese corporate investment remains a firm **cornerstone** of the national economy, backed by decades of mutual trust and strategic cooperation."
+   },
+   {
+    "word": "broker",
+    "pos": "noun",
+    "definition": "a person who arranges transactions or business deals between others",
+    "thai": "นายหน้า หรือ ตัวแทนเจรจา",
+    "collocations": [
+     "job broker",
+     "power broker",
+     "insurance broker"
+    ],
+    "example": "Police in Nong Hong re-arrested a Buri Ram job **broker** on Thursday for allegedly organizing overseas placements for six Thai citizens to join combat operations in Russia."
+   },
+   {
+    "word": "unsolicited",
+    "pos": "adjective",
+    "definition": "given or received without having been requested or invited",
+    "thai": "ซึ่งไม่ได้ร้องขอ ไม่พึงประสงค์",
+    "collocations": [
+     "unsolicited advice",
+     "unsolicited calls",
+     "unsolicited feedback"
+    ],
+    "example": "Workers often receive **unsolicited** work messages during late evenings or weekends, creating unnecessary urgency and anxiety."
+   },
+   {
+    "word": "strike a balance",
+    "pos": "idiom",
+    "definition": "to find a sensible middle point between two opposing demands or priorities",
+    "thai": "หาจุดสมดุล ประนีประนอม",
+    "collocations": [
+     "strike a balance between",
+     "manage to strike a balance",
+     "seek to strike a balance"
+    ],
+    "example": "To protect mental energy, individuals must learn to **strike a balance** between professional availability and essential daily rest."
+   },
+   {
+    "word": "structural",
+    "pos": "adjective",
+    "definition": "relating to the basic arrangement, system, or organization of something",
+    "thai": "เชิงโครงสร้าง",
+    "collocations": [],
+    "example": "Addressing roughly 25,000 gathered faithful during his traditional Latin Urbi et Orbi speech, the religious leader lamented the intense cold and __structural__ hardship surrounding young victims in Ukraine, Gaza, and Sudan."
+   },
+   {
+    "word": "backlog",
+    "pos": "noun",
+    "definition": "a large accumulation of uncompleted work or unresolved matters",
+    "thai": "งานคั่งค้าง ปริมาณงานที่สะสมไว้",
+    "collocations": [],
+    "example": "Officials advised residents to keep emergency supplies ready while utility crews worked constantly to clear the repair __backlog__."
+   }
+  ],
+  "activity": {
+   "instructions": "In each item, choose the word that does NOT normally collocate with the given target word.",
+   "items": [
+    "gloom: (a) cast (b) deep (c) economic (d) delicious",
+    "solidarity: (a) demonstrate (b) express (c) digest (d) show",
+    "intercept: (a) missile (b) conversation (c) weather (d) pass",
+    "cornerstone: (a) vital (b) central (c) liquid (d) economic",
+    "unsolicited: (a) advice (b) emails (c) proposals (d) sleep",
+    "backlog: (a) clear a (b) huge (c) fly a (d) reduce the"
+   ],
+   "answers": [
+    "(d) delicious does not describe gloom; we use words like deep, pervasive, or economic.",
+    "(c) digest does not collocate with solidarity; verbs like show, express, or declare are standard.",
+    "(c) weather cannot be intercepted; we intercept moving objects or transmitted data like calls.",
+    "(c) liquid cannot modify cornerstone, which describes an enduring foundation or policy.",
+    "(d) sleep cannot be unsolicited; we use unsolicited for communications, offers, or advice.",
+    "(c) fly a cannot pair with backlog; backlogs are cleared, reduced, tackled, or handled."
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "The ministry insisted that Japanese firms remain the cornerstone to national development.",
+    "corrected": "The ministry insisted that Japanese firms remain the cornerstone of national development.",
+    "reason": "preposition (cornerstone takes 'of', not 'to')"
+   },
+   {
+    "sentence": "Police investigators arrested an unauthorized broker which offered illegal foreign military contracts.",
+    "corrected": "Police investigators arrested an unauthorized broker who offered illegal foreign military contracts.",
+    "reason": "relative pronoun (use 'who' for people, not 'which')"
+   },
+   {
+    "sentence": "Employees struggle to strike balance between demanding work targets and personal wellness.",
+    "corrected": "Employees struggle to strike a balance between demanding work targets and personal wellness.",
+    "reason": "missing article in fixed idiom ('strike a balance')"
+   },
+   {
+    "sentence": "Air defense units intercepted successfully the missile before it breached populated zones.",
+    "corrected": "Air defense units successfully intercepted the missile before it breached populated zones.",
+    "reason": "adverb placement (avoid placing adverb between transitive verb and direct object)"
+   },
+   {
+    "sentence": "The prolonged blizzard brought structural damage and caused an enormous backlog in flights.",
+    "corrected": "The prolonged blizzard brought structural damage and caused an enormous backlog of flights.",
+    "reason": "preposition ('backlog of' items, not 'backlog in')"
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Politeness and warm appreciation are central to daily interactions across the Spanish-speaking world. Expressing genuine gratitude and paying thoughtful compliments will quickly build rapport with locals.",
+   "phrases": [
+    {
+     "phrase": "Muchas gracias por tu ayuda.",
+     "pronunciation": "MOO-chahs GRAH-syahs por too ah-YOO-dah",
+     "meaning": "Thank you very much for your help."
+    },
+    {
+     "phrase": "¡Qué amable eres!",
+     "pronunciation": "keh ah-MAH-bleh EH-rehs",
+     "meaning": "How kind you are!"
+    },
+    {
+     "phrase": "Te queda muy bien ese color.",
+     "pronunciation": "teh KEH-dah mwee byehn EH-seh koh-LOR",
+     "meaning": "That color looks very good on you."
+    }
+   ],
+   "root": {
+    "root": "gratus",
+    "meaning": "pleasing, thankful, or agreeable",
+    "english_words": "gratitude, congratulate, gratis",
+    "note": "This Latin ancestor forms the basis of the Spanish greeting 'gracias' as well as English words expressing appreciation."
+   },
+   "borrowed": {
+    "word": "aficionado",
+    "note": "Originally a Spanish past participle meaning 'devoted or fond of something', it now describes an ardent enthusiast in English."
+   },
+   "curious": {
+    "word": "piropos",
+    "pronunciation": "pee-ROH-pohs",
+    "meaning": "spontaneous poetic compliments or flirtatious remarks",
+    "note": "Traditionally spoken to passersby in town squares, the term reflects historic customs of verbal admiration and street charm."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 385,
+  "world_1": 155,
+  "world_2": 143,
+  "thailand_1": 136,
+  "thailand_2": 141,
+  "feature": 204,
+  "real_english": 205,
+  "language_lab": 134,
+  "other_language": 144,
+  "word_bank": 403,
+  "total": 2300
+ },
+ "notes": [
+  "dropped 'monetary policy' from star_words: it does not appear in the articles",
+  "dropped 'culpability' from recycled_words: it does not appear in the articles",
+  "dropped 'comprehensive' from recycled_words: it does not appear in the articles",
+  "★ words repeated within 30 days: unsolicited, strike a balance",
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 385 words (target 470–510)",
+  "feature: 204 words (target 310–370)",
+  "real_english: 205 words (target 260–320)",
+  "language_lab: 134 words (target 150–260)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: HTTP 503 high demand",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok",
+  "gemini-3.8-flash: ok"
+ ],
+ "fallback_used": false
+}
