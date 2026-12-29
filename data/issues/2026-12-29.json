@@ -1,0 +1,920 @@
+{
+ "plan": {
+  "date": "2026-12-29",
+  "date_long": "Tuesday, 29 December 2026",
+  "weekday": "Tue",
+  "issue_no": 61,
+  "language": "German",
+  "phrase_theme": "saying sorry",
+  "feature": "Tech & Science",
+  "opinion": "two_takes",
+  "setting": "",
+  "activity": "Gap fill",
+  "trap": "Prepositions",
+  "avoid_star_words": [
+   "accessible",
+   "accommodate",
+   "accountability",
+   "aesthetic",
+   "align",
+   "allegations",
+   "allocation",
+   "arduous",
+   "austere",
+   "backlog",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "break the ice",
+   "breakthrough",
+   "broader",
+   "broker",
+   "buffer zone",
+   "burnout",
+   "cascades",
+   "catalyst",
+   "catastrophe",
+   "ceremonial",
+   "clemency",
+   "coalition",
+   "collapsing",
+   "communal",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "consecutive",
+   "consultation",
+   "containment",
+   "contamination",
+   "contingency",
+   "cornerstone",
+   "counterparts",
+   "counterproductive",
+   "culinary",
+   "culpability",
+   "curation",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "defiance",
+   "deposed",
+   "deprivation",
+   "desecration",
+   "digital footprints",
+   "discrepancy",
+   "discretion",
+   "dispatched",
+   "disproportionate",
+   "dispute",
+   "distinctive",
+   "divergent",
+   "diversify",
+   "divert",
+   "diverted",
+   "domestic",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "enclosure",
+   "encroached",
+   "enriching",
+   "escalated",
+   "escalation",
+   "etiquette",
+   "expedite",
+   "fainting",
+   "fallout",
+   "fluctuations",
+   "foster",
+   "fragility",
+   "fraught",
+   "frictionless",
+   "gloom",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "immersive",
+   "impasse",
+   "impending",
+   "implementation",
+   "impunity",
+   "indictment",
+   "insurgency",
+   "intensified",
+   "intercepted",
+   "interventions",
+   "intrusive",
+   "liable",
+   "lucrative",
+   "malnourished",
+   "mandate",
+   "measured",
+   "monetary policy",
+   "navigate",
+   "opt for",
+   "opt out",
+   "ousting",
+   "overdue",
+   "overhaul",
+   "oversight",
+   "overwhelming",
+   "paramount",
+   "patron",
+   "pivotal",
+   "posthumous",
+   "pragmatic",
+   "precautionary",
+   "precipitated",
+   "prominent",
+   "prompted",
+   "rapport",
+   "reassurance",
+   "reassure",
+   "rebalancing",
+   "rebuke",
+   "reckless",
+   "recurrent",
+   "rehabilitation",
+   "relinquish",
+   "remedy",
+   "replenish",
+   "reprimanded",
+   "reprisals",
+   "resignation",
+   "resilience",
+   "resonance",
+   "resurgence",
+   "retaliate",
+   "roadmap",
+   "safeguard",
+   "scam",
+   "scrutiny",
+   "sedentary",
+   "settle",
+   "shattered",
+   "shortfall",
+   "shoving",
+   "siege",
+   "skeptical",
+   "sluggish",
+   "solidarity",
+   "spillover",
+   "spire",
+   "stagnant",
+   "standoff",
+   "stellar",
+   "stifling",
+   "stipulation",
+   "strained",
+   "strenuous",
+   "strike a balance",
+   "structural",
+   "subsidy",
+   "substance",
+   "surpass",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "takeover",
+   "tensions",
+   "toll",
+   "traction",
+   "trafficked",
+   "transformative",
+   "tributary",
+   "turnout",
+   "ubiquitous",
+   "unanimous",
+   "unauthorized",
+   "unconventional",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unplug",
+   "unprecedented",
+   "unraveling",
+   "unravels",
+   "unrelenting",
+   "unsolicited",
+   "vigilant",
+   "volatile",
+   "vulnerability"
+  ],
+  "review_pool": [
+   {
+    "word": "shoving",
+    "taught_date": "2026-12-28",
+    "days_ago": 1
+   },
+   {
+    "word": "fainting",
+    "taught_date": "2026-12-28",
+    "days_ago": 1
+   },
+   {
+    "word": "ceremonial",
+    "taught_date": "2026-12-28",
+    "days_ago": 1
+   },
+   {
+    "word": "turnout",
+    "taught_date": "2026-12-28",
+    "days_ago": 1
+   },
+   {
+    "word": "patron",
+    "taught_date": "2026-12-28",
+    "days_ago": 1
+   },
+   {
+    "word": "burnout",
+    "taught_date": "2026-12-28",
+    "days_ago": 1
+   },
+   {
+    "word": "interventions",
+    "taught_date": "2026-12-28",
+    "days_ago": 1
+   },
+   {
+    "word": "gloom",
+    "taught_date": "2026-12-26",
+    "days_ago": 3
+   },
+   {
+    "word": "solidarity",
+    "taught_date": "2026-12-26",
+    "days_ago": 3
+   },
+   {
+    "word": "intercepted",
+    "taught_date": "2026-12-26",
+    "days_ago": 3
+   },
+   {
+    "word": "cornerstone",
+    "taught_date": "2026-12-26",
+    "days_ago": 3
+   },
+   {
+    "word": "broker",
+    "taught_date": "2026-12-26",
+    "days_ago": 3
+   },
+   {
+    "word": "unsolicited",
+    "taught_date": "2026-12-26",
+    "days_ago": 3
+   },
+   {
+    "word": "strike a balance",
+    "taught_date": "2026-12-26",
+    "days_ago": 3
+   },
+   {
+    "word": "distinctive",
+    "taught_date": "2026-12-22",
+    "days_ago": 7
+   },
+   {
+    "word": "resonance",
+    "taught_date": "2026-12-22",
+    "days_ago": 7
+   },
+   {
+    "word": "oversight",
+    "taught_date": "2026-12-22",
+    "days_ago": 7
+   },
+   {
+    "word": "diverted",
+    "taught_date": "2026-12-22",
+    "days_ago": 7
+   },
+   {
+    "word": "spire",
+    "taught_date": "2026-12-22",
+    "days_ago": 7
+   },
+   {
+    "word": "traction",
+    "taught_date": "2026-12-22",
+    "days_ago": 7
+   },
+   {
+    "word": "counterparts",
+    "taught_date": "2026-12-22",
+    "days_ago": 7
+   },
+   {
+    "word": "impending",
+    "taught_date": "2026-12-08",
+    "days_ago": 21
+   },
+   {
+    "word": "drawdown",
+    "taught_date": "2026-12-08",
+    "days_ago": 21
+   },
+   {
+    "word": "accountability",
+    "taught_date": "2026-12-08",
+    "days_ago": 21
+   },
+   {
+    "word": "unauthorized",
+    "taught_date": "2026-12-08",
+    "days_ago": 21
+   },
+   {
+    "word": "condolences",
+    "taught_date": "2026-12-08",
+    "days_ago": 21
+   },
+   {
+    "word": "shortfall",
+    "taught_date": "2026-12-08",
+    "days_ago": 21
+   },
+   {
+    "word": "foster",
+    "taught_date": "2026-12-08",
+    "days_ago": 21
+   },
+   {
+    "word": "bear in mind",
+    "taught_date": "2026-12-08",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Using 'The' Before Uncountable Workplace Concepts",
+   "Bored vs. Boring",
+   "Word Order in Question Clauses",
+   "Direct Translation: 'Sit Play' vs. 'Relax' or 'Hang Out'",
+   "Countable vs. Uncountable: Pluralizing Household Waste",
+   "Tenses: Using Present Simple for Current Ongoing Actions",
+   "Prepositions: 'Arrive At' vs. 'Arrive To'",
+   "Omitting 'The' Before Specific Shared Reports",
+   "Bored vs. Boring",
+   "Indirect Questions: Word Order After Question Words",
+   "Direct Translation: 'Take a Walk' vs. 'Walk Play'",
+   "Plural Form for Domestic Waste and Equipment",
+   "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points",
+   "Incorrect Preposition After 'Arrive'"
+  ],
+  "recent_opinions": [
+   "Updating a Manager on a Delayed Project Milestone",
+   "Addressing an Unsatisfied Customer",
+   "Should professionals respond to routine work messages on personal phones during weekends?",
+   "Joining a Shared Table at a Crowded Lunch Venue",
+   "Should residential communities enforce strict quiet hours starting at 9:00 PM on weekdays?",
+   "Interruption During a Meeting",
+   "Should professional offices remove all internal email threads in favor of instant team chat platforms?",
+   "Proposing a Revised Delivery Timeline to an Internal Team",
+   "Requesting Payment for an Unpaid Invoice",
+   "Should professional teams ban internal work messaging outside standard office hours?",
+   "Declining an Extra Beverage at a Networking Reception",
+   "Should households switch to renewable energy providers even if monthly bills increase slightly?",
+   "Intervening to Keep a Virtual Meeting on Schedule",
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule",
+   "Should employees use AI writing tools to draft routine workplace emails?"
+  ],
+  "recent_features": [
+   "Beating Workplace Fatigue Through Micro-Breaks",
+   "Managing Business Cash Reserves Through Seasonal Economic Shifts",
+   "Navigating Digital Boundaries in Modern Workplace Culture",
+   "Mastering the Art of Street Food: A Mindful Guide for Travelers",
+   "Designing Eco-Friendly Home Habits That Stand the Test of Time",
+   "Designing Modern Stage Production: The Fusion of Art and Tech",
+   "The Silent Revolution: How Photonic Computing Is Transforming Data Processing",
+   "Restorative Workday Rhythms: Simple Routines to Counteract Fatigue",
+   "Smart Cash Flow Strategies for Growing Enterprises",
+   "The Silent Friction: Reclaiming Focus in an Era of Digital Hyper-Connection",
+   "Exploring Global Flavors: A Working Professional's Guide to Culinary Etiquette",
+   "Creating Sustainable Eco-Friendly Habits at Home",
+   "Mastering the Art of Constructive Gallery Visits",
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment",
+   "The Rise of Synthetic Data in Modern Artificial Intelligence"
+  ],
+  "recent_language_notes": [
+   "dank-",
+   "danke",
+   "Augenschmaus",
+   "freund (from Proto-Germanic *frijōnd-)",
+   "gemütlich",
+   "Geschwisterliebe",
+   "zeit",
+   "glitch",
+   "Dreikäsehoch",
+   "gesund",
+   "festschrift",
+   "Kreislaufzusammenbruch",
+   "fühlen",
+   "Schadenfreude",
+   "Weltschmerz",
+   "Wetter",
+   "foehn",
+   "Kaiserwetter",
+   "machen",
+   "Zeitgeist",
+   "Vorspeise",
+   "werk / wirken",
+   "Doppelgänger",
+   "Feierabendbier",
+   "Haus",
+   "Poltergeist",
+   "Fernweh",
+   "weg",
+   "autobahn",
+   "Zugzwang",
+   "fahren",
+   "Autobahn",
+   "Schwarzfahren",
+   "kaufen",
+   "Glockenspiel",
+   "Hamsterkauf",
+   "essen",
+   "delicatessen",
+   "Kummerspeck",
+   "trinken",
+   "Pretzel",
+   "Kaffeeklatsch",
+   "sprechen",
+   "Kindergarten",
+   "Feierabend"
+  ],
+  "recent_news_titles": [
+   "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "Serbia's student movement declares victory in presidential election",
+   "Hezbollah holds funeral for commander killed in Israeli strike",
+   "Funeral held for Hezbollah commander killed in Israeli strike",
+   "Tech veteran turns art patron",
+   "Dems-PP alliance frays at the edges",
+   "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "Fire at retirement home in Brazil leaves several dead",
+   "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "Russian jailed for letting 6-year-old son steer motorcycle",
+   "Russian father jailed for four months after letting six-year-old ride motorcycle in Phuket",
+   "Koh Phangan van driver assaults Turkish sisters after one vomits in his van",
+   "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "Highlighting Japan's role in the Thai economy",
+   "Russia jobs broker rearrested"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "The Guardian",
+   "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "Al Jazeera",
+   "title": "World reacts to US strikes on Cuba",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "DW",
+   "title": "Why Cuba's economy is collapsing",
+   "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "Al Jazeera",
+   "title": "Why did Trump strike Cuba now?",
+   "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Khaosod English",
+   "title": "Phuket restaurant owner appeals to foreign diners over suspected dine-and-dash incidents",
+   "url": "https://www.khaosodenglish.com/news/2026/12/29/phuket-restaurant-owner-appeals-to-foreign-diners-over-suspected-dine-and-dash-incidents/",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post Business",
+   "title": "Government moves to rein in public spending",
+   "url": "https://www.bangkokpost.com/business/general/3379571/government-moves-to-rein-in-public-spending",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "coercion",
+   "pretext",
+   "preemptive",
+   "rationale",
+   "slanderous",
+   "exacerbated",
+   "revoking",
+   "merging"
+  ],
+  "recycled_words": [
+   "interventions",
+   "oversight",
+   "counterparts",
+   "burnout"
+  ],
+  "cover": {
+   "headline": "Trump Signals Further Measures Against Cuba as Airstrikes Trigger Widespread International Condemnation",
+   "paragraphs": [
+    "United States President Donald Trump has warned that Washington may pursue far deeper action against Cuba, following early Monday morning airstrikes carried out by four F-35 fighter jets on targets near Havana. The White House asserted that the precision strikes were aimed at dismantling what it called an offensive drone and missile program threatening the American mainland and strategic regional waterways. Trump refused to rule out subsequent military operations if diplomatic efforts fail, suggesting the administration was prepared to maintain sustained pressure until the island's governing system changes.",
+    "The strikes mark the sharpest military confrontation between Washington and Havana since the failed Bay of Pigs invasion in 1961. The operation follows a sequence of aggressive regional measures, including the capture of Venezuelan leader Nicolás Maduro earlier this year and sustained joint campaigns conducted against Iranian targets. Trump insisted the strike was necessary to counter a direct national threat, while incoming press secretary Mike Waltz maintained the action was also essential to protect commercial shipping routes carrying American liquefied natural gas through the Florida straits.",
+    "The unilateral operation drew fierce condemnation across the globe. Outgoing United Nations Secretary-General António Guterres declared the military strikes a direct violation of international law. He emphasized that the United Nations Charter strictly prohibits the threat or use of force against the territorial integrity or political independence of any sovereign state, urging all parties to exercise maximum restraint. Leaders from the European Union also demanded rapid de-escalation, pointing out that military force lacks legal justification, while French President Emmanuel Macron noted that foreign military __interventions__ fail to deliver organic domestic change.",
+    "Cuban President Miguel Díaz-Canel strongly rejected the American justifications, describing the strikes as an unprovoked and entirely **slanderous** act of aggression. Addressing demonstrators outside the US embassy in Havana, Díaz-Canel affirmed that Cuba possesses neither the capability nor the intent to develop offensive weapons capable of striking American territory. He reported that one person was injured during the bombardment. Stressing that his nation would not negotiate under intimidation or **coercion**, the Cuban government immediately severed remaining diplomatic relations with Washington and expelled American envoys from Havana.",
+    "Domestic critics within Washington also questioned the formal **rationale** provided by the administration. Lawmakers attending closed intelligence briefings, including Senator Mark Warner and Representative Jim Himes, remarked that official intelligence failed to demonstrate an imminent foreign threat. They warned that unilateral strikes might backfire by incentivizing the Cuban government to build defensive military capabilities, thereby elevating regional tension. With Cuba's economy already fragile, global observers fear further aggression will deepen the Caribbean island's worsening humanitarian distress."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Fuel Blockade and Grid Failures Plunge Cuban Economy into Steep Contraction",
+    "paragraphs": [
+     "Cuba's economy is projected to shrink by 12 percent this year as ongoing fuel blockades and infrastructure breakdowns severely batter the nation. Recent airstrikes by the United States have intensified difficulties for a country already grappling with acute shortages of food and essential medicine.",
+     "A primary driver of the collapse is an abrupt halt in subsidized petroleum shipments. Washington previously disrupted oil flows from Venezuela and threatened steep tariffs against alternative suppliers like Mexico. The resulting energy deficit has triggered rolling blackouts, forcing three-quarters of hotels to shutter and crippling tourism revenues.",
+     "Decades of trade embargoes combined with inefficient state management have **exacerbated** the island's systemic distress. With repeated nationwide blackouts disrupting routine business, public institutions face mounting pressure as the government attempts to stabilize domestic inflation."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Washington Defends Havana Strikes Citing Maritime Lanes and Drone Threats",
+    "paragraphs": [
+     "The recent American military operation in Havana capped a year-long campaign of intensifying diplomatic friction and economic penalties against Cuba. President Donald Trump described the bombardment as a **preemptive** measure aimed at eliminating weaponized drones that could reach American shores.",
+     "Administration officials highlighted the strategic need to protect regional shipping channels encircling the island, notably the Straits of Florida. However, Cuban authorities firmly denied housing offensive weapons, accusing Washington of fabricating an artificial **pretext** to justify armed intervention.",
+     "International analysts and defense specialists noted that evidence supporting claims of an imminent Cuban threat remains exceedingly thin. Despite diplomatic protests and domestic pushback, Washington insists that the long-term process of political transition across the Caribbean island must proceed."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Phuket Restaurateur Files Police Report After Foreign Diners Leave Unpaid Bills",
+    "paragraphs": [
+     "A restaurant owner in Phuket Old Town has appealed to two separate parties of foreign tourists to settle unpaid bills amounting to over 3,150 baht. The establishment, situated on Ratsada Road in Talat Nuea, serves Italian and Western cuisine alongside traditional local dishes.",
+     "The first incident occurred when a party of nine diners disputed their meal order, resulting in an amended check. Confusion among waitstaff allowed the group to depart after paying only one portion of their tab, leaving an outstanding balance of 1,630 baht. Shortly afterward, a visiting couple walked away without settling a 1,524 baht bill following a declined card transaction.",
+     "Security camera footage captured both incidents while staff were occupied serving other patrons. The proprietor expressed hope that the diners would return to pay their debts before formal legal proceedings and official police investigations move forward."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Finance Ministry Outlines Expenditure Reductions to Balance Public Budget",
+    "paragraphs": [
+     "Thailand's Finance Ministry has drafted a medium-term framework aiming to trim government spending across several key public sectors. Under the plan, overall state expenditure is projected to fall below eighteen percent of gross domestic product between 2029 and 2031.",
+     "The strategy includes curtailing travel perks by **revoking** first-class flight privileges for senior officials, capping their overseas journey entitlements at business class instead. In the education system, the ministry proposes **merging** small rural schools while reviewing student subsidies to enhance educational efficiency and reduce funding imbalances.",
+     "Civil service personnel expansions will face strict limits, including recruitment freezes and restrictions on extra administrative allowances. Healthcare funds will also receive tighter spending controls to promote generic pharmaceuticals and curb duplicate coverage across state welfare programs."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "The Rise of Micro-Habits in Everyday Workplace Technology",
+   "paragraphs": [
+    "Modern workplaces are dominated by constant digital communication, automated tools, and persistent screen time. While digital tools promise unprecedented efficiency, they often create mental exhaustion when managed without clear personal boundaries. Professionals who successfully preserve daily focus rarely rely on dramatic tech detoxes. Instead, they incorporate deliberate digital micro-habits that maintain productivity without inducing mental fatigue.",
+    "A primary practice involves establishing structured windows for reviewing notifications. Constant alerts break cognitive flow, forcing the human brain into perpetual multitasking. By batching message reviews into designated intervals, workers regain deeper concentration for analytical projects. Setting clear operational boundaries helps employees avoid the creeping threat of professional __burnout__ without disconnecting entirely from essential operational updates.",
+    "Another impactful approach centers on routine digital housekeeping. Desk workers often accumulate dozens of active browser tabs and unorganized desktop documents throughout the day. Taking two minutes every afternoon to archive redundant files and shut inactive applications provides psychological closure. This practice prevents cognitive overload, allowing people to conclude their tasks with absolute mental clarity.",
+    "Furthermore, incorporating brief screen-free physical adjustments revitalizes sustained alertness. Shifting gaze away from computer monitors to focus on distant objects every twenty minutes eases ocular strain. Combining these intentional pauses with proper posture adjustments minimizes physical lethargy. By treating personal hardware with intentionality rather than passive dependence, professionals maintain a balanced and resilient daily work rhythm."
+   ],
+   "source_ids": []
+  },
+  "two_takes": {
+   "question": "Should organizations implement automated tracking software on employee computers to measure daily productivity?",
+   "view_a": {
+    "title": "Essential Accountability for Distributed Teams",
+    "text": "Automated monitoring software provides vital clarity for decentralized organizations managing remote schedules. **Admittedly**, monitoring screen activity can feel intrusive if implemented clumsily by management. **Even so**, objective analytics protect diligent workers by creating visible records of contributions while highlighting operational inefficiencies. Automated tracking also prevents project bottlenecks by showing leadership exactly where administrative resources fall short. When deployed transparently, activity software offers managers proper operational __oversight__ without demanding incessant status meetings. Digital records help international teams coordinate responsibilities fairly, ensuring individual efforts match those of their regional __counterparts__."
+   },
+   "view_b": {
+    "title": "Surveillance Undermines Autonomy and Morale",
+    "text": "Automated surveillance platforms erode foundational workplace trust and reduce complex intellectual labor to superficial keystroke counts. High-performing professionals deliver strategic outcomes that software cannot accurately evaluate through screenshot frequencies or cursor movement. **In contrast to** transparent project benchmarks, automated monitoring tools signal institutional distrust, which inevitably harms morale and increases employee turnover. Knowledge workers need cognitive freedom to brainstorm, read background research, and solve problems creatively without fearing that inactivity alerts will flag their efforts. Evaluating people strictly by measured screen metrics devalues ingenuity and creates widespread professional resentment."
+   },
+   "phrases": [
+    {
+     "phrase": "Admittedly",
+     "function": "concession"
+    },
+    {
+     "phrase": "Even so",
+     "function": "hedging"
+    },
+    {
+     "phrase": "In contrast to",
+     "function": "contrast"
+    }
+   ]
+  },
+  "trap": {
+   "title": "Prepositions: 'Consist of' vs. 'Consist with'",
+   "wrong": "The management committee consists with five experienced team leads.",
+   "right": "The management committee consists of five experienced team leads.",
+   "explanation": "Thai speakers often select 'with' because they translate the concept using the Thai phrasing 'ประกอบด้วย' (prakop duai), associating 'duai' directly with the English preposition 'with'. In standard English grammar, the verb 'consist' must always be paired with 'of' when describing the components, members, or materials that form an entity."
+  },
+  "word_bank": [
+   {
+    "word": "coercion",
+    "pos": "noun",
+    "definition": "the practice of forcing someone to do something using threats",
+    "thai": "การบีบบังคับ",
+    "collocations": [
+     "economic coercion",
+     "under coercion",
+     "use coercion"
+    ],
+    "example": "Stressing that his nation would not negotiate under intimidation or **coercion**, the Cuban government immediately severed remaining diplomatic relations with Washington and expelled American envoys from Havana."
+   },
+   {
+    "word": "pretext",
+    "pos": "noun",
+    "definition": "a false reason given to hide the real reason for an action",
+    "thai": "ข้ออ้าง",
+    "collocations": [
+     "under the pretext of",
+     "convenient pretext",
+     "flimsy pretext"
+    ],
+    "example": "However, Cuban authorities firmly denied housing offensive weapons, accusing Washington of fabricating an artificial **pretext** to justify armed intervention."
+   },
+   {
+    "word": "preemptive",
+    "pos": "adjective",
+    "definition": "done to prevent an expected action or attack",
+    "thai": "ซึ่งทำล่วงหน้าเพื่อป้องกัน",
+    "collocations": [
+     "preemptive strike",
+     "preemptive measure",
+     "preemptive action"
+    ],
+    "example": "President Donald Trump described the bombardment as a **preemptive** measure aimed at eliminating weaponized drones that could reach American shores."
+   },
+   {
+    "word": "rationale",
+    "pos": "noun",
+    "definition": "the set of reasons or logical basis for a decision or belief",
+    "thai": "เหตุผลพื้นฐาน",
+    "collocations": [
+     "provide a rationale",
+     "clear rationale",
+     "underlying rationale"
+    ],
+    "example": "Domestic critics within Washington also questioned the formal **rationale** provided by the administration."
+   },
+   {
+    "word": "slanderous",
+    "pos": "adjective",
+    "definition": "false and damaging to someone's reputation",
+    "thai": "ซึ่งให้ร้ายหรือหมิ่นประมาท",
+    "collocations": [
+     "slanderous claims",
+     "slanderous statement",
+     "slanderous attack"
+    ],
+    "example": "Cuban President Miguel Díaz-Canel strongly rejected the American justifications, describing the strikes as an unprovoked and entirely **slanderous** act of aggression."
+   },
+   {
+    "word": "exacerbated",
+    "pos": "verb",
+    "definition": "made a problem or bad situation worse",
+    "thai": "ทำให้แย่ลงกว่าเดิม",
+    "collocations": [
+     "exacerbate the problem",
+     "exacerbate tensions",
+     "exacerbate symptoms"
+    ],
+    "example": "Decades of trade embargoes combined with inefficient state management have **exacerbated** the island's systemic distress."
+   },
+   {
+    "word": "revoking",
+    "pos": "verb",
+    "definition": "officially cancelling or taking back a right, law, or agreement",
+    "thai": "การเพิกถอนหรือยกเลิก",
+    "collocations": [
+     "revoking a license",
+     "revoking privileges",
+     "revoking access"
+    ],
+    "example": "The strategy includes curtailing travel perks by **revoking** first-class flight privileges for senior officials, capping their overseas journey entitlements at business class instead."
+   },
+   {
+    "word": "merging",
+    "pos": "verb",
+    "definition": "combining two or more things together to form one entity",
+    "thai": "การควบรวมหรือผสมผสาน",
+    "collocations": [
+     "merging departments",
+     "merging operations",
+     "merging companies"
+    ],
+    "example": "In the education system, the ministry proposes **merging** small rural schools while reviewing student subsidies to enhance educational efficiency and reduce funding imbalances."
+   },
+   {
+    "word": "interventions",
+    "pos": "noun",
+    "definition": "actions taken to intentionally become involved in a difficult situation",
+    "thai": "การแทรกแซง",
+    "collocations": [],
+    "example": "Leaders from the European Union also demanded rapid de-escalation, pointing out that military force lacks legal justification, while French President Emmanuel Macron noted that foreign military __interventions__ fail to deliver organic domestic change."
+   },
+   {
+    "word": "oversight",
+    "pos": "noun",
+    "definition": "the responsibility of monitoring or managing an activity or organization",
+    "thai": "การกำกับดูแล",
+    "collocations": [],
+    "example": "When deployed transparently, activity software offers managers proper operational __oversight__ without demanding incessant status meetings."
+   },
+   {
+    "word": "counterparts",
+    "pos": "noun",
+    "definition": "people or things that have the same position or function in a different place",
+    "thai": "คู่สัญญา บุคคล หรือสิ่งที่มีตำแหน่งหน้าที่ทัดเทียมกัน",
+    "collocations": [],
+    "example": "Digital records help international teams coordinate responsibilities fairly, ensuring individual efforts match those of their regional __counterparts__."
+   },
+   {
+    "word": "burnout",
+    "pos": "noun",
+    "definition": "a state of physical or mental exhaustion caused by prolonged stress",
+    "thai": "ภาวะหมดไฟในการทำงาน",
+    "collocations": [],
+    "example": "Setting clear operational boundaries helps employees avoid the creeping threat of professional __burnout__ without disconnecting entirely from essential operational updates."
+   }
+  ],
+  "activity": {
+   "instructions": "Complete each sentence using the correct word from the box: [coercion, pretext, preemptive, rationale, slanderous, exacerbated]. Change word forms if necessary.",
+   "items": [
+    "1. The CEO launched a ______ strike by releasing product details before their rival could launch a similar item.",
+    "2. Rising fuel costs have severely ______ the company's existing financial difficulties this quarter.",
+    "3. He used a fake business meeting as a ______ to visit his hometown over the weekend.",
+    "4. The board requested a clear ______ behind the sudden budget cuts before approving the plan.",
+    "5. The firm faced legal action after publishing ______ statements about their competitor's leadership.",
+    "6. Employees should feel free to share opinions without fear of management ______ or pressure."
+   ],
+   "answers": [
+    "1. preemptive",
+    "2. exacerbated",
+    "3. pretext",
+    "4. rationale",
+    "5. slanderous",
+    "6. coercion"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "The ministry announced plans for merging small schools to reduce spending.",
+    "corrected": "The ministry announced plans to merge small schools to reduce spending.",
+    "reason": "Use 'plans to merge' instead of 'plans for merging' after the noun 'plans'."
+   },
+   {
+    "sentence": "Authorities are revoking of several corporate licenses due to tax irregularities.",
+    "corrected": "Authorities are revoking several corporate licenses due to tax irregularities.",
+    "reason": "Remove the unnecessary preposition 'of' after the transitive verb 'revoking'."
+   },
+   {
+    "sentence": "Proper oversight helps managers to prevent employee burnout effectively.",
+    "corrected": "Proper oversight helps managers prevent employee burnout effectively.",
+    "reason": "The verb 'help' is usually followed by a bare infinitive without 'to'."
+   },
+   {
+    "sentence": "Local managers met with their foreign counterparts to discussing new strategies.",
+    "corrected": "Local managers met with their foreign counterparts to discuss new strategies.",
+    "reason": "Use the base infinitive 'discuss' instead of the gerund 'discussing' after 'to'."
+   },
+   {
+    "sentence": "Diplomatic interventions failed to preventing further economic escalation.",
+    "corrected": "Diplomatic interventions failed to prevent further economic escalation.",
+    "reason": "Use the base form 'prevent' instead of the gerund 'preventing' after 'failed to'."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Apologizing politely is an essential social skill in Germany, whether you need to excuse yourself in a crowd or offer a sincere apology.",
+   "phrases": [
+    {
+     "phrase": "Entschuldigung",
+     "pronunciation": "ent-SHOOL-dee-goong",
+     "meaning": "Excuse me / Sorry"
+    },
+    {
+     "phrase": "Es tut mir leid",
+     "pronunciation": "es toot meer lite",
+     "meaning": "I am sorry"
+    },
+    {
+     "phrase": "Kein Problem",
+     "pronunciation": "kine pro-BLEM",
+     "meaning": "No problem / That is alright"
+    }
+   ],
+   "root": {
+    "root": "schuld",
+    "meaning": "guilt, fault, or debt",
+    "english_words": "sculd, guilt, shoulder",
+    "note": "The root relates to obligation or fault, giving rise to words connected with debt and apology."
+   },
+   "borrowed": {
+    "word": "Kitsch",
+    "note": "Originally referring to cheap, tacky art produced to appeal to popular taste, this word is now widely used in English."
+   },
+   "curious": {
+    "word": "Fremdschämen",
+    "pronunciation": "FREMT-shay-men",
+    "meaning": "feeling embarrassed on behalf of someone else",
+    "note": "This word perfectly describes the awkward sensation of feeling shame for another person's public mistake."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 427,
+  "world_1": 127,
+  "world_2": 117,
+  "thailand_1": 139,
+  "thailand_2": 122,
+  "feature": 223,
+  "real_english": 282,
+  "language_lab": 166,
+  "other_language": 119,
+  "word_bank": 457,
+  "total": 2372
+ },
+ "notes": [
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "world_2: 117 words (target 140–160)",
+  "thailand_2: 122 words (target 140–160)",
+  "feature: 223 words (target 310–370)",
+  "other_language: 119 words (target 140–190)",
+  "sentences over 35 words: cover.paragraphs[1] (38 words)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: no answer within 240s",
+  "gemini-3.6-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: ok"
+ ],
+ "fallback_used": false
+}
