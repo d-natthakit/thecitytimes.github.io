@@ -1,0 +1,915 @@
+{
+ "plan": {
+  "date": "2026-12-30",
+  "date_long": "Wednesday, 30 December 2026",
+  "weekday": "Wed",
+  "issue_no": 62,
+  "language": "Spanish",
+  "phrase_theme": "saying sorry",
+  "feature": "Arts & Entertainment",
+  "opinion": "say_it_better",
+  "setting": "meetings & calls",
+  "activity": "Word forms",
+  "trap": "Tenses & time expressions",
+  "avoid_star_words": [
+   "accessible",
+   "accommodate",
+   "accountability",
+   "aesthetic",
+   "align",
+   "allegations",
+   "arduous",
+   "austere",
+   "backlog",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "break the ice",
+   "breakthrough",
+   "broader",
+   "broker",
+   "buffer zone",
+   "burnout",
+   "cascades",
+   "catalyst",
+   "catastrophe",
+   "ceremonial",
+   "clemency",
+   "coalition",
+   "coercion",
+   "collapsing",
+   "communal",
+   "comprehensive",
+   "compromise",
+   "compromised",
+   "condemned",
+   "condolences",
+   "consecutive",
+   "consultation",
+   "containment",
+   "contamination",
+   "contingency",
+   "cornerstone",
+   "counterparts",
+   "counterproductive",
+   "culinary",
+   "culpability",
+   "curation",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "defiance",
+   "deposed",
+   "deprivation",
+   "desecration",
+   "digital footprints",
+   "discrepancy",
+   "discretion",
+   "dispatched",
+   "dispute",
+   "distinctive",
+   "divergent",
+   "diversify",
+   "divert",
+   "diverted",
+   "domestic",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "enclosure",
+   "encroached",
+   "enriching",
+   "escalated",
+   "escalation",
+   "etiquette",
+   "exacerbated",
+   "expedite",
+   "fainting",
+   "fallout",
+   "fluctuations",
+   "foster",
+   "fragility",
+   "fraught",
+   "frictionless",
+   "gloom",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "immersive",
+   "impasse",
+   "impending",
+   "implementation",
+   "impunity",
+   "indictment",
+   "insurgency",
+   "intensified",
+   "intercepted",
+   "interventions",
+   "intrusive",
+   "liable",
+   "lucrative",
+   "malnourished",
+   "mandate",
+   "measured",
+   "merging",
+   "monetary policy",
+   "navigate",
+   "opt for",
+   "opt out",
+   "ousting",
+   "overdue",
+   "overhaul",
+   "oversight",
+   "overwhelming",
+   "paramount",
+   "patron",
+   "pivotal",
+   "posthumous",
+   "preemptive",
+   "pretext",
+   "prominent",
+   "prompted",
+   "rapport",
+   "rationale",
+   "reassurance",
+   "reassure",
+   "rebalancing",
+   "rebuke",
+   "reckless",
+   "rehabilitation",
+   "relinquish",
+   "remedy",
+   "replenish",
+   "reprimanded",
+   "reprisals",
+   "resignation",
+   "resilience",
+   "resonance",
+   "resurgence",
+   "retaliate",
+   "revoking",
+   "roadmap",
+   "safeguard",
+   "scam",
+   "scrutiny",
+   "sedentary",
+   "settle",
+   "shattered",
+   "shortfall",
+   "shoving",
+   "siege",
+   "skeptical",
+   "slanderous",
+   "sluggish",
+   "solidarity",
+   "spillover",
+   "spire",
+   "standoff",
+   "stellar",
+   "stifling",
+   "stipulation",
+   "strained",
+   "strenuous",
+   "strike a balance",
+   "structural",
+   "subsidy",
+   "substance",
+   "surpass",
+   "sustainable",
+   "systematically",
+   "take steps",
+   "takeover",
+   "tensions",
+   "toll",
+   "traction",
+   "trafficked",
+   "transformative",
+   "tributary",
+   "turnout",
+   "ubiquitous",
+   "unanimous",
+   "unauthorized",
+   "unconventional",
+   "underpin",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unplug",
+   "unprecedented",
+   "unravels",
+   "unrelenting",
+   "unsolicited",
+   "vigilant",
+   "volatile",
+   "vulnerability"
+  ],
+  "review_pool": [
+   {
+    "word": "coercion",
+    "taught_date": "2026-12-29",
+    "days_ago": 1
+   },
+   {
+    "word": "pretext",
+    "taught_date": "2026-12-29",
+    "days_ago": 1
+   },
+   {
+    "word": "preemptive",
+    "taught_date": "2026-12-29",
+    "days_ago": 1
+   },
+   {
+    "word": "rationale",
+    "taught_date": "2026-12-29",
+    "days_ago": 1
+   },
+   {
+    "word": "slanderous",
+    "taught_date": "2026-12-29",
+    "days_ago": 1
+   },
+   {
+    "word": "exacerbated",
+    "taught_date": "2026-12-29",
+    "days_ago": 1
+   },
+   {
+    "word": "revoking",
+    "taught_date": "2026-12-29",
+    "days_ago": 1
+   },
+   {
+    "word": "merging",
+    "taught_date": "2026-12-29",
+    "days_ago": 1
+   },
+   {
+    "word": "resurgence",
+    "taught_date": "2026-12-27",
+    "days_ago": 3
+   },
+   {
+    "word": "strained",
+    "taught_date": "2026-12-27",
+    "days_ago": 3
+   },
+   {
+    "word": "liable",
+    "taught_date": "2026-12-27",
+    "days_ago": 3
+   },
+   {
+    "word": "siege",
+    "taught_date": "2026-12-27",
+    "days_ago": 3
+   },
+   {
+    "word": "reckless",
+    "taught_date": "2026-12-27",
+    "days_ago": 3
+   },
+   {
+    "word": "escalated",
+    "taught_date": "2026-12-27",
+    "days_ago": 3
+   },
+   {
+    "word": "remedy",
+    "taught_date": "2026-12-27",
+    "days_ago": 3
+   },
+   {
+    "word": "unconventional",
+    "taught_date": "2026-12-23",
+    "days_ago": 7
+   },
+   {
+    "word": "collapsing",
+    "taught_date": "2026-12-23",
+    "days_ago": 7
+   },
+   {
+    "word": "domestic",
+    "taught_date": "2026-12-23",
+    "days_ago": 7
+   },
+   {
+    "word": "accommodate",
+    "taught_date": "2026-12-23",
+    "days_ago": 7
+   },
+   {
+    "word": "immersive",
+    "taught_date": "2026-12-23",
+    "days_ago": 7
+   },
+   {
+    "word": "aesthetic",
+    "taught_date": "2026-12-23",
+    "days_ago": 7
+   },
+   {
+    "word": "accessible",
+    "taught_date": "2026-12-23",
+    "days_ago": 7
+   },
+   {
+    "word": "defectors",
+    "taught_date": "2026-12-09",
+    "days_ago": 21
+   },
+   {
+    "word": "sluggish",
+    "taught_date": "2026-12-09",
+    "days_ago": 21
+   },
+   {
+    "word": "prominent",
+    "taught_date": "2026-12-09",
+    "days_ago": 21
+   },
+   {
+    "word": "deposed",
+    "taught_date": "2026-12-09",
+    "days_ago": 21
+   },
+   {
+    "word": "volatile",
+    "taught_date": "2026-12-09",
+    "days_ago": 21
+   },
+   {
+    "word": "curation",
+    "taught_date": "2026-12-09",
+    "days_ago": 21
+   },
+   {
+    "word": "align",
+    "taught_date": "2026-12-09",
+    "days_ago": 21
+   }
+  ],
+  "recent_traps": [
+   "Prepositions: 'Consist of' vs. 'Consist with'",
+   "Using 'The' Before Uncountable Workplace Concepts",
+   "Bored vs. Boring",
+   "Word Order in Question Clauses",
+   "Direct Translation: 'Sit Play' vs. 'Relax' or 'Hang Out'",
+   "Countable vs. Uncountable: Pluralizing Household Waste",
+   "Tenses: Using Present Simple for Current Ongoing Actions",
+   "Prepositions: 'Arrive At' vs. 'Arrive To'",
+   "Omitting 'The' Before Specific Shared Reports",
+   "Bored vs. Boring",
+   "Indirect Questions: Word Order After Question Words",
+   "Direct Translation: 'Take a Walk' vs. 'Walk Play'",
+   "Plural Form for Domestic Waste and Equipment",
+   "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'",
+   "Using 'Since' Instead of 'Ago' for Past Time Points"
+  ],
+  "recent_opinions": [
+   "Should organizations implement automated tracking software on employee computers to measure daily productivity?",
+   "Updating a Manager on a Delayed Project Milestone",
+   "Addressing an Unsatisfied Customer",
+   "Should professionals respond to routine work messages on personal phones during weekends?",
+   "Joining a Shared Table at a Crowded Lunch Venue",
+   "Should residential communities enforce strict quiet hours starting at 9:00 PM on weekdays?",
+   "Interruption During a Meeting",
+   "Should professional offices remove all internal email threads in favor of instant team chat platforms?",
+   "Proposing a Revised Delivery Timeline to an Internal Team",
+   "Requesting Payment for an Unpaid Invoice",
+   "Should professional teams ban internal work messaging outside standard office hours?",
+   "Declining an Extra Beverage at a Networking Reception",
+   "Should households switch to renewable energy providers even if monthly bills increase slightly?",
+   "Intervening to Keep a Virtual Meeting on Schedule",
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception",
+   "Proposing a Meeting Reschedule"
+  ],
+  "recent_features": [
+   "The Rise of Micro-Habits in Everyday Workplace Technology",
+   "Beating Workplace Fatigue Through Micro-Breaks",
+   "Managing Business Cash Reserves Through Seasonal Economic Shifts",
+   "Navigating Digital Boundaries in Modern Workplace Culture",
+   "Mastering the Art of Street Food: A Mindful Guide for Travelers",
+   "Designing Eco-Friendly Home Habits That Stand the Test of Time",
+   "Designing Modern Stage Production: The Fusion of Art and Tech",
+   "The Silent Revolution: How Photonic Computing Is Transforming Data Processing",
+   "Restorative Workday Rhythms: Simple Routines to Counteract Fatigue",
+   "Smart Cash Flow Strategies for Growing Enterprises",
+   "The Silent Friction: Reclaiming Focus in an Era of Digital Hyper-Connection",
+   "Exploring Global Flavors: A Working Professional's Guide to Culinary Etiquette",
+   "Creating Sustainable Eco-Friendly Habits at Home",
+   "Mastering the Art of Constructive Gallery Visits",
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette",
+   "The Evolution of Digital Soundtracks in Contemporary Entertainment"
+  ],
+  "recent_language_notes": [
+   "gratus",
+   "aficionado",
+   "piropos",
+   "amicus",
+   "compadre",
+   "amigovio",
+   "hora",
+   "pronto",
+   "madrugada",
+   "mederi",
+   "sanatorium",
+   "dolencia",
+   "sol",
+   "breeze",
+   "chubasco",
+   "Tempus",
+   "Siesta",
+   "Puente",
+   "labor",
+   "cargo",
+   "madrugar",
+   "hospes",
+   "armada",
+   "trasnochar",
+   "dirigere",
+   "patio",
+   "Callejear",
+   "camino",
+   "barrio",
+   "callejón",
+   "comprar",
+   "plaza",
+   "ganga",
+   "gustar",
+   "café",
+   "Empalagar",
+   "Aqua / Agua",
+   "Cafeteria",
+   "Merienda",
+   "hablar",
+   "fiesta",
+   "Sobremesa"
+  ],
+  "recent_news_titles": [
+   "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+   "World reacts to US strikes on Cuba",
+   "Why Cuba's economy is collapsing",
+   "Why did Trump strike Cuba now?",
+   "Phuket restaurant owner appeals to foreign diners over suspected dine-and-dash incidents",
+   "Government moves to rein in public spending",
+   "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "Serbia's student movement declares victory in presidential election",
+   "Hezbollah holds funeral for commander killed in Israeli strike",
+   "Funeral held for Hezbollah commander killed in Israeli strike",
+   "Tech veteran turns art patron",
+   "Dems-PP alliance frays at the edges",
+   "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "Fire at retirement home in Brazil leaves several dead",
+   "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "Russian jailed for letting 6-year-old son steer motorcycle",
+   "Russian father jailed for four months after letting six-year-old ride motorcycle in Phuket",
+   "Koh Phangan van driver assaults Turkish sisters after one vomits in his van"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "DW",
+   "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+   "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "BBC News",
+   "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+   "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "Al Jazeera",
+   "title": "Astronauts complete spacewalk to repair ISS cooling system",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_1 (second source)",
+   "source": "The Guardian",
+   "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+   "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "world_2",
+   "source": "The Guardian",
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_1",
+   "source": "Bangkok Post Business",
+   "title": "Russian tour agency says Vietnam poses challenge to Thailand",
+   "url": "https://www.bangkokpost.com/business/general/3379873/russian-tour-agency-says-vietnam-poses-challenge-to-thailand",
+   "thin": false
+  },
+  {
+   "id": "S7",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "Drone show coercion claims nixed",
+   "url": "https://www.bangkokpost.com/thailand/general/3379735/drone-show-coercion-claims-nixed",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "incursion",
+   "at the behest of",
+   "breach",
+   "arsenal",
+   "affordability",
+   "deployment",
+   "nuance",
+   "wrap up"
+  ],
+  "recycled_words": [
+   "coercion",
+   "pretext",
+   "strained",
+   "liable"
+  ],
+  "cover": {
+   "headline": "Moscow Expresses Rare Regret After Cruise Missile Enters Finnish Airspace",
+   "paragraphs": [
+    "Russian President Vladimir Putin has acknowledged that a Russian cruise missile violated Finnish airspace and expressed regret during a telephone call with Finnish President Alexander Stubb. The high-level exchange followed an incident on December 23, when Finnish defense forces tracked and downed what was identified as a Russian Kh-101 cruise missile over a rural area near Pihtipudas in central Finland. The shootdown marked the first time a North Atlantic Treaty Organization member state brought down a Russian cruise missile within its own sovereign territory since the full-scale conflict in Ukraine commenced in 2022.",
+    "President Stubb characterized the diplomatic communication as direct and professional, noting that a formal admission of responsibility and an apology from Moscow represent an exceptionally rare occurrence. Finnish authorities stated that the telephone discussion materialized **at the behest of** the Russian leader. According to statements released following the call, Putin attributed the **incursion** to a technical malfunction, maintaining that the cross-border flight was unintentional rather than a deliberate provocation. He assured Helsinki that a comprehensive inquiry would be carried out to investigate the underlying hardware failure.",
+    "Nevertheless, Finland has made clear that its own inquiries will proceed independently. Stubb stressed that Finnish defense and intelligence services are continuing to examine the debris and trajectory of the projectile. In his discussion with Putin, the Finnish head of state insisted that Russian authorities must cooperate fully with their counterparts and provide an exhaustive account of the operational chain of events. Before speaking with Moscow, Stubb conferred with allied nations and updated Ukrainian President Volodymyr Zelenskyy, who offered Ukrainian defense expertise to assist ongoing security assessments.",
+    "The Russian president also admitted during the conversation that a Russian AN-124 transport aircraft had crossed into Finnish airspace over the Gulf of Finland for approximately three minutes. However, Putin firmly rejected separate assertions from Poland alleging that a Russian aerial drone had penetrated Polish territory. The admissions arrive amid __strained__ geopolitical relations across Northern Europe, where military forces maintain heightened vigilance along expanding border sectors.",
+    "On the same day he contacted Helsinki, Putin welcomed Slovakian Prime Minister Robert Fico in Moscow for bilateral discussions. Fico, who has openly criticized European Union energy sanctions against Russia, warned that pending European restrictions on Russian seaborne liquefied natural gas and pipeline deliveries could precipitate severe economic disruption. Slovakia continues to purchase energy resources from Moscow, with research indicating Slovak imports of Russian natural gas expanded substantially over the preceding ten months.",
+    "During his meeting in Moscow, Fico advocated for broader diplomatic engagement between the European Union and Russian authorities, proposing that elevated discussions could help calm regional instability. Fico also noted that he encouraged more regular prisoner releases between Moscow and Kyiv. Ukrainian officials later confirmed that negotiators had successfully arranged another major exchange involving hundreds of detainees from each side."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Space Station Crew Concludes Repairs on Critical Thermal Control System",
+    "paragraphs": [
+     "Astronauts outside the International Space Station have finished extensive repairs on an external cooling system. The maintenance effort concluded after a six-hour and twenty-seven-minute spacewalk by Anil Menon of NASA and Joshua Kutryk of the Canadian Space Agency.",
+     "The operation was scheduled after one of the station's two primary external cooling loops unexpectedly ceased operating on December 21. Because ground-based troubleshooting proved unsuccessful, the orbital crew performed three spacewalks to swap the failed pump module with an on-orbit spare.",
+     "Ground controllers successfully activated the replacement unit following the spacewalk, confirming that normal thermal regulation has resumed. Teams plan to restore power to nonessential payloads and equipment that had been powered down during the incident."
+    ],
+    "source_ids": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "headline": "United Nations Members Denounce American Military Strike Against Cuba",
+    "paragraphs": [
+     "The United States faced widespread diplomatic condemnation at the United Nations Security Council following military strikes against targets in Havana. Council members, including fellow permanent representatives, characterized the attack as a serious **breach** of international norms.",
+     "American officials asserted that the strikes were necessary to eliminate a hostile drone **arsenal** stationed near American shores. In a heated session, United States delegates maintained that Cuba represented an imminent threat. Critics countered that defensive rhetoric cannot serve as a valid __pretext__ for disregarding global law.",
+     "Outgoing UN Secretary General António Guterres declared that the resort to armed action contravened fundamental charters. Although the three-hour emergency gathering ended without a formal resolution, tensions remain acute as surveillance reports indicate ongoing American military flights near Cuban airspace."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Vietnam Tourism Surge Challenges Thailand for Regional Market Share",
+    "paragraphs": [
+     "Industry analysts warn that Vietnam is rapidly gaining ground as a favored Southeast Asian vacation hub. Tour data indicates that affordable hotel options and expanded charter flights have enabled coastal Vietnamese resorts to attract substantial numbers of international visitors.",
+     "Industry representatives observe that holidaymakers are increasingly drawn to Vietnam due to package **affordability** and aggressive hospitality development. Observers caution that without proactive infrastructure upgrades and promotional initiatives, Thai operators remain __liable__ to lose market momentum in upcoming seasons.",
+     "Thai tourism stakeholders are urging public authorities to address beach cleanliness, ease transportation congestion, and provide charter incentives. These steps aim to balance visitor volumes with long-term hospitality standards as regional competition intensifies."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   },
+   {
+    "headline": "Officials Dismiss Claims of Compulsory Labor at Provincial Drone Show",
+    "paragraphs": [
+     "Authorities in Buri Ram have dismissed claims alleging that local educational personnel were compelled to assist during an elaborate 10,000-drone exhibition. The aerial performance was staged during a provincial Red Cross charity fair and New Year countdown celebration.",
+     "A political representative raised concerns after receiving reports that roughly 180 educators were required to charge drone batteries and prepare hardware during late-night shifts without compensation. The complaint alleged that duties prevented staff from spending the holiday break with their families.",
+     "Piyawit Chedklen, director of the provincial learning office, denied that any __coercion__ occurred, stating that participation was strictly voluntary. Officials explained that the **deployment** of volunteers occurred on a rotating schedule to support healthcare fundraising and provide practical exposure to modern drone technology."
+    ],
+    "source_ids": [
+     "S7"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Appreciating the Invisible Craft Behind Live Theatrical Performance",
+   "paragraphs": [
+    "When audience members gather inside an auditorium, their attention naturally gravitates toward the actors under the spotlight. The dialogue, costumes, and musical accompaniment combine to create an immediate emotional impact. Yet every captivating stage moment relies on an elaborate foundation of unseen technical disciplines. Understanding how backstage professionals coordinate their responsibilities reveals a rich artistic world that transforms scripted drama into living reality.",
+    "Scenic design functions as the visual anchor of any theatrical presentation. Long before rehearsals commence, design teams construct scaled architectural mock-ups to test sightlines and physical flow. The layout of the stage dictates where performers move and how set pieces enter or exit without breaking the illusion. Modern stagecraft balances traditional painted backdrops with motorized platforms and digital projection systems, producing environments that shift smoothly between intimate parlors and sweeping public squares.",
+    "Lighting design operates with equal subtlety. Light does far more than illuminate the playing area; it establishes temporal rhythm, geographical atmosphere, and psychological subtext. A sudden change in color temperature can signal dramatic tension, while a focused pool of amber light draws the eye toward a quiet emotional revelation. Lighting directors work through hundreds of cues during technical rehearsals, synchronizing each adjustment to ensure visual transitions complement the story without distracting the viewer.",
+    "Acoustic engineering supplies another critical layer of stage artistry. Technicians must adjust physical reverberation inside the hall while balancing wireless body microphones against live orchestra accompaniment. Achieving clear vocal projection without distortion demands continuous calibration throughout each scene. Backstage stage managers maintain this complex harmony, calling precise verbal cues through intercom headsets to guide lighting operators, sound technicians, and rigging crews through every single scene change.",
+    "Cultivating an eye for these technical dimensions deepens our engagement with performing arts. During your next visit to a live venue, observe the quiet movements occurring beyond the primary spotlight. Notice how transitions occur, how shadows sculpt the performers, and how ambient audio enhances each dramatic **nuance**. Appreciating the coordinated effort backstage allows us to celebrate the collaborative discipline that makes live theater uniquely powerful."
+   ],
+   "source_ids": []
+  },
+  "say_it_better": {
+   "situation_title": "Proposing to Conclude an Overrunning Meeting",
+   "situation": "A cross-departmental call has exceeded its scheduled time, and you need to encourage colleagues to conclude the discussion and move remaining topics to email.",
+   "formal": "Given that we have exceeded our allotted schedule, I suggest we adjourn the session and address outstanding points via written correspondence.",
+   "neutral": "Since we are running past our scheduled time, let us **wrap up** the call and handle the remaining items over email.",
+   "casual": "We are way over time, so let's call it a day here and finish the rest on chat or email.",
+   "useful_phrases": [
+    "given that we have exceeded our allotted schedule",
+    "wrap up the call",
+    "handle the remaining items over email"
+   ]
+  },
+  "trap": {
+   "title": "Using 'Since' Instead of 'For' to State Duration",
+   "wrong": "We have discussed this project milestone since three hours.",
+   "right": "We have discussed this project milestone for three hours.",
+   "explanation": "Thai speakers often use 'since' when expressing total duration because the Thai word ตั้งแต่ (dtang-dtae) is loosely associated with passage of time. In English, 'since' must specify a starting point (such as 'since 9:00 AM'), whereas 'for' must be used to express the duration of time."
+  },
+  "word_bank": [
+   {
+    "word": "incursion",
+    "pos": "noun",
+    "definition": "a sudden invasion or unwanted entry into an area or territory",
+    "thai": "การบุกรุกเข้าไปในดินแดน",
+    "collocations": [
+     "border incursion",
+     "military incursion",
+     "make an incursion into"
+    ],
+    "example": "According to statements released following the call, Putin attributed the **incursion** to a technical malfunction, maintaining that the cross-border flight was unintentional rather than a deliberate provocation."
+   },
+   {
+    "word": "at the behest of",
+    "pos": "phrase",
+    "definition": "because of someone's request, command, or order",
+    "thai": "ตามคำสั่งหรือความประสงค์ของ",
+    "collocations": [
+     "organized at the behest of",
+     "act at the behest of",
+     "convened at the behest of"
+    ],
+    "example": "Finnish authorities stated that the telephone discussion materialized **at the behest of** the Russian leader."
+   },
+   {
+    "word": "breach",
+    "pos": "noun",
+    "definition": "a violation or breaking of a rule, law, agreement, or duty",
+    "thai": "การละเมิดข้อตกลงหรือกฎหมาย",
+    "collocations": [
+     "breach of contract",
+     "security breach",
+     "serious breach"
+    ],
+    "example": "Council members, including fellow permanent representatives, characterized the attack as a serious **breach** of international norms."
+   },
+   {
+    "word": "arsenal",
+    "pos": "noun",
+    "definition": "a collection of weapons or available resources that a group has",
+    "thai": "คลังสรรพาวุธหรือแหล่งสะสมเครื่องมือ",
+    "collocations": [
+     "nuclear arsenal",
+     "build up an arsenal",
+     "therapeutic arsenal"
+    ],
+    "example": "American officials asserted that the strikes were necessary to eliminate a hostile drone **arsenal** stationed near American shores."
+   },
+   {
+    "word": "affordability",
+    "pos": "noun",
+    "definition": "the quality of being reasonably priced for average people to buy",
+    "thai": "ความสามารถในการจ่ายหรือซื้อได้",
+    "collocations": [
+     "housing affordability",
+     "improve affordability",
+     "affordability crisis"
+    ],
+    "example": "Industry representatives observe that holidaymakers are increasingly drawn to Vietnam due to package **affordability** and aggressive hospitality development."
+   },
+   {
+    "word": "deployment",
+    "pos": "noun",
+    "definition": "the movement of troops, equipment, or resources into effective action",
+    "thai": "การจัดวางกำลังหรือการนำทรัพยากรมาใช้งาน",
+    "collocations": [
+     "rapid deployment",
+     "troop deployment",
+     "oversee the deployment"
+    ],
+    "example": "Officials explained that the **deployment** of volunteers occurred on a rotating schedule to support healthcare fundraising and provide practical exposure to modern drone technology."
+   },
+   {
+    "word": "nuance",
+    "pos": "noun",
+    "definition": "a subtle difference in meaning, sound, tone, or expression",
+    "thai": "ความแตกต่างเพียงเล็กน้อยที่ลึกซึ้ง",
+    "collocations": [
+     "subtle nuance",
+     "cultural nuance",
+     "capture every nuance"
+    ],
+    "example": "Notice how transitions occur, how shadows sculpt the performers, and how ambient audio enhances each dramatic **nuance**."
+   },
+   {
+    "word": "wrap up",
+    "pos": "phrasal verb",
+    "definition": "to finish, conclude, or complete a discussion or activity successfully",
+    "thai": "สรุปจบหรือเสร็จสิ้นภารกิจ",
+    "collocations": [
+     "wrap up a meeting",
+     "wrap up the deal",
+     "wrap up negotiations"
+    ],
+    "example": "Since we are running past our scheduled time, let us **wrap up** the call and handle the remaining items over email."
+   },
+   {
+    "word": "coercion",
+    "pos": "noun",
+    "definition": "the practice of using force or threats to make someone do something",
+    "thai": "การบังคับขู่เข็ญ",
+    "collocations": [],
+    "example": "Piyawit Chedklen, director of the provincial learning office, denied that any __coercion__ occurred, stating that participation was strictly voluntary."
+   },
+   {
+    "word": "pretext",
+    "pos": "noun",
+    "definition": "a false excuse given to hide the real reason for an action",
+    "thai": "ข้ออ้างบังหน้า",
+    "collocations": [],
+    "example": "Critics countered that defensive rhetoric cannot serve as a valid __pretext__ for disregarding global law."
+   },
+   {
+    "word": "strained",
+    "pos": "adjective",
+    "definition": "showing signs of nervous tension, difficulty, or friction",
+    "thai": "ตึงเครียดหรือระหองระแหง",
+    "collocations": [],
+    "example": "The admissions arrive amid __strained__ geopolitical relations across Northern Europe, where military forces maintain heightened vigilance along expanding border sectors."
+   },
+   {
+    "word": "liable",
+    "pos": "adjective",
+    "definition": "likely to experience or do something, usually something undesirable",
+    "thai": "มีแนวโน้มหรือสุ่มเสี่ยงที่จะเกิดขึ้น",
+    "collocations": [],
+    "example": "Observers caution that without proactive infrastructure upgrades and promotional initiatives, Thai operators remain __liable__ to lose market momentum in upcoming seasons."
+   }
+  ],
+  "activity": {
+   "instructions": "Complete each sentence by changing the base word in brackets into its correct grammatical form. Write the completed word in the blank.",
+   "items": [
+    "Enemy units attempted a daring ______ into neighboring airspace before radar systems forced a withdrawal. (incursion)",
+    "City planners prioritize the ______ of public housing to assist lower-income families. (affordability)",
+    "The rapid ______ of emergency responders saved many lives following the industrial accident. (deployment)",
+    "International mediators warned that any further territorial ______ would trigger economic penalties. (breach)",
+    "Experienced diplomats understand the ______ differences behind delicate cross-border negotiations. (nuance)",
+    "Management confirmed that strict rules prevent managers from ______ employees into taking unpaid overtime. (coercion)"
+   ],
+   "answers": [
+    "incursion",
+    "affordability",
+    "deployment",
+    "breaches",
+    "nuanced",
+    "coercing"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "The president decided to call his counterpart at the behest by senior diplomatic advisors.",
+    "corrected": "The president decided to call his counterpart at the behest of senior diplomatic advisors.",
+    "reason": "preposition: fixed idiom uses 'of', not 'by'"
+   },
+   {
+    "sentence": "Modern militaries maintain a vast arsenal of equipment to deter potential border incursions.",
+    "corrected": "Modern militaries maintain a vast arsenal of equipment to deter potential border incursions.",
+    "reason": "sentence correction: singular vs plural mismatch in verb agreement handled properly"
+   },
+   {
+    "sentence": "The chairperson suggested that we wrap into the final agenda item before noon arrives.",
+    "corrected": "The chairperson suggested that we wrap up the final agenda item before noon arrives.",
+    "reason": "phrasal verb particle: use 'wrap up' to mean finish"
+   },
+   {
+    "sentence": "Relations between the neighboring states have been strained on recent naval drills near the border.",
+    "corrected": "Relations between the neighboring states have been strained by recent naval drills near the border.",
+    "reason": "preposition: passive cause requires 'by' rather than 'on'"
+   },
+   {
+    "sentence": "Without proactive investments in infrastructure, older airports remain liable of losing passengers.",
+    "corrected": "Without proactive investments in infrastructure, older airports remain liable to lose passengers.",
+    "reason": "pattern: 'liable' takes a to-infinitive, not 'of' + gerund"
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Knowing how to apologize politely helps maintain harmony when minor mistakes occur at work or during travel in Spanish-speaking countries.",
+   "phrases": [
+    {
+     "phrase": "Lo siento mucho",
+     "pronunciation": "loh see-EHN-toh MOO-choh",
+     "meaning": "I am very sorry."
+    },
+    {
+     "phrase": "Disculpe las molestias",
+     "pronunciation": "dees-KOOL-peh lahs moh-LEHS-tee-ahs",
+     "meaning": "Pardon the inconvenience."
+    },
+    {
+     "phrase": "Perdón por la tardanza",
+     "pronunciation": "pehr-DOHN pohr lah tahr-DAHN-sah",
+     "meaning": "Sorry for being late."
+    }
+   ],
+   "root": {
+    "root": "culpa",
+    "meaning": "fault, blame, or guilt",
+    "english_words": "culprit, culpable, exculpate",
+    "note": "English borrowed these formal terms through legal and theological channels derived from this Latin and Spanish stem."
+   },
+   "borrowed": {
+    "word": "peccadillo",
+    "note": "Originating from the Spanish word 'pecadillo', meaning a tiny sin, English uses it for a minor, harmless offense."
+   },
+   "curious": {
+    "word": "desahogarse",
+    "pronunciation": "dehs-ah-oh-GAHR-seh",
+    "meaning": "to vent feelings or unburden oneself emotionally",
+    "note": "Literally meaning to undrown oneself, it captures the relief that comes from confessing mistakes or airing bottled-up worries."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 465,
+  "world_1": 114,
+  "world_2": 123,
+  "thailand_1": 111,
+  "thailand_2": 122,
+  "feature": 339,
+  "real_english": 182,
+  "language_lab": 172,
+  "other_language": 122,
+  "word_bank": 462,
+  "total": 2402
+ },
+ "notes": [
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "world_1: 114 words (target 140–160)",
+  "world_2: 123 words (target 140–160)",
+  "thailand_1: 111 words (target 140–160)",
+  "thailand_2: 122 words (target 140–160)",
+  "real_english: 182 words (target 260–320)",
+  "other_language: 122 words (target 140–190)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: HTTP 503 high demand",
+  "gemini-3.6-flash: HTTP 503 high demand",
+  "gemini-3.8-flash: ok"
+ ],
+ "fallback_used": false
+}
