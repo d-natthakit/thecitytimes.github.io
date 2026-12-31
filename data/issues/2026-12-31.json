@@ -1,0 +1,883 @@
+{
+ "plan": {
+  "date": "2026-12-31",
+  "date_long": "Thursday, 31 December 2026",
+  "weekday": "Thu",
+  "issue_no": 63,
+  "language": "French",
+  "phrase_theme": "saying sorry",
+  "feature": "Home / Environment",
+  "opinion": "two_takes",
+  "setting": "",
+  "activity": "Synonym choice",
+  "trap": "Countable/uncountable & plurals",
+  "avoid_star_words": [
+   "accessible",
+   "accommodate",
+   "accountability",
+   "aesthetic",
+   "affordability",
+   "align",
+   "allegations",
+   "arduous",
+   "arsenal",
+   "at the behest of",
+   "austere",
+   "backlog",
+   "bear in mind",
+   "benchmark",
+   "bolstered",
+   "bottleneck",
+   "breach",
+   "break the ice",
+   "breakthrough",
+   "broader",
+   "broker",
+   "buffer zone",
+   "burnout",
+   "cascades",
+   "catalyst",
+   "catastrophe",
+   "ceremonial",
+   "clemency",
+   "coalition",
+   "coercion",
+   "collapsing",
+   "communal",
+   "comprehensive",
+   "compromised",
+   "condemned",
+   "condolences",
+   "consecutive",
+   "consultation",
+   "containment",
+   "contamination",
+   "contingency",
+   "cornerstone",
+   "counterparts",
+   "counterproductive",
+   "culinary",
+   "culpability",
+   "curation",
+   "curriculum",
+   "custodian",
+   "deadlock",
+   "defectors",
+   "defiance",
+   "deployment",
+   "deposed",
+   "deprivation",
+   "desecration",
+   "digital footprints",
+   "discrepancy",
+   "discretion",
+   "dispatched",
+   "dispute",
+   "distinctive",
+   "divergent",
+   "diversify",
+   "diverted",
+   "domestic",
+   "drawdown",
+   "durability",
+   "embroiled",
+   "enclosure",
+   "encroached",
+   "enriching",
+   "escalated",
+   "escalation",
+   "etiquette",
+   "exacerbated",
+   "expedite",
+   "fainting",
+   "fallout",
+   "fluctuations",
+   "foster",
+   "fragility",
+   "fraught",
+   "frictionless",
+   "gloom",
+   "gruesome",
+   "hazardous",
+   "headway",
+   "immersive",
+   "impasse",
+   "impending",
+   "implementation",
+   "impunity",
+   "incursion",
+   "indictment",
+   "insurgency",
+   "intensified",
+   "intercepted",
+   "interventions",
+   "intrusive",
+   "liable",
+   "lucrative",
+   "malnourished",
+   "mandate",
+   "measured",
+   "merging",
+   "monetary policy",
+   "navigate",
+   "nuance",
+   "opt for",
+   "opt out",
+   "ousting",
+   "overdue",
+   "overhaul",
+   "oversight",
+   "overwhelming",
+   "patron",
+   "pivotal",
+   "posthumous",
+   "preemptive",
+   "pretext",
+   "prominent",
+   "prompted",
+   "rapport",
+   "rationale",
+   "reassurance",
+   "reassure",
+   "rebalancing",
+   "rebuke",
+   "reckless",
+   "rehabilitation",
+   "relinquish",
+   "remedy",
+   "replenish",
+   "reprimanded",
+   "reprisals",
+   "resignation",
+   "resilience",
+   "resonance",
+   "resurgence",
+   "retaliate",
+   "revoking",
+   "roadmap",
+   "safeguard",
+   "scam",
+   "scrutiny",
+   "sedentary",
+   "settle",
+   "shattered",
+   "shortfall",
+   "shoving",
+   "siege",
+   "skeptical",
+   "slanderous",
+   "sluggish",
+   "solidarity",
+   "spillover",
+   "spire",
+   "stellar",
+   "stifling",
+   "stipulation",
+   "strained",
+   "strenuous",
+   "strike a balance",
+   "structural",
+   "subsidy",
+   "substance",
+   "surpass",
+   "sustainable",
+   "systematically",
+   "takeover",
+   "tensions",
+   "toll",
+   "traction",
+   "trafficked",
+   "transformative",
+   "tributary",
+   "turnout",
+   "ubiquitous",
+   "unanimous",
+   "unauthorized",
+   "unconventional",
+   "unfamiliar",
+   "unilateral",
+   "unison",
+   "unplug",
+   "unprecedented",
+   "unrelenting",
+   "unsolicited",
+   "volatile",
+   "vulnerability",
+   "wrap up"
+  ],
+  "review_pool": [
+   {
+    "word": "incursion",
+    "taught_date": "2026-12-30",
+    "days_ago": 1
+   },
+   {
+    "word": "at the behest of",
+    "taught_date": "2026-12-30",
+    "days_ago": 1
+   },
+   {
+    "word": "breach",
+    "taught_date": "2026-12-30",
+    "days_ago": 1
+   },
+   {
+    "word": "arsenal",
+    "taught_date": "2026-12-30",
+    "days_ago": 1
+   },
+   {
+    "word": "affordability",
+    "taught_date": "2026-12-30",
+    "days_ago": 1
+   },
+   {
+    "word": "deployment",
+    "taught_date": "2026-12-30",
+    "days_ago": 1
+   },
+   {
+    "word": "nuance",
+    "taught_date": "2026-12-30",
+    "days_ago": 1
+   },
+   {
+    "word": "wrap up",
+    "taught_date": "2026-12-30",
+    "days_ago": 1
+   },
+   {
+    "word": "shoving",
+    "taught_date": "2026-12-28",
+    "days_ago": 3
+   },
+   {
+    "word": "fainting",
+    "taught_date": "2026-12-28",
+    "days_ago": 3
+   },
+   {
+    "word": "ceremonial",
+    "taught_date": "2026-12-28",
+    "days_ago": 3
+   },
+   {
+    "word": "turnout",
+    "taught_date": "2026-12-28",
+    "days_ago": 3
+   },
+   {
+    "word": "patron",
+    "taught_date": "2026-12-28",
+    "days_ago": 3
+   },
+   {
+    "word": "burnout",
+    "taught_date": "2026-12-28",
+    "days_ago": 3
+   },
+   {
+    "word": "interventions",
+    "taught_date": "2026-12-28",
+    "days_ago": 3
+   },
+   {
+    "word": "reprisals",
+    "taught_date": "2026-12-24",
+    "days_ago": 7
+   },
+   {
+    "word": "deadlock",
+    "taught_date": "2026-12-24",
+    "days_ago": 7
+   },
+   {
+    "word": "takeover",
+    "taught_date": "2026-12-24",
+    "days_ago": 7
+   },
+   {
+    "word": "roadmap",
+    "taught_date": "2026-12-24",
+    "days_ago": 7
+   },
+   {
+    "word": "scam",
+    "taught_date": "2026-12-24",
+    "days_ago": 7
+   },
+   {
+    "word": "subsidy",
+    "taught_date": "2026-12-24",
+    "days_ago": 7
+   },
+   {
+    "word": "reassurance",
+    "taught_date": "2026-12-24",
+    "days_ago": 7
+   },
+   {
+    "word": "sustainable",
+    "taught_date": "2026-12-24",
+    "days_ago": 7
+   }
+  ],
+  "recent_traps": [
+   "Using 'Since' Instead of 'For' to State Duration",
+   "Prepositions: 'Consist of' vs. 'Consist with'",
+   "Using 'The' Before Uncountable Workplace Concepts",
+   "Bored vs. Boring",
+   "Word Order in Question Clauses",
+   "Direct Translation: 'Sit Play' vs. 'Relax' or 'Hang Out'",
+   "Countable vs. Uncountable: Pluralizing Household Waste",
+   "Tenses: Using Present Simple for Current Ongoing Actions",
+   "Prepositions: 'Arrive At' vs. 'Arrive To'",
+   "Omitting 'The' Before Specific Shared Reports",
+   "Bored vs. Boring",
+   "Indirect Questions: Word Order After Question Words",
+   "Direct Translation: 'Take a Walk' vs. 'Walk Play'",
+   "Plural Form for Domestic Waste and Equipment",
+   "Using Present Simple Instead of Present Continuous for Ongoing Actions",
+   "Omitting 'The' with Specific Collective Entities",
+   "Confusing Word Pairs: 'Economic' vs. 'Economical'",
+   "Word Order in Embedded Questions",
+   "Direct Translation: 'Play Phone' vs. 'Use One's Phone'",
+   "Using 'Since' Instead of 'For' to Describe Duration",
+   "Preposition After 'Depend'",
+   "Omitting Articles Before Singular Countable Nouns",
+   "Confusing 'Lend' and 'Borrow'",
+   "Word Order in Reported Wh- Questions",
+   "Direct Translation: 'Eat Water' vs. 'Drink Water'"
+  ],
+  "recent_opinions": [
+   "Proposing to Conclude an Overrunning Meeting",
+   "Should organizations implement automated tracking software on employee computers to measure daily productivity?",
+   "Updating a Manager on a Delayed Project Milestone",
+   "Addressing an Unsatisfied Customer",
+   "Should professionals respond to routine work messages on personal phones during weekends?",
+   "Joining a Shared Table at a Crowded Lunch Venue",
+   "Should residential communities enforce strict quiet hours starting at 9:00 PM on weekdays?",
+   "Interruption During a Meeting",
+   "Should professional offices remove all internal email threads in favor of instant team chat platforms?",
+   "Proposing a Revised Delivery Timeline to an Internal Team",
+   "Requesting Payment for an Unpaid Invoice",
+   "Should professional teams ban internal work messaging outside standard office hours?",
+   "Declining an Extra Beverage at a Networking Reception",
+   "Should households switch to renewable energy providers even if monthly bills increase slightly?",
+   "Intervening to Keep a Virtual Meeting on Schedule",
+   "Declining an Invitation to Present at an Upcoming Team Workshop",
+   "Notifying a Customer About a Service Billing Error",
+   "Should working professionals delete work chat applications from their personal mobile devices on weekends?",
+   "Joining Acquaintances at a Casual Dinner",
+   "Intervening to Clarify Project Scope During a Call",
+   "Should companies offer financial incentives to employees who cycle or walk to work?",
+   "Updating a Team on Project Adjustments",
+   "Explaining an Unforeseen Delivery Delay to an Important Client",
+   "Should urban professionals maintain active public social media accounts for career visibility?",
+   "Starting a Conversation with an Acquaintance at a Reception"
+  ],
+  "recent_features": [
+   "Appreciating the Invisible Craft Behind Live Theatrical Performance",
+   "The Rise of Micro-Habits in Everyday Workplace Technology",
+   "Beating Workplace Fatigue Through Micro-Breaks",
+   "Managing Business Cash Reserves Through Seasonal Economic Shifts",
+   "Navigating Digital Boundaries in Modern Workplace Culture",
+   "Mastering the Art of Street Food: A Mindful Guide for Travelers",
+   "Designing Eco-Friendly Home Habits That Stand the Test of Time",
+   "Designing Modern Stage Production: The Fusion of Art and Tech",
+   "The Silent Revolution: How Photonic Computing Is Transforming Data Processing",
+   "Restorative Workday Rhythms: Simple Routines to Counteract Fatigue",
+   "Smart Cash Flow Strategies for Growing Enterprises",
+   "The Silent Friction: Reclaiming Focus in an Era of Digital Hyper-Connection",
+   "Exploring Global Flavors: A Working Professional's Guide to Culinary Etiquette",
+   "Creating Sustainable Eco-Friendly Habits at Home",
+   "Mastering the Art of Constructive Gallery Visits",
+   "Restoring Daily Vitality: Sustainable Movement Habits for Desk Workers",
+   "Building Operational Resilience: Managing Small Business Cash Reserves",
+   "Finding Balance in Modern Digital Culture Through Intentional Boundaries",
+   "Navigating Social Dinners: Practical Etiquette for Working Professionals",
+   "Beyond the Gallery: How Interactive Art Is Transforming Cultural Venues",
+   "Understanding Next-Generation Satellite Networks and Global Connectivity",
+   "Sustaining Everyday Energy: Ergonomic Strategies for Modern Workspaces",
+   "Building Smart Cash Reserves: Financial Resilience for Modern Enterprises",
+   "Curating Our Digital Footprints in an Era of Permanent Archiving",
+   "Eating Out in New Cities: A Traveler's Guide to Culinary Etiquette"
+  ],
+  "recent_language_notes": [
+   "grata (Latin: gratus)",
+   "compliment",
+   "joie de vivre",
+   "ami (Latin: amicus)",
+   "fiancé",
+   "frérot",
+   "heure (Latin: hora)",
+   "rendez-vous",
+   "quinzaine",
+   "sentire (Latin)",
+   "chagrin",
+   "cafard",
+   "nubes",
+   "avalanche",
+   "grisaille",
+   "travail",
+   "bureau",
+   "métro-boulot-dodo",
+   "hospes (Latin)",
+   "concierge",
+   "pied-à-terre",
+   "tourner (Latin: tornare)",
+   "cul-de-sac",
+   "boussole",
+   "voie",
+   "route",
+   "dépaysement",
+   "vente (Latin: vendere)",
+   "boutique",
+   "lèche-vitrine",
+   "goût (Latin: gustus)",
+   "menu",
+   "terroir",
+   "café",
+   "croissant",
+   "flâner",
+   "parler",
+   "tête-à-tête",
+   "retrouvailles"
+  ],
+  "recent_news_titles": [
+   "Putin 'apologizes' to Finland for Russian missile incursion",
+   "Finland's president tells BBC how Putin apologised for downed Russian missile",
+   "Astronauts complete spacewalk to repair ISS cooling system",
+   "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+   "US isolated as UN security council members condemn attack on Cuba",
+   "Russian tour agency says Vietnam poses challenge to Thailand",
+   "Drone show coercion claims nixed",
+   "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+   "World reacts to US strikes on Cuba",
+   "Why Cuba's economy is collapsing",
+   "Why did Trump strike Cuba now?",
+   "Phuket restaurant owner appeals to foreign diners over suspected dine-and-dash incidents",
+   "Government moves to rein in public spending",
+   "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "Serbia's student movement declares victory in presidential election",
+   "Hezbollah holds funeral for commander killed in Israeli strike",
+   "Funeral held for Hezbollah commander killed in Israeli strike",
+   "Tech veteran turns art patron",
+   "Dems-PP alliance frays at the edges"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "role": "cover",
+   "source": "The Guardian",
+   "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+   "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+   "thin": false
+  },
+  {
+   "id": "S2",
+   "role": "cover (second source)",
+   "source": "BBC News",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "thin": false
+  },
+  {
+   "id": "S3",
+   "role": "world_1",
+   "source": "Al Jazeera",
+   "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+   "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+   "thin": false
+  },
+  {
+   "id": "S4",
+   "role": "world_2",
+   "source": "DW",
+   "title": "Gucci apologizes for leaked 'cow' comments about customers",
+   "url": "https://www.dw.com/en/gucci-apologizes-for-leaked-cow-comments-about-customers/a-80320430?maca=en-rss-en-all-1573-rdf",
+   "thin": false
+  },
+  {
+   "id": "S5",
+   "role": "thailand_1",
+   "source": "Bangkok Post Business",
+   "title": "From AI trial to AI operation",
+   "url": "https://www.bangkokpost.com/business/general/3380101/from-ai-trial-to-ai-operation",
+   "thin": false
+  },
+  {
+   "id": "S6",
+   "role": "thailand_2",
+   "source": "Bangkok Post",
+   "title": "Migrant work extension gets nod",
+   "url": "https://www.bangkokpost.com/thailand/general/3380141/migrant-work-extension-gets-nod",
+   "thin": false
+  }
+ ],
+ "content": {
+  "star_words": [
+   "candidly",
+   "stumbled",
+   "retaining",
+   "disillusioned",
+   "entrust",
+   "undergo",
+   "clutter",
+   "detrimental"
+  ],
+  "recycled_words": [
+   "nuance",
+   "wrap up",
+   "burnout",
+   "affordability"
+  ],
+  "cover": {
+   "headline": "Meta AI Executive Apologizes After Leaked Remarks Disparage Human Intelligence",
+   "paragraphs": [
+    "Alexandr Wang, the chief artificial intelligence officer at Meta, issued a public apology on Tuesday following the disclosure of private audio recordings. In the leaked material, Wang made derogatory assertions regarding human intelligence and claimed advanced automated tools would rapidly eclipse regular employees in business and governance.",
+    "The remarks were recorded during a 45-minute address to startup founders at a private retreat last summer. The New York Times subsequently obtained the audio, revealing that Wang, aged 29, characterized humanity as \"stupid\" and used an offensive slur to describe human intellect. Wang also warned that artificial systems could act as an economic siphon, concentrating commercial power within an exceptionally small cluster of software enterprises and hollowing out broader societal structures.",
+    "Additionally, the leaked tape captured Wang outlining hypothetical disasters, suggesting that geopolitical warfare or biological accidents could accelerate self-inflicted human collapse. Such dark projections sit in stark contrast to the optimistic narratives offered by Meta chief executive Mark Zuckerberg, who tapped Wang to direct the firm's AI research lab in June 2025. Zuckerberg has repeatedly argued that synthetic systems will empower human workers rather than disenfranchise them.",
+    "Responding on X, Wang apologized for what he termed \"dumb\" and \"wrong\" wording, acknowledging that his statements might reinforce severe skepticism regarding himself and the tech sector. Nevertheless, he asserted that the published snippets lacked the vital __nuance__ of the broader discussion, claiming he had been specifically asked to explore extreme scenarios. Neil Mehta, founder of investment firm Greenoaks and host of the private gathering, confirmed that he had intentionally pushed Wang to engage in controversial speculation.",
+    "In a statement provided to the BBC, Wang noted that emerging risks can be successfully mitigated through responsible engineering. He maintained that he remains **candidly** optimistic about global technological progress. Despite those explanations, the executive **stumbled** into intense backlash across social platforms, where critics insisted on hearing unedited audio to evaluate the full exchange."
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  "world": [
+   {
+    "headline": "Snap Reaches Multimillion-Dollar Safety Agreement Over Youth App Usage",
+    "paragraphs": [
+     "Social media firm Snap has agreed to an initial 350-million-dollar settlement with 33 US states, Washington, DC, and four territories. The total sum could rise to 500 million dollars if additional jurisdictions join the nationwide legal resolution.",
+     "Authorities accused the tech firm of designing features that kept young audiences hooked to their devices while hiding the true hazards. Under the terms, Snap will introduce automated daily screen limits, curfew controls, and safety filters that blur sensitive images. It is also modifying its signature vanishing messages by **retaining** teenage chat history for at least seven days.",
+     "While Snap admitted no formal wrongdoing, state attorneys general hailed the deal as a vital step in curbing youth mental strain. The company affirmed its dedication to working with parents and regulators throughout the coming year."
+    ],
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "headline": "Gucci Leadership Apologizes Over Insulting Remarks Directed at Customers",
+    "paragraphs": [
+     "Gucci chief executive Francesca Bellettini has conceded that an admission of fault is required after leaked recordings revealed disparaging comments made by parent company leadership. In the recording, Luca de Meo, head of luxury group Kering, referred to major shoppers as crazy people who spend absurd sums.",
+     "De Meo further stated that the luxury brand had ripped off buyers by increasing handbag prices while production material costs fell, adding that high spenders were milked like cows. Bellettini explained that while internal discussions can get emotional, the specific expressions used were entirely inappropriate.",
+     "The disclosures caused Kering shares to drop amid rising consumer anger. Many buyers have grown **disillusioned** with high fashion houses, criticizing falling craftsmanship and questioning the actual __affordability__ and quality of luxury goods."
+    ],
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "thailand": [
+   {
+    "headline": "Thai Enterprises Shift From Artificial Intelligence Testing to Core Integration",
+    "paragraphs": [
+     "Thai businesses are moving beyond experimental technology trials to integrate artificial intelligence directly into core business operations ahead of 2027. Facing economic headwinds, companies intend to **entrust** autonomous digital systems with high-stakes choices regarding pricing, client management, and supply distribution.",
+     "According to national industry assessments, domestic adoption tripled between 2024 and 2026, though many organizations are still working to prove measurable financial gains. Executives also face growing operating costs, driving a push toward hybrid structures that merge digital software tools with human teams to avoid staff __burnout__.",
+     "Corporate leaders predict that delegating routine operational steps to specialized software agents will reduce overhead expenses significantly. Domestic enterprises, including True Corporation, hope to redirect human personnel toward strategic tasks while autonomous tools handle daily administrative workloads."
+    ],
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "headline": "Cabinet Approves Two-Year Work Permit Extension for Registered Migrant Labor",
+    "paragraphs": [
+     "The Thai cabinet has approved a two-year extension allowing more than 2.37 million migrant workers from Laos, Myanmar, and Vietnam to stay and work legally. The measure permits foreign laborers whose documentation expires in early 2027 to remain until February 13, 2029.",
+     "Labour Minister Julapun Amornvivat explained that the initiative is designed to avert crippling labor shortages across vital commercial sectors. Department of Employment officials stated that applicants must submit electronic forms and pay an official processing fee of 1,900 baht before their existing papers lapse.",
+     "Under the regulations, eligible employees must **undergo** mandatory health checks and secure valid medical insurance coverage. The extension will formally take effect once ministerial announcements are signed, helping firms __wrap up__ their long-term staffing arrangements without operational disruptions."
+    ],
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "feature": {
+   "headline": "Designing a Sustainable Living Space for Everyday Focus",
+   "paragraphs": [
+    "Modern households often become overwhelmed by unnecessary physical goods and excessive utility consumption. When living quarters are crowded with possessions that serve no daily purpose, domestic environments become sources of subtle stress rather than places of recovery. Creating a sustainable home involves establishing practical daily boundaries that protect personal comfort without requiring expensive architectural renovations.",
+    "The primary step in redesigning a sustainable home begins with intentional reduction. Household **clutter** quietly degrades focus by forcing the mind to process irrelevant visual information constantly. Systematically clearing surfaces, sorting stored items into deliberate zones, and avoiding impulsive acquisitions creates open physical capacity. This discipline not only restores spatial harmony but also eliminates the recurring impulse to purchase storage containers and accessories that merely postpone tidiness.",
+    "Beyond physical organization, indoor environmental quality plays a decisive role in physical vitality. Prolonged exposure to poor air circulation and excessive indoor heat can prove **detrimental** to personal concentration and sleep patterns. By relying on strategic natural ventilation, using energy-efficient cooling routines, and incorporating living houseplants, residents can maintain comfortable temperatures without relying completely on heavy air conditioning. This conscious management reduces monthly utility expenses while fostering personal resilience.",
+    "Ultimately, an eco-conscious domestic routine relies on consistent maintenance rather than radical, short-lived overhauls. Selecting durable goods, repairing functional items before discarding them, and keeping interior layouts simple helps individuals build tranquil living environments. When domestic spaces prioritize functional simplicity, residents gain the mental space and physical energy necessary to thrive throughout their busy working lives."
+   ],
+   "source_ids": []
+  },
+  "two_takes": {
+   "question": "Should households completely eliminate printed books in favor of digital e-readers to protect the environment?",
+   "view_a": {
+    "title": "Digital Formats Offer Essential Conservation",
+    "text": "Phasing out traditional paper books is a logical step toward reducing domestic physical waste and saving forest resources. While paper manufacturing uses significant clean water and industrial energy, a single handheld reader stores thousands of publications indefinitely. Although manufacturing consumer electronics requires raw minerals, the long-term environmental return remains clear once a person reads consistently on one device. Switching entirely to digital formats saves indoor space, eliminates unnecessary shipping freight, and establishes a modern, low-impact domestic lifestyle."
+   },
+   "view_b": {
+    "title": "Physical Print Possesses Enduring Environmental Merit",
+    "text": "Abandoning traditional printed books overlooks the hidden environmental cost of electronic equipment and energy-intensive cloud storage servers. Even so, durable paper books can circulate among several generations of readers without drawing electrical power from municipal grids. Despite claims that gadgets offer a harmless alternative, digital devices regularly end up as non-recyclable electronic waste after only a few years of regular use. In contrast, well-cared-for volumes remain fully functional indefinitely without software updates, making physical print an inherently sustainable educational medium."
+   },
+   "phrases": [
+    {
+     "phrase": "While paper manufacturing uses significant clean water and industrial energy",
+     "function": "concession"
+    },
+    {
+     "phrase": "Although manufacturing consumer electronics requires raw minerals",
+     "function": "concession"
+    },
+    {
+     "phrase": "In contrast",
+     "function": "contrast"
+    }
+   ]
+  },
+  "trap": {
+   "title": "Pluralizing the Uncountable Noun 'Furniture'",
+   "wrong": "We decided to remove old furnitures from the living room to create more open space.",
+   "right": "We decided to remove old furniture from the living room to create more open space.",
+   "explanation": "Thai speakers often pluralize 'furniture' because the equivalent Thai concept 'เฟอร์นิเจอร์' easily implies multiple items of domestic equipment. In English, 'furniture' is an uncountable mass noun that never takes an '-s' ending. If you need to specify individual units, use countable phrases like 'pieces of furniture' or 'items of furniture'."
+  },
+  "word_bank": [
+   {
+    "word": "candidly",
+    "pos": "adverb",
+    "definition": "in an honest, open, and straightforward manner",
+    "thai": "อย่างตรงไปตรงมา",
+    "collocations": [
+     "speak candidly",
+     "admit candidly",
+     "candidly state"
+    ],
+    "example": "He maintained that he remains **candidly** optimistic about global technological progress."
+   },
+   {
+    "word": "stumbled",
+    "pos": "verb",
+    "definition": "made a mistake or got involved in trouble unexpectedly",
+    "thai": "พลาดพลั้ง / สะดุด",
+    "collocations": [
+     "stumbled into difficulty",
+     "stumbled upon proof",
+     "stumbled over words"
+    ],
+    "example": "Despite those explanations, the executive **stumbled** into intense backlash across social platforms, where critics insisted on hearing unedited audio to evaluate the full exchange."
+   },
+   {
+    "word": "retaining",
+    "pos": "verb",
+    "definition": "keeping or holding onto something continuously",
+    "thai": "การเก็บรักษา / คงไว้",
+    "collocations": [
+     "retaining control",
+     "retaining staff",
+     "retaining customer records"
+    ],
+    "example": "It is also modifying its signature vanishing messages by **retaining** teenage chat history for at least seven days."
+   },
+   {
+    "word": "disillusioned",
+    "pos": "adjective",
+    "definition": "feeling disappointed after discovering the truth about something believed to be good",
+    "thai": "หมดศรัทธา / ผิดหวัง",
+    "collocations": [
+     "disillusioned voters",
+     "grow disillusioned",
+     "deeply disillusioned"
+    ],
+    "example": "Many buyers have grown **disillusioned** with high fashion houses, criticizing falling craftsmanship and questioning the actual __affordability__ and quality of luxury goods."
+   },
+   {
+    "word": "entrust",
+    "pos": "verb",
+    "definition": "to give someone or something the responsibility of caring for or handling something important",
+    "thai": "มอบหมาย / ไว้วางใจให้ดูแล",
+    "collocations": [
+     "entrust task to",
+     "entrust key duties",
+     "entrust future with"
+    ],
+    "example": "Facing economic headwinds, companies intend to **entrust** autonomous digital systems with high-stakes choices regarding pricing, client management, and supply distribution."
+   },
+   {
+    "word": "undergo",
+    "pos": "verb",
+    "definition": "to experience, go through, or endure a necessary process or change",
+    "thai": "เข้ารับ / ผ่านกระบวนการ",
+    "collocations": [
+     "undergo training",
+     "undergo medical checks",
+     "undergo major changes"
+    ],
+    "example": "Under the regulations, eligible employees must **undergo** mandatory health checks and secure valid medical insurance coverage."
+   },
+   {
+    "word": "clutter",
+    "pos": "noun",
+    "definition": "an untidy collection of objects that covers or fills a space",
+    "thai": "ความรก / สิ่งของเกะกะ",
+    "collocations": [
+     "clear physical clutter",
+     "reduce visual clutter",
+     "desk clutter"
+    ],
+    "example": "Household **clutter** quietly degrades focus by forcing the mind to process irrelevant visual information constantly."
+   },
+   {
+    "word": "detrimental",
+    "pos": "adjective",
+    "definition": "causing harm, damage, or negative effects",
+    "thai": "ที่เป็นโทษ / ส่งผลเสีย",
+    "collocations": [
+     "detrimental impact on",
+     "prove highly detrimental",
+     "detrimental to health"
+    ],
+    "example": "Prolonged exposure to poor air circulation and excessive indoor heat can prove **detrimental** to personal concentration and sleep patterns."
+   },
+   {
+    "word": "nuance",
+    "pos": "noun",
+    "definition": "a subtle difference in meaning, opinion, color, or tone",
+    "thai": "ความแตกต่างเล็กน้อย / รายละเอียดซับซ้อน",
+    "collocations": [],
+    "example": "Nevertheless, he asserted that the published snippets lacked the vital __nuance__ of the broader discussion, claiming he had been specifically asked to explore extreme scenarios."
+   },
+   {
+    "word": "wrap up",
+    "pos": "phrasal verb",
+    "definition": "to complete or finish an activity, meeting, or agreement successfully",
+    "thai": "เสร็จสิ้น / สรุปจบ",
+    "collocations": [],
+    "example": "The extension will formally take effect once ministerial announcements are signed, helping firms __wrap up__ their long-term staffing arrangements without operational disruptions."
+   },
+   {
+    "word": "burnout",
+    "pos": "noun",
+    "definition": "a state of physical, emotional, or mental exhaustion caused by excessive and prolonged stress",
+    "thai": "ภาวะหมดไฟในการทำงาน",
+    "collocations": [],
+    "example": "Executives also face growing operating costs, driving a push toward hybrid structures that merge digital software tools with human teams to avoid staff __burnout__."
+   },
+   {
+    "word": "affordability",
+    "pos": "noun",
+    "definition": "the state of being reasonably priced and manageable within a budget",
+    "thai": "ความสามารถในการจ่ายไหว / ราคาที่เอื้อมถึง",
+    "collocations": [],
+    "example": "Many buyers have grown **disillusioned** with high fashion houses, criticizing falling craftsmanship and questioning the actual __affordability__ and quality of luxury goods."
+   }
+  ],
+  "activity": {
+   "instructions": "Choose the word or phrase closest in meaning to the bold word in each sentence.",
+   "items": [
+    "The spokesperson spoke **candidly** about the company's financial struggles during the press conference. (a) vaguely (b) frankly (c) politely",
+    "After repeated customer complaints, the management decided to **entrust** safety operations to a new audit firm. (a) assign (b) refuse (c) delay",
+    "Many young professionals become **disillusioned** when corporate practice does not match official values. (a) encouraged (b) disenchanted (c) confused",
+    "All staff members must **undergo** a comprehensive compliance review before starting the project. (a) bypass (b) experience (c) cancel",
+    "Excessive noise levels in open offices can be **detrimental** to deep concentration. (a) harmful (b) helpful (c) identical",
+    "The team worked late into the evening to **wrap up** the final contract terms. (a) discuss (b) finalize (c) postpone"
+   ],
+   "answers": [
+    "(b) frankly",
+    "(a) assign",
+    "(b) disenchanted",
+    "(b) experience",
+    "(a) harmful",
+    "(b) finalize"
+   ]
+  },
+  "errors": [
+   {
+    "sentence": "Meta AI executive apologizes after leaked remarks disparage human intelligence on last week.",
+    "corrected": "Meta AI executive apologizes after leaked remarks disparage human intelligence last week.",
+    "reason": "Remove the preposition 'on' before time expressions like 'last week'."
+   },
+   {
+    "sentence": "Snap reaches multimillion-dollar safety agreement over youth app usage to retaining user trust.",
+    "corrected": "Snap reaches multimillion-dollar safety agreement over youth app usage to retain user trust.",
+    "reason": "Use the infinitive verb form 'retain' instead of the gerund 'retaining' after 'to'."
+   },
+   {
+    "sentence": "Gucci leadership apologized for insulting remarks directed to loyal customers yesterday.",
+    "corrected": "Gucci leadership apologized for insulting remarks directed at loyal customers yesterday.",
+    "reason": "The verb 'directed' takes the preposition 'at' when referring to target audiences or recipients of criticism."
+   },
+   {
+    "sentence": "Thai enterprises shift from testing AI to integration core systems.",
+    "corrected": "Thai enterprises shift from testing AI to integrating core systems.",
+    "reason": "Use the gerund 'integrating' to match parallel structure with 'testing'."
+   },
+   {
+    "sentence": "Cabinet approves two-year permit extension to prevent staff burnout and clear operational cluttering.",
+    "corrected": "Cabinet approves two-year permit extension to prevent staff burnout and clear operational clutter.",
+    "reason": "Use the noun 'clutter' instead of the incorrect noun form 'cluttering'."
+   }
+  ],
+  "other_language": {
+   "theme_intro": "Apologizing gracefully in French requires choosing the right tone depending on whether you are in a casual or formal setting.",
+   "phrases": [
+    {
+     "phrase": "Pardon",
+     "pronunciation": "par-DOHN",
+     "meaning": "Pardon / Excuse me"
+    },
+    {
+     "phrase": "Désolé",
+     "pronunciation": "day-zoh-LAY",
+     "meaning": "Sorry"
+    },
+    {
+     "phrase": "Je suis désolé",
+     "pronunciation": "zhuh swee day-zoh-LAY",
+     "meaning": "I am sorry"
+    }
+   ],
+   "root": {
+    "root": "culpa",
+    "meaning": "fault, blame (Latin)",
+    "english_words": "culprit, culpable, exculpate",
+    "note": "This Latin root enters English and Romance languages to describe holding someone responsible for a error."
+   },
+   "borrowed": {
+    "word": "gaffe",
+    "note": "In French, 'gaffe' originally meant a clumsy mistake or blunder, a term English borrowed directly for social slip-ups."
+   },
+   "curious": {
+    "word": "mea culpa",
+    "pronunciation": "may-uh KOOL-puh",
+    "meaning": "an acknowledgment of one's fault or error",
+    "note": "Borrowed into French and English from Latin religious tradition, this phrase explicitly takes personal blame."
+   }
+  }
+ },
+ "sizes": {
+  "cover": 317,
+  "world_1": 131,
+  "world_2": 125,
+  "thailand_1": 124,
+  "thailand_2": 124,
+  "feature": 247,
+  "real_english": 290,
+  "language_lab": 192,
+  "other_language": 106,
+  "word_bank": 478,
+  "total": 2334
+ },
+ "notes": [
+  "thailand_1 has only one outlet as a source",
+  "thailand_2 has only one outlet as a source",
+  "cover: 317 words (target 470–510)",
+  "world_2: 125 words (target 140–160)",
+  "thailand_1: 124 words (target 140–160)",
+  "thailand_2: 124 words (target 140–160)",
+  "feature: 247 words (target 310–370)",
+  "other_language: 106 words (target 140–190)"
+ ],
+ "provider": "gemini",
+ "requests": [
+  "gemini-3.8-flash: ok",
+  "gemini-3.8-flash: no answer within 240s",
+  "gemini-3.6-flash: ok"
+ ],
+ "fallback_used": false
+}
